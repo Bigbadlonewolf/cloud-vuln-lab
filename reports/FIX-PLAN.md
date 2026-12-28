@@ -1,6 +1,6 @@
 # Fix plan
 
-**Lab simulation.** 28 December 2026. Patches approved by Lanre. Settings are waiting for a decision. "Patched" means the version was checked. A new scan must still confirm it.
+**Lab simulation.** 28 December 2026. Patches and settings (items 1 to 18) approved by Lanre. "Patched" means the version was checked. A new scan must still confirm it.
 
 ## Bottom line
 
@@ -46,13 +46,13 @@ Item 4 counts ten findings from scan 04 and one from the full results.
 
 | # | Server | Fix | Seen by | Priority | Decision |
 |---|---|---|---|---|---|
-| 12 | database | Set a Redis password | Both scanners | P1 | |
-| 13 | payroll | Turn off weak encryption: 3DES, TLS 1.0 and 1.1 | Both scanners | P1 | |
-| 14 | file | Close the share anyone can write to | Nessus | P2 | |
-| 15 | database | Strong MariaDB password, and encrypt its traffic | Answer key only | P2 | |
-| 16 | payroll | Turn off SMBv1, require SMB signing and NLA, limit the payroll share | Nessus in part | P2 | |
-| 17 | mail | Close the open relay, require encrypted login | OpenVAS in part | P3 | |
-| 18 | web, file | Hide the status page and file listing, turn off TLS 1.0, turn on SMB signing | Both scanners in part | P2 | |
+| 12 | database | Set a Redis password | Both scanners | P1 | Approved |
+| 13 | payroll | Turn off weak encryption: 3DES, TLS 1.0 and 1.1 | Both scanners | P1 | Approved |
+| 14 | file | Close the share anyone can write to | Nessus | P2 | Approved |
+| 15 | database | Strong MariaDB password, and encrypt its traffic | Answer key only | P2 | Approved |
+| 16 | payroll | Turn off SMBv1, require SMB signing and NLA, limit the payroll share | Nessus in part | P2 | Approved |
+| 17 | mail | Close the open relay, require encrypted login | OpenVAS in part | P3 | Approved |
+| 18 | web, file | Hide the status page and file listing, turn off TLS 1.0, turn on SMB signing | Both scanners in part | P2 | Approved |
 
 Item 18 moved from P3 to P2 when EPSS was added, because of TLS 1.0. The rest of item 18 is P3.
 
@@ -81,6 +81,8 @@ Low-risk items, such as TCP timestamps, weak SSH settings, old jQuery files and 
 
 | | |
 |---|---|
-| Approved by | |
-| Date | |
-| Notes | |
+| Approved by | Lanre Oluokun, vulnerability manager |
+| Date | 28 December 2026 |
+| Approved | Items 1 to 18 |
+| Item 19 | Migrate the data and shut the old servers down |
+| Items 20 and 21 | Not decided yet |

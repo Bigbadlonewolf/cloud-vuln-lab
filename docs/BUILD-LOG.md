@@ -1,0 +1,353 @@
+# Build log: cloud-vuln-lab
+
+**Lab simulation. Fake data only. Private project.**
+
+Each entry records what was done, the command, the result and any problem.
+Status is one of: DONE (output seen), OPEN (not finished or not confirmed), PLANNED (not run).
+Account names, billing IDs and passwords are left out on purpose.
+
+## Summary
+
+| # | Step | Date | Status |
+|---|---|---|---|
+| 1 | Sign in with the domain account | 2026-12-27 | DONE |
+| 2 | Read-only Phase 0 checks | 2026-12-27 | DONE (CPU quota checked in 7) |
+| 3 | Open billing | 2026-12-27 | DONE |
+| 4 | Budget alerts at $25 and $50 | 2026-12-27 | DONE (saved, confirmed by Lanre) |
+| 5 | Check old projects for charges | 2026-12-27 | DONE |
+| 6 | Install Terraform | 2026-12-27 | DONE |
+| 7 | Create lab project, check CPU quota | 2026-12-27 | DONE |
+| 8 | Delete the default network | 2026-12-27 | DONE |
+| 9 | Approve the planted weaknesses | 2026-12-27 | DONE. **Phase 0 closed** |
+| 10 | Phase 1: state bucket and network plan | 2026-12-27 | DONE (planned, not applied) |
+| 11 | Phase 1: apply and isolation test | 2026-12-27 | DONE. 10 of 10 passed |
+| 12 | Phase 1: remove the test servers | 2026-12-27 | DONE. **Phase 1 complete** |
+| 13 | Phase 2: check the old package archives | 2026-12-27 | DONE. 10 of 10 online |
+| 14 | Phase 2: review the server code and plan | 2026-12-27 | DONE (planned, not applied) |
+| 15 | Phase 2: build the file server | 2026-12-28 | DONE. All checks passed |
+| 16 | Phase 2: build mail, web and database | 2026-12-28 | DONE. All checks passed |
+| 17 | Phase 2: build payroll (Windows) | 2026-12-28 | DONE. All checks passed |
+| 18 | Phase 2: close access, stop, clean snapshots | 2026-12-28 | DONE. **Phase 2 complete** |
+| 19 | Phase 3: build the two scanners | 2026-12-28 | DONE for Nessus, OpenVAS and Ansible. Rapid7 installed, no license |
+| 20 | Phase 4: Nessus discovery scan | 2026-12-28 | DONE. 5 of 5 servers found |
+| 21 | Phase 4: Nessus scan without login | 2026-12-28 | DONE |
+| 22 | Phase 4: Nessus scan with login | 2026-12-28 | DONE |
+
+All five target servers are built and planted. They have no external IPs.
+
+## Phase 0: checks before building
+
+### 1. Sign in with the domain account
+- **Did:** opened Cloud Shell as the bigbadlonewolf.com account.
+- **Problem:** the first run used a personal Gmail account and the wrong project.
+- **Fix:** private browser window, signed in with the domain account only.
+- **Result:** correct account active, organization visible.
+
+### 2. Read-only Phase 0 checks
+- **Did:** ran `phase0-checks.sh`. It changes nothing.
+- **Result:**
+
+| Check | Result |
+|---|---|
+| Account and organization | OK |
+| Roles | Owner and Organization Admin held |
+| Billing | FAIL: account closed. Blocked the build |
+| Organization policies | Several set, none blocks the build |
+| Debian 9 and Windows Server 2019 images | Available |
+| Old packages (exim4, samba, drupal7, redis) | Archive pages reachable |
+| Terraform | Not installed |
+| CPU quota | Not checked: script error |
+
+- **Problem:** the quota command used an unsupported `--filter` option.
+- **Fix:** replaced in entry 7.
+
+### 3. Open billing
+- **Problem:** the billing account was an expired free trial. It could not be reopened.
+- **Fix:** upgraded to a paid account.
+- **Check:**
+```bash
+gcloud billing accounts list --format="table(displayName,open)"
+```
+- **Result:** `OPEN: True`
+
+### 4. Budget alerts
+- **Plan:** monthly budget of $50 on all projects, alerts at $25 and $50.
+- **Found:** an existing budget, "Lab cap $50 - My First Project", set to alerts only.
+- **Set:** all projects, all services, credits not counted, $50 a month. Alerts at $25, $45 and $50 actual, and $50 forecast. Email to billing admins on.
+- **Result:** settings seen on screen. Lanre confirmed the save.
+- **Note:** alerts send email. They do not stop spending.
+
+### 5. Check old projects for charges
+- **Did:** listed servers, disks, addresses, forwarding rules, VPN tunnels, buckets and Cloud Run services in the five projects on the billing account. Read-only.
+- **Result:**
+
+| Project | Billing | Found |
+|---|---|---|
+| securevault-demo | Off | 4 buckets, 1 Cloud Run service |
+| bankvault-demo | Off | 4 buckets, 2 Cloud Run services |
+| skillful-portal (default project) | On | Nothing |
+| cs-host | Off | Nothing |
+| cs-hc | Off | Nothing |
+
+- **Limits:** other services were not checked. Lists were cut at four items each.
+- **Open decision:** whether to turn billing back on for securevault-demo and bankvault-demo. [LANRE TO WRITE]
+
+### 6. Install Terraform
+- **Did:** installed Terraform in the home folder, so it survives Cloud Shell restarts. Installed only after the checksum matched.
+```bash
+mkdir -p ~/bin ~/tfdl && cd ~/tfdl
+V=$(curl -fsS https://checkpoint-api.hashicorp.com/v1/check/terraform | jq -r .current_version)
+F=terraform_${V}_linux_amd64.zip
+U=https://releases.hashicorp.com/terraform/$V
+curl -fsSO $U/$F && curl -fsS $U/terraform_${V}_SHA256SUMS -o SUMS
+grep " $F$" SUMS | sha256sum -c - && unzip -oq $F terraform -d ~/bin
+grep -q 'HOME/bin:' ~/.bashrc || echo 'export PATH="$HOME/bin:$PATH"' >> ~/.bashrc
+export PATH="$HOME/bin:$PATH"; hash -r; cd ~
+which terraform; terraform version
+```
+- **Result:** `terraform_1.17.3_linux_amd64.zip: OK`, then `Terraform v1.17.3`
+
+### 7. Create lab project and check CPU quota
+- **Did:** created `cloud-vuln-lab-5cd8` in the organization, linked billing, turned on six services: Compute, IAP, Secret Manager, DNS, Logging, IAM.
+- **Result:** billing `True`, all six services on.
+
+| Limit (us-central1 unless noted) | Allowed | Needed | Result |
+|---|---|---|---|
+| CPUs, all regions | 32 | 18 | OK |
+| CPUs | 200 | 18 | OK |
+| E2 CPUs | 24 | 18 | OK |
+| SSD and balanced disk, GB | 500 | To be set in the design | Watch |
+| Standard disk, GB | 4096 | To be set in the design | OK |
+
+- **Problem:** Google added a `default` network with SSH, RDP and ping open to 0.0.0.0/0.
+- **Fix:** entry 8.
+- **Evidence:** `07-project-and-quota.txt`
+
+### 8. Delete the default network
+- **Reason:** the lab allows no open login ports and uses its own network only.
+- **Did:** deleted its four firewall rules (ICMP, internal, RDP, SSH), then the network.
+- **Result:** a second check listed no networks and no firewall rules in the project.
+- **Evidence:** `08-default-network-deleted.txt`
+
+### 9. Approve the planted weaknesses
+- **Change asked for:** at least two vulnerabilities on every server.
+- **Did:** added named CVEs to database, file and payroll. Ten planted CVE findings, eight different CVEs, all on the CISA KEV list.
+- **Result:** approved by Lanre, 2026-12-27. See `KNOWN-ISSUES.md`.
+
+## Phase 1: network and isolation test
+
+### 10. State bucket and network plan
+- **Code:** one private network, two subnets, no peering, seven firewall rules (one only during patching), all logged, NAT for scanners only, private DNS zone, IAP login.
+- **Checked before delivery:** valid against the Google provider 8.12.0. Dry plan: 13 resources, 16 with the three temporary test servers. Test script checked with a stand-in for gcloud, including leak and failed-login cases.
+- **Known gap:** targets can still look up public DNS names through Google's DNS server. Firewall rules cannot block it. Goes in the risk register.
+- **State bucket:** created in us-central1. Public access blocked, versioning on, uniform access on. One user on the project: Lanre.
+- **Plan in the lab project:** 16 to add, 0 to change, 0 to destroy. Terraform 1.17.3, Google provider 8.12.0. Matches the dry run.
+- **Evidence:** `phase-1/01-state-bucket.txt`, `phase-1/02-plan.txt`
+
+### 11. Apply and isolation test
+- **Approved and run by:** Lanre.
+- **Apply:** 16 added, 0 changed, 0 destroyed.
+
+| # | Check | Expected | Result |
+|---|---|---|---|
+| 1 | Scanner to target A, SSH | Open | PASS |
+| 2 | Scanner to target A, port 8080 | Open | PASS |
+| 3 | Scanner to target B, SSH | Open | PASS |
+| 4 | Scanner to internet | Open | PASS |
+| 5 | Target A to scanner, SSH | Blocked | PASS |
+| 6 | Target A to target B, SSH | Blocked | PASS |
+| 7 | Target A to internet, HTTPS | Blocked | PASS |
+| 8 | Target A to internet, HTTP | Blocked | PASS |
+| 9 | Servers with an external IP | None | PASS |
+| 10 | Blocked attempts are logged | Yes | PASS |
+
+- **Proof in the log:** blocks from target A to the scanner and to target B, both by rule `targets-deny-internal-out`.
+- **Limits:** outgoing tests ran from target A only, over TCP. Target B, UDP and ping are covered by the same rules but were not tested.
+- **Evidence:** `phase-1/03-apply.txt`, `phase-1/04-isolation-test.txt`
+
+### 12. Remove the test servers
+- **Did:** Lanre ran the clean-up plan. 0 added, 0 changed, 3 destroyed.
+- **Result:** no servers and no disks left in the project. The network stays.
+- **Evidence:** `phase-1/05-cleanup.txt`
+
+## Phase 2: target servers
+
+### 13. Check the old package archives
+- **Reason:** Debian 9 is out of support and Debian 11 is past its long-term support. The build fails if the old versions or their fixes are gone.
+- **Change:** Lanre did not want servers running yet, so the planned two-server test was dropped. The check ran from Cloud Shell instead.
+- **Result:** all ten archives answered, for the planted versions and for the fixes.
+- **Limit:** this proves they are online, not that they install. The first real server proves that.
+- **Evidence:** `phase-2/00-archives-online.txt`
+
+### 14. Review the server code and plan
+- **Code:** five servers, `scansvc` account, shared password in Secret Manager, stop at 1:00 a.m. New York time, one command each to start, stop and destroy. Servers can be built one at a time.
+- **New Terraform provider:** `random`, approved by Lanre 2026-12-27.
+- **Checked before delivery:** valid against the real providers. Four plan tests passed, including no external IPs and web access closed after the build. Weak settings for file, database, mail and web ran against current versions of the same software. PowerShell syntax checked.
+- **Not checked:** the old versions themselves, the Drupal 7.52 site install, TLS 1.0, and anything on Windows. Only the real servers can show these.
+- **Exception to the password rule:** the weak MariaDB password is in the code on purpose. It is planted weakness D4.
+- **Note:** old Debian signing keys may have expired. If so, those downloads run without signature checks. Accepted only because the servers are isolated and fake.
+- **Images pinned:** debian-9-stretch-v20220621, debian-11-bullseye-v20260831, windows-server-2019-dc-v20191210. The Windows image is older than both missing updates.
+- **Plan in the lab project:** 26 to add, 0 to change, 0 to destroy, for all five servers.
+- **Evidence:** `phase-2/01-plan-review.txt`
+
+### 15. Build the file server
+- **Reason for going first:** the old software is untested on a real server. One server shows the problems before five are built.
+- **Approved and run by:** Lanre, 2026-12-28.
+- **Apply:** 18 added, 0 changed, 0 destroyed. `file` running, internal address only.
+- **Worked:** old sudo planted (F2). `scansvc` account ready.
+- **Problem 1:** Cloud Shell lost its Google sign-in while waiting. The server was not affected. **Fix:** the wait command now spots this and stops with a clear message.
+- **Problem 2:** old Samba did not install, so F1, F3, F4 and F4b failed.
+- **Cause:** the Debian 9 image already has the last security updates. The package list did not include that archive, so a Python library Samba needs could not match the one already installed.
+- **Fix:** added the last Debian 9 security archive to the list. The same change protects mail and web. A similar change for database was reversed in entry 16.
+- **Expected:** Debian's old signing keys have expired, so these downloads ran without signature checks.
+- **Expected:** the server was refused permission to write Google Cloud logs. Its account has no project permissions, by design.
+- **Evidence:** `phase-2/02-build-file.txt`, `phase-2/03-samba-problem.txt`, `phase-2/04-file-fix.txt`
+- **Result after the fix:** 0 added, 1 changed, 0 destroyed. Setup rerun on the same server. F1, F2, F3, F4 and F4b all passed.
+
+### 16. Build mail, web and database
+- **Approved and run by:** Lanre, 2026-12-28. 6 added, 0 changed, 0 destroyed.
+- **Mail:** all six checks passed first time.
+- **Web:** old Drupal, sudo, open listing and TLS 1.0 passed. The Drupal page itself failed (W1b).
+  - **Cause:** Debian's package points Drupal at MySQL. The lab uses a small built-in database. The install also ran without Drupal's install mode set.
+  - **Fix:** set the database and install mode in the setup script. Tested on Drupal 7.103 with a current PHP. The old check could also pass on an error page, so it now looks for the real form.
+- **Database:** PolicyKit passed. Redis and MariaDB did not install, so six checks failed.
+  - **Cause:** an extra download address added that morning lists a file that has been removed. One missing file stopped the whole install.
+  - **Fix:** removed that address. The dated 2026-08-30 snapshot stays.
+- **Evidence:** `phase-2/05-build-three.txt`, `phase-2/06-web-db-problem.txt`, `phase-2/07-web-db-fix.txt`
+- **Result after the fixes:** 0 added, 2 changed, 0 destroyed. Web passed 6 of 6. Database passed 7 of 7.
+- **Decoy X1:** openssh-server 1:8.4p1-5+deb11u7, the newest version offered.
+
+### 17. Build payroll (Windows)
+- **Approved and run by:** Lanre, 2026-12-28. 2 added, 0 changed, 0 destroyed.
+- **Result:** six of six checks passed first time. `scansvc` account ready.
+- **Proof the updates are missing:** Windows build is 17763.914. The fixes start at 17763.973 (January 2020) and 17763.2029 (July 2021).
+- **Evidence:** `phase-2/08-build-payroll.txt`
+
+### 18. Close access, stop the servers, take clean snapshots
+- **Problem:** the first plan showed 5 removals, not 7. Cloud Shell had lost its connection for a moment. The safety check stopped it and nothing changed.
+- **Second run:** 7 destroyed: the web access rule, its internet gateway and five password permissions.
+- **Test on the real servers:** file, mail, web and database each tried the internet and one other server. Eight of eight blocked.
+- **Password:** no server can read `scansvc` any more.
+- **Limit:** payroll was not tested directly. The same rules cover it.
+- **Snapshots, taken with the servers stopped:** clean-file, clean-mail, clean-web, clean-database, clean-payroll. All READY.
+- **Evidence:** `phase-2/09-close-access.txt`, `phase-2/10-snapshots.txt`
+
+| Server | Address | System | Checks passed |
+|---|---|---|---|
+| file | 10.20.2.4 | Debian 9 | 5 of 5 |
+| database | 10.20.2.5 | Debian 11 | 7 of 7 |
+| mail | 10.20.2.6 | Debian 9 | 6 of 6 |
+| web | 10.20.2.7 | Debian 9 | 6 of 6 |
+| payroll | 10.20.2.8 | Windows Server 2019 | 6 of 6 |
+
+## Phase 3: scanner servers
+
+### 19. Build the two scanners
+- **Time available:** Monday to Thursday, 6:00 a.m. to 4:00 p.m.
+- **Sizes checked against the vendors' own pages, 2026-12-28:** Rapid7 asks for 4 CPUs and 16 GB. Its 1 TB disk figure is for up to 5,000 devices. This lab scans five, so 200 GB is used. OpenVAS recommends 4 CPUs, 8 GB and 60 GB of disk.
+- **Code:** scanner-1 (Nessus Essentials, OpenVAS, Ansible) and scanner-2 (Rapid7 InsightVM). Ubuntu 24.04, no external IP, own accounts with no project permissions.
+- **New tool:** Docker, because Greenbone ships OpenVAS as containers.
+- **Passwords:** OpenVAS and Rapid7 admin passwords are generated and kept in Secret Manager. The OpenVAS default login is replaced during setup.
+- **Checked before delivery:** valid against the real providers, five plan tests passed, OpenVAS compose file valid. The installs themselves are not tested.
+- **Approved and run by:** Lanre, 2026-12-28. 12 added, 0 changed, 0 destroyed.
+- **Rapid7:** ready. Checksum matched, service running, web page listening.
+- **Nessus 10.12.7:** ready. Checksum matched, web page listening.
+- **Ansible core 2.16.3:** installed. The check failed because the setup script used a language setting Ansible refuses. **Fix:** corrected the check.
+- **Problem:** OpenVAS did not start. Some of its downloads were cut off while many ran at once.
+- **Fix:** download one part at a time and retry up to ten times.
+- **Problem:** the check command showed nothing new for scanner-2 although it had finished. **Fix:** read the results from the server itself, not the console log.
+- **Evidence:** `phase-3/01-build-scanners.txt`, `phase-3/02-scanner-problem.txt`
+- **Second OpenVAS problem:** the parts downloaded, but the first start failed while two parts created the same folder. **Fix:** started it again by hand, and all parts came up. The script now retries the start.
+- **Nessus edition changed:** Nessus Professional trial instead of Essentials, chosen by Lanre. It allows exports and has current checks. Valid until 2027-01-04.
+- **Nessus "Unknown scanner" error:** Nessus was restarted, which made it compile its checks again.
+- **Rapid7:** first start took more than an hour. The console is up to date but not activated. The self-service trial page now leads only to a sales demo request. Lanre asked for a key on 2026-12-28 and none was available. Rapid7 was deployed and updated but never ran a scan. The comparison uses Nessus and OpenVAS.
+- **Scanner-1 result:** N1, N2, O1, O2, O3 and A1 all passed. The OpenVAS default password was replaced.
+- **Decision (Lanre):** the scanners keep read access to their own admin passwords. Accepted for a short lab with no external access. Not acceptable in production.
+- **Access:** scanner pages open through IAP tunnels from Cloud Shell, with `scripts/tunnels.sh`. Web Preview kept dropping, so Nessus now opens from the Windows PC: Google Cloud CLI installed, tunnel on local port 18834.
+- **Status:** DONE. Rapid7 closed out without a license. scanner-2 to be deleted.
+
+## Phase 4: scans
+
+### 20. Nessus discovery scan
+- **Scan:** `00-Discovery`, Host Discovery, target 10.20.2.0/24, no login.
+- **Time:** 10:42 to 10:46, 4 minutes.
+- **Result:** five servers found, five expected. No unknown servers. Payroll was identified as Windows Server 2019 Datacenter, build 17763.
+- **Compared with Google's own list:** Google shows seven servers. The two scanners sit on another network and were not in scope.
+- **Limit:** the ports shown are not complete. Web services were not listed. The full port scan is entry 21.
+
+### 21. Nessus scan without login
+- **Status:** done. Result below.
+
+### Result: 01 Nessus - no login
+
+Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_html.py` reads the HTML and stops if its counts differ from the report's own totals.
+
+| Server | Critical | High | Medium | Low | Info |
+|---|---|---|---|---|---|
+| file | 0 | 1 | 2 | 0 | 35 |
+| database | 1 | 0 | 0 | 0 | 24 |
+| mail | 0 | 0 | 1 | 0 | 24 |
+| web | 0 | 0 | 7 | 0 | 40 |
+| payroll | 0 | 1 | 6 | 0 | 39 |
+
+- Planted CVEs found: 0 of 10. Seven need a login. M1, W1 and F1 were expected without one and were missed.
+- Weak settings rated Medium or higher: 6 of 13 (D3, F3, F4, W3, W4, P5). W3 is partial: server status page found, directory listing not reported.
+- P3 (SMBv1) was seen but rated Info only.
+- Not reported: M3, M4, D4, D5, P4, P6.
+- X1 decoy: not flagged. No false positive in this scan.
+- 13 rated findings were not planted. Triage in Phase 5.
+
+### 22. Nessus scan with login
+- **First run, 11:55 to 12:02:** stopped. The Auth column showed Fail on database and mail. A wrong password had been entered. Zero logins worked, two failed. Results not used.
+- **Second run, started 12:07:** login passed on all five servers.
+- **Password exposure:** the `scansvc` password was pasted into the AI chat used to run this lab. Not rotated. The account works only from inside an isolated lab that is destroyed this week. In production it would be rotated at once.
+
+| Severity | Without login | With login |
+|---|---|---|
+| Critical | 1 | 57 |
+| High | 2 | 133 |
+| Medium | 16 | 43 |
+| Low | 0 | 1 |
+| Info | 162 | 404 |
+
+| Server | Critical | High | Medium | Low |
+|---|---|---|---|---|
+| file | 1 | 11 | 6 | 0 |
+| database | 4 | 5 | 3 | 0 |
+| mail | 4 | 6 | 1 | 0 |
+| web | 4 | 11 | 12 | 0 |
+| payroll | 44 | 100 | 21 | 1 |
+
+- Planted CVEs found: 9 of 10, matched by advisory or update number: M1 DSA-4456; M2, W2, F2 DLA-2534; W1 DSA-4156; D1 DSA-5081; D2 DSA-5059; P1 KB5004947; P2 KB4534273.
+- **Missed: F1, Samba CVE-2017-7494.** The server runs the affected version. Debian's tracker lists advisories for Debian 7 and 8 and a fix in unstable, but no advisory for Debian 9. Nessus's Debian checks follow advisories, which is the likely reason. Source: security-tracker.debian.org/tracker/CVE-2017-7494
+- Weak settings: no change from scan 01. Still not reported: M3, M4, D4, D5, P4, P6.
+- X1 decoy: not flagged. No false positive.
+- Debian 9 is out of support on three servers. The report has no finding that says so.
+- 234 rated findings, but few fixes. Payroll has 166; 148 are Windows, .NET and Defender updates.
+
+## Decisions so far
+
+| Decision | Reason |
+|---|---|
+| Google Cloud, not VirtualBox | I already ran a vulnerability management program on VirtualBox. This lab shows I can do the same work on-site and in the cloud |
+| Cloud Shell, not the Windows PC | gcloud was crashing on the PC |
+| New project, separate from the others | Isolation and clean teardown |
+| Scanners on two servers | Rapid7 needs a lot of memory on its own (16 GB minimum). I split the scanners instead of putting everything on one server. It also makes it possible for one scanner server to scan the other. The firewall blocks that today, so it needs a rule first |
+| One `scansvc` password on all servers | Easier credentialed scanning. I did not want to enter a different username and password for each server. Trade-off: one leaked password opens every server |
+| Fixes run only after approval | A patch can break a service. I approve each fix so someone accountable decides what changes and when, with a rollback ready. It also keeps the result close to the specification I defined |
+| Keep Debian 9 on mail, web and file | Approved by Lanre, 2026-12-27. The approved flaws exist in its own packages |
+| Out-of-support servers: isolate them. If access is a must, only through a secure server, with approval | Lanre, 2026-12-27. Today the approved path is Google's IAP tunnel, one account only |
+
+## Evidence to save
+
+| Entry | Evidence | Saved |
+|---|---|---|
+| 2 | Phase 0 check output | [ ] |
+| 3 | Billing `OPEN: True` | [ ] |
+| 4 | Budget screenshot: projects, amount, alerts | [ ] |
+| 5 | Old project check output | [ ] |
+| 6 | Checksum and version output | [ ] |
+| 7 | Project, quota and network output | [x] |
+| 8 | Default network deleted | [x] |
+
+Remove email addresses and billing IDs before saving evidence to the repo.

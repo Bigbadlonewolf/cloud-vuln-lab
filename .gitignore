@@ -1,0 +1,10 @@
+.terraform/
+*.tfstate*
+*.tfplan
+terraform.tfvars
+backend.hcl
+evidence/
+
+# Local only: state, plans, real values, scan evidence
+*.tfvars
+__pycache__/

@@ -1,0 +1,21 @@
+digraph lab {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=13, nodesep=0.28, ranksep=1.25, bgcolor="white", pad=0.3, compound=true]
+  node [shape=box, style="filled,rounded", fontname="Helvetica", fontsize=12, fillcolor="white", color="#4a5568", margin="0.18,0.1"]
+  edge [fontname="Helvetica", fontsize=11, color="#2f6f4f", fontcolor="#1a202c"]
+  me [label="Lanre\n(domain account)"]
+  iap [label="Google IAP tunnel\nchecks who I am"]
+  net [label="Internet"]
+  subgraph cluster_vpc { label="lab-vpc: private network, no external addresses"; color="#4a5568"; style="rounded"
+    subgraph cluster_s { label="Scanner subnet 10.20.1.0/24"; style="filled,rounded"; color="#e6f0fa"
+      sc [label="scanner-1\nNessus, OpenVAS, Ansible\n10.20.1.4"] }
+    subgraph cluster_t { label="Weak servers 10.20.2.0/24"; style="filled,rounded"; color="#fdecea"
+      f [label="file  10.20.2.4\nDebian 9"]; d [label="database  10.20.2.5\nDebian 11"]; m [label="mail  10.20.2.6\nDebian 9"]
+      w [label="web  10.20.2.7\nDebian 9"]; p [label="payroll  10.20.2.8\nWindows Server 2019"] }
+  }
+  me -> iap
+  iap -> sc [label="login and\nscanner pages"]
+  sc -> m [lhead=cluster_t, label="scans, all ports"]
+  sc -> net [label="through NAT", constraint=false]
+  m -> sc [ltail=cluster_t, color="#c0392b", style=dashed, fontcolor="#c0392b", label="blocked", constraint=false]
+  {rank=same; iap; net}
+}

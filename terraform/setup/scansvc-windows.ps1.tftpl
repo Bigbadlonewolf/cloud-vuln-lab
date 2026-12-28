@@ -1,0 +1,40 @@
+# Creates scansvc for credentialed scans. Safe to run on every boot.
+$ErrorActionPreference = 'Stop'
+$done = 'C:\ProgramData\scansvc.v${version}'
+if (Test-Path $done) { Write-Output 'scansvc: ready'; exit 0 }
+[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+
+$pw = $null
+foreach ($i in 1..20) {
+  try {
+    $token = (Invoke-RestMethod -Headers @{ 'Metadata-Flavor' = 'Google' } -Uri 'http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/default/token').access_token
+    $data = (Invoke-RestMethod -Headers @{ Authorization = "Bearer $token" } -Uri '${secret_url}').payload.data
+    $pw = ConvertTo-SecureString ([Text.Encoding]::UTF8.GetString([Convert]::FromBase64String($data))) -AsPlainText -Force
+    break
+  } catch { Start-Sleep -Seconds 15 }
+}
+if (-not $pw) { throw 'scansvc: could not read password. Is build_mode true?' }
+
+if (Get-LocalUser -Name scansvc -ErrorAction SilentlyContinue) {
+  Set-LocalUser -Name scansvc -Password $pw
+} else {
+  New-LocalUser -Name scansvc -Password $pw -Description 'Lab scan account' -PasswordNeverExpires | Out-Null
+}
+# S-1-5-32-544 is the built-in Administrators group.
+if (-not (Get-LocalGroupMember -SID S-1-5-32-544 | Where-Object Name -like '*\scansvc')) {
+  Add-LocalGroupMember -SID S-1-5-32-544 -Member scansvc
+}
+
+# Credentialed scans need full remote rights for a local admin and Remote Registry.
+# The first setting weakens Windows, so list it as a known issue and undo it at the end.
+$k = 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System'
+Set-ItemProperty -Path $k -Name LocalAccountTokenFilterPolicy -Value 1 -Type DWord
+Set-Service RemoteRegistry -StartupType Automatic
+Start-Service RemoteRegistry
+
+# Allow the scanner subnet only.
+if (-not (Get-NetFirewallRule -Name lab-scanners-in -ErrorAction SilentlyContinue)) {
+  New-NetFirewallRule -Name lab-scanners-in -DisplayName 'Lab scanners in' -Direction Inbound -Action Allow -RemoteAddress '${scanner_cidr}' | Out-Null
+}
+New-Item -ItemType File -Path $done -Force | Out-Null
+Write-Output 'scansvc: ready'

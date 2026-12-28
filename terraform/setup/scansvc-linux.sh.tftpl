@@ -1,0 +1,45 @@
+#!/bin/bash
+# Creates scansvc for credentialed scans. Safe to run on every boot.
+set -eu
+umask 077
+DONE=/var/lib/scansvc.v${version}
+if [ -e "$DONE" ]; then echo "scansvc: ready"; exit 0; fi
+
+MD=http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/default/token
+PW=""
+for i in $(seq 1 20); do
+  TOKEN=$(curl -sf -H "Metadata-Flavor: Google" "$MD" | sed -n 's/.*"access_token" *: *"\([^"]*\)".*/\1/p') || true
+  PW=$(curl -sf -H "Authorization: Bearer $TOKEN" "${secret_url}" | sed -n 's/.*"data" *: *"\([^"]*\)".*/\1/p' | base64 -d) || true
+  if [ -n "$PW" ]; then break; fi
+  sleep 15
+done
+if [ -z "$PW" ]; then echo "scansvc: could not read password. Is build_mode true?" >&2; exit 1; fi
+
+id scansvc >/dev/null 2>&1 || useradd --create-home --shell /bin/bash --comment "Lab scan account" scansvc
+printf 'scansvc:%s\n' "$PW" | chpasswd
+unset PW TOKEN
+
+# The scanner needs root to read everything. sudo still asks for the password.
+echo 'scansvc ALL=(ALL) ALL' > /etc/sudoers.d/scansvc
+chmod 440 /etc/sudoers.d/scansvc
+visudo -cf /etc/sudoers.d/scansvc >/dev/null
+
+# Password sign-in for scansvc only, and only from the scanner subnet.
+if ! grep -q '^# BEGIN scansvc' /etc/ssh/sshd_config; then
+  cp -p /etc/ssh/sshd_config /etc/ssh/sshd_config.before-scansvc
+  cat >> /etc/ssh/sshd_config <<'EOF'
+
+# BEGIN scansvc
+Match User scansvc Address ${scanner_cidr}
+    PasswordAuthentication yes
+Match User scansvc Address *,!${scanner_cidr}
+    PasswordAuthentication no
+    PubkeyAuthentication no
+Match all
+# END scansvc
+EOF
+fi
+sshd -t
+systemctl reload ssh
+touch "$DONE"
+echo "scansvc: ready"

@@ -1,0 +1,182 @@
+host,severity,cvss3,vpr,epss,plugin,name
+10.20.2.4,High,7.5,-,-,42411,Microsoft Windows SMB Shares Unprivileged Access
+10.20.2.4,Medium,5.9,-,-,187315,SSH Terrapin Prefix Truncation Weakness (CVE-2023-48795)
+10.20.2.4,Medium,5.3,-,-,57608,SMB Signing not required
+10.20.2.4,Info,N/A,-,-,39520,Backported Security Patch Detection (SSH)
+10.20.2.4,Info,N/A,-,-,45590,Common Platform Enumeration (CPE)
+10.20.2.4,Info,N/A,-,-,54615,Device Type
+10.20.2.4,Info,N/A,-,-,12053,Host Fully Qualified Domain Name (FQDN) Resolution
+10.20.2.4,Info,N/A,-,-,17651,Microsoft Windows SMB : Obtains the Password Policy
+10.20.2.4,Info,N/A,-,-,10859,Microsoft Windows SMB LsaQueryInformationPolicy Function SID Enumeration
+10.20.2.4,Info,N/A,-,-,10785,Microsoft Windows SMB NativeLanManager Remote System Information Disclosure
+10.20.2.4,Info,N/A,-,-,11011,Microsoft Windows SMB Service Detection
+10.20.2.4,Info,N/A,-,-,60119,Microsoft Windows SMB Share Permissions Enumeration
+10.20.2.4,Info,N/A,-,-,10395,Microsoft Windows SMB Shares Enumeration
+10.20.2.4,Info,N/A,-,-,100871,Microsoft Windows SMB Versions Supported (remote check)
+10.20.2.4,Info,N/A,-,-,106716,Microsoft Windows SMB2 and SMB3 Dialects Supported (remote check)
+10.20.2.4,Info,N/A,-,-,11219,Nessus SYN scanner
+10.20.2.4,Info,N/A,-,-,19506,Nessus Scan Information
+10.20.2.4,Info,N/A,-,-,10884,Network Time Protocol (NTP) Server Detection
+10.20.2.4,Info,N/A,-,-,209654,OS Fingerprints Detected
+10.20.2.4,Info,N/A,-,-,11936,OS Identification
+10.20.2.4,Info,N/A,-,-,117886,OS Security Patch Assessment Not Available
+10.20.2.4,Info,N/A,-,-,181418,OpenSSH Detection
+10.20.2.4,Info,N/A,-,-,66334,Patch Report
+10.20.2.4,Info,N/A,-,-,277650,Remote Services Not Using Post-Quantum Ciphers
+10.20.2.4,Info,N/A,-,-,10860,SMB Use Host SID to Enumerate Local Users
+10.20.2.4,Info,N/A,-,-,70657,SSH Algorithms and Languages Supported
+10.20.2.4,Info,N/A,-,-,10881,SSH Protocol Versions Supported
+10.20.2.4,Info,N/A,-,-,153588,SSH SHA-1 HMAC Algorithms Enabled
+10.20.2.4,Info,N/A,-,-,10267,SSH Server Type and Version Information
+10.20.2.4,Info,N/A,-,-,25240,Samba Server Detection
+10.20.2.4,Info,N/A,-,-,104887,Samba Version
+10.20.2.4,Info,N/A,-,-,96982,Server Message Block (SMB) Protocol Version 1 Enabled (uncredentialed check)
+10.20.2.4,Info,N/A,-,-,22964,Service Detection
+10.20.2.4,Info,N/A,-,-,298387,Shor's Harvest Now Decrypt Later
+10.20.2.4,Info,N/A,-,-,25220,TCP/IP Timestamps Supported
+10.20.2.4,Info,N/A,-,-,110723,Target Credential Status by Authentication Protocol - No Credentials Provided
+10.20.2.4,Info,N/A,-,-,10287,Traceroute Information
+10.20.2.4,Info,N/A,-,-,10150,Windows NetBIOS / SMB Remote Host Information Disclosure
+10.20.2.5,Critical,9.8,-,-,100634,Redis Server Unprotected by Password Authentication
+10.20.2.5,Info,N/A,-,-,39520,Backported Security Patch Detection (SSH)
+10.20.2.5,Info,N/A,-,-,45590,Common Platform Enumeration (CPE)
+10.20.2.5,Info,N/A,-,-,54615,Device Type
+10.20.2.5,Info,N/A,-,-,12053,Host Fully Qualified Domain Name (FQDN) Resolution
+10.20.2.5,Info,N/A,-,-,10719,MySQL Server Detection
+10.20.2.5,Info,N/A,-,-,11219,Nessus SYN scanner
+10.20.2.5,Info,N/A,-,-,19506,Nessus Scan Information
+10.20.2.5,Info,N/A,-,-,209654,OS Fingerprints Detected
+10.20.2.5,Info,N/A,-,-,11936,OS Identification
+10.20.2.5,Info,N/A,-,-,117886,OS Security Patch Assessment Not Available
+10.20.2.5,Info,N/A,-,-,181418,OpenSSH Detection
+10.20.2.5,Info,N/A,-,-,100635,Redis Server Detection
+10.20.2.5,Info,N/A,-,-,277650,Remote Services Not Using Post-Quantum Ciphers
+10.20.2.5,Info,N/A,-,-,70657,SSH Algorithms and Languages Supported
+10.20.2.5,Info,N/A,-,-,10881,SSH Protocol Versions Supported
+10.20.2.5,Info,N/A,-,-,153588,SSH SHA-1 HMAC Algorithms Enabled
+10.20.2.5,Info,N/A,-,-,10267,SSH Server Type and Version Information
+10.20.2.5,Info,N/A,-,-,22964,Service Detection
+10.20.2.5,Info,N/A,-,-,17975,Service Detection (GET request)
+10.20.2.5,Info,N/A,-,-,11153,Service Detection (HELP Request)
+10.20.2.5,Info,N/A,-,-,298387,Shor's Harvest Now Decrypt Later
+10.20.2.5,Info,N/A,-,-,25220,TCP/IP Timestamps Supported
+10.20.2.5,Info,N/A,-,-,110723,Target Credential Status by Authentication Protocol - No Credentials Provided
+10.20.2.5,Info,N/A,-,-,10287,Traceroute Information
+10.20.2.6,Medium,5.9,-,-,187315,SSH Terrapin Prefix Truncation Weakness (CVE-2023-48795)
+10.20.2.6,Info,N/A,-,-,39520,Backported Security Patch Detection (SSH)
+10.20.2.6,Info,N/A,-,-,45590,Common Platform Enumeration (CPE)
+10.20.2.6,Info,N/A,-,-,54615,Device Type
+10.20.2.6,Info,N/A,-,-,12053,Host Fully Qualified Domain Name (FQDN) Resolution
+10.20.2.6,Info,N/A,-,-,11414,IMAP Service Banner Retrieval
+10.20.2.6,Info,N/A,-,-,11219,Nessus SYN scanner
+10.20.2.6,Info,N/A,-,-,19506,Nessus Scan Information
+10.20.2.6,Info,N/A,-,-,10884,Network Time Protocol (NTP) Server Detection
+10.20.2.6,Info,N/A,-,-,209654,OS Fingerprints Detected
+10.20.2.6,Info,N/A,-,-,11936,OS Identification
+10.20.2.6,Info,N/A,-,-,117886,OS Security Patch Assessment Not Available
+10.20.2.6,Info,N/A,-,-,181418,OpenSSH Detection
+10.20.2.6,Info,N/A,-,-,66334,Patch Report
+10.20.2.6,Info,N/A,-,-,277650,Remote Services Not Using Post-Quantum Ciphers
+10.20.2.6,Info,N/A,-,-,10263,SMTP Server Detection
+10.20.2.6,Info,N/A,-,-,70657,SSH Algorithms and Languages Supported
+10.20.2.6,Info,N/A,-,-,10881,SSH Protocol Versions Supported
+10.20.2.6,Info,N/A,-,-,153588,SSH SHA-1 HMAC Algorithms Enabled
+10.20.2.6,Info,N/A,-,-,10267,SSH Server Type and Version Information
+10.20.2.6,Info,N/A,-,-,22964,Service Detection
+10.20.2.6,Info,N/A,-,-,298387,Shor's Harvest Now Decrypt Later
+10.20.2.6,Info,N/A,-,-,25220,TCP/IP Timestamps Supported
+10.20.2.6,Info,N/A,-,-,110723,Target Credential Status by Authentication Protocol - No Credentials Provided
+10.20.2.6,Info,N/A,-,-,10287,Traceroute Information
+10.20.2.7,Medium,6.5,-,-,142960,HSTS Missing From HTTPS Server (RFC 6797)
+10.20.2.7,Medium,6.5,-,-,51192,SSL Certificate Cannot Be Trusted
+10.20.2.7,Medium,6.5,-,-,57582,SSL Self-Signed Certificate
+10.20.2.7,Medium,6.5,-,-,104743,TLS Version 1.0 Protocol Detection
+10.20.2.7,Medium,6.5,-,-,157288,TLS Version 1.1 Deprecated Protocol
+10.20.2.7,Medium,5.9,-,-,187315,SSH Terrapin Prefix Truncation Weakness (CVE-2023-48795)
+10.20.2.7,Medium,5.3,-,-,10677,Apache mod_status /server-status Information Disclosure
+10.20.2.7,Info,N/A,-,-,48204,Apache HTTP Server Version
+10.20.2.7,Info,N/A,-,-,39520,Backported Security Patch Detection (SSH)
+10.20.2.7,Info,N/A,-,-,39521,Backported Security Patch Detection (WWW)
+10.20.2.7,Info,N/A,-,-,45590,Common Platform Enumeration (CPE)
+10.20.2.7,Info,N/A,-,-,54615,Device Type
+10.20.2.7,Info,N/A,-,-,18638,Drupal Software Detection
+10.20.2.7,Info,N/A,-,-,84502,HSTS Missing From HTTPS Server
+10.20.2.7,Info,N/A,-,-,10107,HTTP Server Type and Version
+10.20.2.7,Info,N/A,-,-,12053,Host Fully Qualified Domain Name (FQDN) Resolution
+10.20.2.7,Info,N/A,-,-,24260,HyperText Transfer Protocol (HTTP) Information
+10.20.2.7,Info,N/A,-,-,11219,Nessus SYN scanner
+10.20.2.7,Info,N/A,-,-,19506,Nessus Scan Information
+10.20.2.7,Info,N/A,-,-,10884,Network Time Protocol (NTP) Server Detection
+10.20.2.7,Info,N/A,-,-,209654,OS Fingerprints Detected
+10.20.2.7,Info,N/A,-,-,11936,OS Identification
+10.20.2.7,Info,N/A,-,-,117886,OS Security Patch Assessment Not Available
+10.20.2.7,Info,N/A,-,-,181418,OpenSSH Detection
+10.20.2.7,Info,N/A,-,-,50845,OpenSSL Detection
+10.20.2.7,Info,N/A,-,-,66334,Patch Report
+10.20.2.7,Info,N/A,-,-,277650,Remote Services Not Using Post-Quantum Ciphers
+10.20.2.7,Info,N/A,-,-,70657,SSH Algorithms and Languages Supported
+10.20.2.7,Info,N/A,-,-,10881,SSH Protocol Versions Supported
+10.20.2.7,Info,N/A,-,-,153588,SSH SHA-1 HMAC Algorithms Enabled
+10.20.2.7,Info,N/A,-,-,10267,SSH Server Type and Version Information
+10.20.2.7,Info,N/A,-,-,56984,SSL / TLS Versions Supported
+10.20.2.7,Info,N/A,-,-,10863,SSL Certificate Information
+10.20.2.7,Info,N/A,-,-,70544,SSL Cipher Block Chaining Cipher Suites Supported
+10.20.2.7,Info,N/A,-,-,21643,SSL Cipher Suites Supported
+10.20.2.7,Info,N/A,-,-,57041,SSL Perfect Forward Secrecy Cipher Suites Supported
+10.20.2.7,Info,N/A,-,-,156899,SSL/TLS Recommended Cipher Suites
+10.20.2.7,Info,N/A,-,-,22964,Service Detection
+10.20.2.7,Info,N/A,-,-,298387,Shor's Harvest Now Decrypt Later
+10.20.2.7,Info,N/A,-,-,25220,TCP/IP Timestamps Supported
+10.20.2.7,Info,N/A,-,-,84821,TLS ALPN Supported Protocol Enumeration
+10.20.2.7,Info,N/A,-,-,277654,TLS Supported Groups
+10.20.2.7,Info,N/A,-,-,121010,TLS Version 1.1 Protocol Detection
+10.20.2.7,Info,N/A,-,-,136318,TLS Version 1.2 Protocol Detection
+10.20.2.7,Info,N/A,-,-,110723,Target Credential Status by Authentication Protocol - No Credentials Provided
+10.20.2.7,Info,N/A,-,-,10287,Traceroute Information
+10.20.2.7,Info,N/A,-,-,10302,Web Server robots.txt Information Disclosure
+10.20.2.8,High,7.5,-,-,42873,SSL Medium Strength Cipher Suites Supported (SWEET32)
+10.20.2.8,Medium,6.5,-,-,51192,SSL Certificate Cannot Be Trusted
+10.20.2.8,Medium,6.5,-,-,57582,SSL Self-Signed Certificate
+10.20.2.8,Medium,6.5,-,-,104743,TLS Version 1.0 Protocol Detection
+10.20.2.8,Medium,6.5,-,-,157288,TLS Version 1.1 Deprecated Protocol
+10.20.2.8,Medium,5.3,-,-,57608,SMB Signing not required
+10.20.2.8,Medium,4.0,-,-,58453,Terminal Services Doesn't Use Network Level Authentication (NLA) Only
+10.20.2.8,Info,N/A,-,-,46180,Additional DNS Hostnames
+10.20.2.8,Info,N/A,-,-,45590,Common Platform Enumeration (CPE)
+10.20.2.8,Info,N/A,-,-,10736,DCE Services Enumeration
+10.20.2.8,Info,N/A,-,-,54615,Device Type
+10.20.2.8,Info,N/A,-,-,43111,HTTP Methods Allowed (per directory)
+10.20.2.8,Info,N/A,-,-,10107,HTTP Server Type and Version
+10.20.2.8,Info,N/A,-,-,12053,Host Fully Qualified Domain Name (FQDN) Resolution
+10.20.2.8,Info,N/A,-,-,24260,HyperText Transfer Protocol (HTTP) Information
+10.20.2.8,Info,N/A,-,-,42410,Microsoft Windows NTLMSSP Authentication Request Remote Network Name Disclosure
+10.20.2.8,Info,N/A,-,-,10785,Microsoft Windows SMB NativeLanManager Remote System Information Disclosure
+10.20.2.8,Info,N/A,-,-,11011,Microsoft Windows SMB Service Detection
+10.20.2.8,Info,N/A,-,-,100871,Microsoft Windows SMB Versions Supported (remote check)
+10.20.2.8,Info,N/A,-,-,106716,Microsoft Windows SMB2 and SMB3 Dialects Supported (remote check)
+10.20.2.8,Info,N/A,-,-,11219,Nessus SYN scanner
+10.20.2.8,Info,N/A,-,-,19506,Nessus Scan Information
+10.20.2.8,Info,N/A,-,-,209654,OS Fingerprints Detected
+10.20.2.8,Info,N/A,-,-,11936,OS Identification
+10.20.2.8,Info,N/A,-,-,117886,OS Security Patch Assessment Not Available
+10.20.2.8,Info,N/A,-,-,66173,RDP Screenshot
+10.20.2.8,Info,N/A,-,-,10940,Remote Desktop Protocol Service Detection
+10.20.2.8,Info,N/A,-,-,277650,Remote Services Not Using Post-Quantum Ciphers
+10.20.2.8,Info,N/A,-,-,56984,SSL / TLS Versions Supported
+10.20.2.8,Info,N/A,-,-,10863,SSL Certificate Information
+10.20.2.8,Info,N/A,-,-,70544,SSL Cipher Block Chaining Cipher Suites Supported
+10.20.2.8,Info,N/A,-,-,21643,SSL Cipher Suites Supported
+10.20.2.8,Info,N/A,-,-,57041,SSL Perfect Forward Secrecy Cipher Suites Supported
+10.20.2.8,Info,N/A,-,-,156899,SSL/TLS Recommended Cipher Suites
+10.20.2.8,Info,N/A,-,-,96982,Server Message Block (SMB) Protocol Version 1 Enabled (uncredentialed check)
+10.20.2.8,Info,N/A,-,-,22964,Service Detection
+10.20.2.8,Info,N/A,-,-,298387,Shor's Harvest Now Decrypt Later
+10.20.2.8,Info,N/A,-,-,84821,TLS ALPN Supported Protocol Enumeration
+10.20.2.8,Info,N/A,-,-,277654,TLS Supported Groups
+10.20.2.8,Info,N/A,-,-,121010,TLS Version 1.1 Protocol Detection
+10.20.2.8,Info,N/A,-,-,136318,TLS Version 1.2 Protocol Detection
+10.20.2.8,Info,N/A,-,-,110723,Target Credential Status by Authentication Protocol - No Credentials Provided
+10.20.2.8,Info,N/A,-,-,64814,Terminal Services Use SSL/TLS
+10.20.2.8,Info,N/A,-,-,10287,Traceroute Information
+10.20.2.8,Info,N/A,-,-,33139,WS-Management Server Detection
+10.20.2.8,Info,N/A,-,-,10150,Windows NetBIOS / SMB Remote Host Information Disclosure

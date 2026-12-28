@@ -6,7 +6,7 @@
 
 **This is a lab simulation.** Fake data only. No real company, customer or employee data.
 
-**Start here:** [What I set out to do](PRD.md) · [Network](architecture/NETWORK.md) · [Decisions](architecture/adr/README.md) · [Planted flaws](docs/KNOWN-ISSUES.md) · [Build log](docs/BUILD-LOG.md)
+**Start here:** [What I set out to do](PRD.md) · [Network](architecture/NETWORK.md) · [Decisions](architecture/adr/README.md) · [Planted flaws](docs/KNOWN-ISSUES.md) · [Scan reports](scans/README.md) · [Build log](docs/BUILD-LOG.md)
 
 ## Bottom line
 
@@ -15,6 +15,8 @@ I built five weak servers in a private Google Cloud network and planted ten know
 - Nessus without a login found **0 of 10**.
 - Nessus with a login found **9 of 10**.
 - It missed one Samba flaw that I know is there. A clean scan is not proof of a clean server.
+
+Every result, with the line that proves it: [scan reports](scans/README.md).
 
 ## Why this matters to a business
 

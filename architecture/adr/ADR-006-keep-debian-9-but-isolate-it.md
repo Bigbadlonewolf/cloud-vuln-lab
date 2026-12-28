@@ -2,7 +2,7 @@
 
 | Status | Date | Owner |
 |---|---|---|
-| Accepted | 27 Dec 2026 | Lanre Oluokun |
+| Replaced by [ADR-009](ADR-009-replace-out-of-support-servers.md) | 27 Dec 2026 | Lanre Oluokun |
 
 ## Context
 

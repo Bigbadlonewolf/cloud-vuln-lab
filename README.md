@@ -97,6 +97,10 @@ The full list is in [BUILD-LOG.md](docs/BUILD-LOG.md).
 | What could go wrong | [Threat model](architecture/THREAT-MODEL-STRIDE.md) |
 | How it maps to security frameworks | [CONTROL-MAPPING.md](governance/CONTROL-MAPPING.md) |
 | Who does what, and when | [PROGRAM-PLAN.md](program/PROGRAM-PLAN.md) |
+| The one-page business view | [BUSINESS-BRIEF.md](business/BUSINESS-BRIEF.md) |
+| The one-page executive view | [EXECUTIVE-RISK-REPORT.md](reports/EXECUTIVE-RISK-REPORT.md) |
+| The risks and who owns them | [RISK-REGISTER.md](governance/RISK-REGISTER.md) |
+| Work approved but not finished | [POAM.md](governance/POAM.md) |
 | What comes next | [ROADMAP.md](program/ROADMAP.md) |
 | How the scanners compare | [SCANNER-COMPARISON.md](reports/SCANNER-COMPARISON.md) |
 | Every step taken | [BUILD-LOG.md](docs/BUILD-LOG.md) |

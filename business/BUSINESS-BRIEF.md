@@ -23,7 +23,7 @@ Our first scan looked almost clean. It could not log in, so it missed what matte
 | Fixed the most dangerous flaws first | Four servers patched the same day |
 | Scanned again | The fixes are confirmed, except one that needs the second scanner |
 
-No service went down for longer than a restart.
+Every service worked after patching.
 
 ## What is still a risk
 

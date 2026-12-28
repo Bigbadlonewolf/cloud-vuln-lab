@@ -8,7 +8,7 @@
 | What is accepted | One account, `scansvc`, has admin rights and the same password on all five servers |
 | What could happen | Anyone who gets the password can control every server they can reach |
 | It already leaked once | It was pasted into an AI chat on 28 December 2026 and was not changed |
-| Reason, from Lanre | Easier scanning with a login. "I didn't want different usernames and passwords for each server" |
+| Reason, from Lanre | Easier scanning with a login. He did not want to enter a different username and password for each server |
 
 ## Conditions
 

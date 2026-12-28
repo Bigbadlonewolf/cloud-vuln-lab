@@ -38,6 +38,9 @@ Account names, billing IDs and passwords are left out on purpose.
 | 26 | Remove Rapid7, open the patch window | 2026-12-28 | DONE |
 | 27 | Phase 8: patch the four Linux servers | 2026-12-28 | DONE |
 | 28 | Phase 9: Nessus rescan | 2026-12-28 | DONE. Samba still needs OpenVAS |
+| 29 | Phase 8: update payroll | 2026-12-28 | OPEN. Running |
+| 30 | Phase 8: close weak settings on Linux | 2026-12-28 | DONE. New scan still to confirm |
+| 31 | Phase 8: build two supported servers | 2026-12-28 | OPEN. Built, not set up |
 
 All five target servers are built and planted. They have no external IPs.
 
@@ -404,6 +407,30 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 - **Not confirmed:** F1 Samba. Nessus never reported it. OpenVAS must confirm.
 - **Left:** `libdbi-perl` on database. The server uses Debian archives frozen at 30 August 2026, which is the likely reason.
 - **Details:** `reports/RESULTS-LINUX-PATCHING.md`
+
+## Second round of fixes
+
+### 29. Update payroll
+- **Started:** about 4:37 p.m., with `scripts/patch-payroll.sh`. Snapshot first. Windows build before: 17763.914.
+- **Status:** OPEN.
+
+### 30. Close weak settings on the Linux servers
+- **Approved by Lanre:** items 12 to 18, 28 December 2026.
+- **Did:** `scripts/settings.sh` on each server, 5:04 to 5:12 p.m. Snapshot first. New passwords are kept in Secret Manager.
+
+| Server | Result |
+|---|---|
+| database | Redis needs a password. MariaDB has a new password and accepts encrypted logins only |
+| file | Guests refused, signing required, SMBv1 refused |
+| mail | Relay closed, encrypted mailbox login required |
+| web | File listing and status page closed, TLS 1.0 and 1.1 refused |
+
+- **Problem 1:** MariaDB could not read its new certificate. The script made the folder readable by root only. **Fix:** corrected the folder permission and ran it again.
+- **Problem 2:** the check said TLS 1.0 was still accepted on web. The check was wrong. A direct test returned `Cipher is (NONE)` for TLS 1.0 and 1.1, and a real cipher for TLS 1.2. **Fix:** corrected the check.
+
+### 31. Build two supported servers
+- **Did:** `database-new` and `file-new`, Debian 13. 2 added, 0 changed, 0 destroyed.
+- **Status:** OPEN. Software and data still to come.
 
 ## Decisions so far
 

@@ -10,6 +10,7 @@
 | OpenVAS scan 03 was slow on the last server | [Screenshot](2026-12-28_openvas-03-at-99-percent.png) |
 | Scan 03 was stopped at 99% and scan 04 started | [Screenshot](2026-12-28_openvas-03-stopped-04-started.png) |
 | Four Linux servers were patched and still worked | [Output](2026-12-28_patch-results.txt) |
+| Weak settings were closed on four Linux servers | [Output](2026-12-28_settings-results.txt), including two failures and what caused them |
 | Internet access was opened for patching, then closed | [Output](2026-12-28_terraform-changes.txt) |
 | Missing Linux updates fell from 56 to 1 | [Screenshot](2026-12-28_nessus-05-after-patching.png) and [scan 05](../scans/README.md) |
 

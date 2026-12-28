@@ -100,7 +100,7 @@ web)
   apache2ctl configtest && systemctl restart apache2; sleep 3
   no "file listing is hidden" "curl -s http://$IP/backup/ | grep -q backup-fake.txt"
   no "status page is closed to others" "curl -s http://$IP/server-status | grep -q 'Apache Server Status'"
-  no "TLS 1.0 is refused" "echo | openssl s_client -connect $IP:443 -tls1 2>/dev/null | grep -qE 'Protocol *: TLSv1\$'"
+  ok "TLS 1.0 is refused" "echo | openssl s_client -connect $IP:443 -tls1 2>&1 | grep -q 'Cipher is (NONE)'"
   ok "TLS 1.2 works" "echo | openssl s_client -connect $IP:443 -tls1_2 2>/dev/null | grep -qE 'Protocol *: TLSv1.2'"
   ok "website works" "curl -sf -m 20 'http://localhost/?q=user/register' | grep -q user-register-form" ;;
 esac 2>/dev/null

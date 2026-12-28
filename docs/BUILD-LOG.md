@@ -32,6 +32,8 @@ Account names, billing IDs and passwords are left out on purpose.
 | 20 | Phase 4: Nessus discovery scan | 2026-12-28 | DONE. 5 of 5 servers found |
 | 21 | Phase 4: Nessus scan without login | 2026-12-28 | DONE |
 | 22 | Phase 4: Nessus scan with login | 2026-12-28 | DONE |
+| 23 | Phase 4: OpenVAS scan without login | 2026-12-28 | DONE for Linux, partial for payroll |
+| 24 | Phase 4: OpenVAS scan with login | 2026-12-28 | OPEN. At 99%, payroll still running |
 
 All five target servers are built and planted. They have no external IPs.
 
@@ -324,6 +326,36 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 - X1 decoy: not flagged. No false positive.
 - Debian 9 is out of support on three servers. The report has no finding that says so.
 - 234 rated findings, but few fixes. Payroll has 166; 148 are Windows, .NET and Defender updates.
+
+### 23. OpenVAS scan without login
+
+- **Status:** stopped by Lanre at 99%, about 1:45 p.m. Complete for the four Linux servers. Partial for payroll.
+- **Reason:** one web check had been running on payroll for 17 minutes. Payroll has no website. The scan with a login repeats the same outside checks.
+
+| | QoD 70 and up (default view) | All results |
+|---|---|---|
+| Rated findings | 27 | 317 |
+| Critical | 5 | 54 |
+| Planted CVEs found | 1 of 10 (D1) | 3 of 10 (D1, M1, F1) |
+
+- **D1 Redis:** confirmed by an active check, QoD 100. The answer key said a login was needed. That was wrong.
+- **M1 Exim and F1 Samba:** found by version number only, QoD 30, so hidden in the default view. Nessus missed F1 even with a login.
+- **W1 Drupal:** missed. OpenVAS read the version only as "7", not 7.52.
+- **Weak settings:** D3, M4, W3 (status page and directory listing) and W4 found. M4 was never flagged by Nessus. Not found: M3, D4, D5, F3, F4, P3, P4, P5, P6.
+- **X1 decoy: false positives.** At QoD 30, OpenVAS lists 11 version-only OpenSSH findings on database. At least three are already fixed in the installed 1:8.4p1-5+deb11u7: CVE-2023-38408 (fixed in deb11u2), CVE-2021-41617 and CVE-2023-48795 (fixed in deb11u3). The rest are not checked yet. Sources: security-tracker.debian.org
+- **Out of support:** reported on all four Linux servers. Debian 11 ended 2026-08-31.
+- **To check:** CVE-2023-42118 on mail, QoD 80, version only. It needs libspf2.
+
+### 24. OpenVAS scan with login (provisional)
+
+- **Login check, 2:26 p.m.:** SSH worked on file, database, mail and web. SMB worked on payroll. WinRM to payroll failed.
+- **Export at 2:29 p.m., scan at 99%:** 195 rated findings: 56 Critical, 77 High, 49 Medium, 13 Low. The export still used QoD 70, so lower-confidence findings are missing.
+- **All results, read from the database at 2:44 p.m.:** 948 rated findings, 753 of them below QoD 70.
+- **Planted CVEs named: 9 of 10** in all results, 8 of 10 in the default view. M1, M2, W1, W2, D1, D2, F2, P2. The sudo flaw was confirmed by an active check, QoD 100, on all three servers.
+- **P1 PrintNightmare:** not named. OpenVAS reported the July 2021 monthly update, KB5004244, as missing.
+- **F1 Samba:** found at QoD 30, hidden in the default view.
+- **Weak settings:** D3, M4, W3 (status page) and W4. No change from scan 03 in the default view.
+- **X1 decoy:** no version-only findings in the default view.
 
 ## Decisions so far
 

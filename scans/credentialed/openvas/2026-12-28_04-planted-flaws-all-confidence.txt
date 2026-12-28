@@ -1,0 +1,30 @@
+Read from the OpenVAS database on scanner-1, 28 Dec 2026, about 2:44 p.m. New York time. Scan at 99%, payroll still running.
+
+Rated results by confidence (QoD | count)
+1|17
+30|736
+70|1
+80|128
+97|57
+98|4
+99|1
+100|4
+
+Planted flaws (server | QoD | check)
+10.20.2.4|30|Samba RCE Vulnerability (SambaCry)
+10.20.2.4|30|Samba RCE Vulnerability (SambaCry)
+10.20.2.4|97|Debian: Security Advisory (DLA-2534-1)
+10.20.2.4|100|Sudo Heap-Based Buffer Overflow Vulnerability (Baron Samedit) - Active Check
+10.20.2.5|97|Debian: Security Advisory (DSA-5059-1)
+10.20.2.5|97|Debian: Security Advisory (DSA-5081-1)
+10.20.2.5|100|Redis RCE Vulnerability (CVE-2022-0543) - Active Check
+10.20.2.6|30|Sudo Heap-Based Buffer Overflow Vulnerability (Baron Samedit) - Version Check
+10.20.2.6|30|Exim 4.87 - 4.91 RCE Vulnerability
+10.20.2.6|97|Debian: Security Advisory (DSA-4456-1)
+10.20.2.6|97|Debian: Security Advisory (DLA-2534-1)
+10.20.2.6|100|Sudo Heap-Based Buffer Overflow Vulnerability (Baron Samedit) - Active Check
+10.20.2.7|30|Sudo Heap-Based Buffer Overflow Vulnerability (Baron Samedit) - Version Check
+10.20.2.7|97|Debian: Security Advisory (DLA-2534-1)
+10.20.2.7|97|Debian: Security Advisory (DSA-4156-1)
+10.20.2.7|100|Sudo Heap-Based Buffer Overflow Vulnerability (Baron Samedit) - Active Check
+10.20.2.8|80|Microsoft Windows Multiple Vulnerabilities (KB4534273)

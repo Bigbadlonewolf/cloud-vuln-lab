@@ -18,7 +18,7 @@ All eight CVEs are on the CISA Known Exploited Vulnerabilities list (checked 202
 | M2 | mail | sudo 1.8.19p1-2.1 | CVE-2021-3156 | 1.8.19p1-2.1+deb9u3 | Yes |
 | W1 | web | Drupal 7.52-2 | CVE-2018-7600 | 7.52-2+deb9u3 | No |
 | W2 | web | sudo 1.8.19p1-2.1 | CVE-2021-3156 | 1.8.19p1-2.1+deb9u3 | Yes |
-| D1 | database | Redis 6.0.16-1+deb11u1 | CVE-2022-0543 | 6.0.16-1+deb11u2 | Yes |
+| D1 | database | Redis 6.0.16-1+deb11u1 | CVE-2022-0543 | 6.0.16-1+deb11u2 | Yes. Wrong: see below |
 | D2 | database | PolicyKit 0.105-31 | CVE-2021-4034 | 0.105-31+deb11u1 | Yes |
 | F1 | file | Samba 4.5.8+dfsg-1 | CVE-2017-7494 | 4.5.8+dfsg-2 | No |
 | F2 | file | sudo 1.8.19p1-2.1 | CVE-2021-3156 | 1.8.19p1-2.1+deb9u3 | Yes |
@@ -54,7 +54,7 @@ All eight CVEs are on the CISA Known Exploited Vulnerabilities list (checked 202
 - All ten planted CVE versions are installed. Each server checked its own on setup. See `BUILD-LOG.md`, entries 15 to 17.
 - Payroll is Windows build 17763.914. The fixes start at 17763.973 (P2) and 17763.2029 (P1).
 - P6 was set by the scan account script. It was not checked separately.
-- Still to prove: whether "login needed" holds for each scanner. It is an expectation until the scans run.
+- "Login needed" was an expectation set before the scans. It was wrong for D1: OpenVAS proved the Redis flaw without a login. The original answer is kept in the table to show the change.
 
 ## Approval
 

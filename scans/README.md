@@ -1,15 +1,23 @@
 # Scan reports
 
-**Lab simulation.** Reports exported from Nessus Professional trial 10.12.7 on 28 December 2026.
+**Lab simulation.** Four scans of the same five servers, 28 December 2026. Nessus Professional trial 10.12.7 and OpenVAS (Greenbone Community).
 
-| Scan | Report | Data |
+The two scanners side by side: [scanner comparison](../reports/SCANNER-COMPARISON.md).
+
+| Nessus scan | Report | Data |
 |---|---|---|
 | 01, no login | [HTML](non-credentialed/nessus/2026-12-28_01-nessus-no-login.html) | [CSV](non-credentialed/nessus/2026-12-28_01-nessus-no-login.csv) |
 | 02, with login | [HTML](credentialed/nessus/2026-12-28_02-nessus-with-login.html) | [CSV](credentialed/nessus/2026-12-28_02-nessus-with-login.csv) |
 
+| OpenVAS scan | Data | Note |
+|---|---|---|
+| 03, no login | [CSV](non-credentialed/openvas/2026-12-28_03-openvas-no-login.csv) | All confidence levels. Stopped at 99%, partial for payroll |
+| 04, with login | [CSV](credentialed/openvas/2026-12-28_04-openvas-with-login_qod70.csv) | Confidence 70 and up. Taken at 99% |
+| 04, planted flaws | [Text](credentialed/openvas/2026-12-28_04-planted-flaws-all-confidence.txt) | All confidence levels, read from the OpenVAS database |
+
 The HTML files are as Nessus made them. The trial cannot export CSV, so [nessus_html.py](../scripts/nessus_html.py) reads the HTML. It stops if its counts do not match the report's own totals.
 
-## Planted flaws: found or missed
+## Nessus: planted flaws found or missed
 
 | ID | Server | Flaw | No login | With login | Proof in scan 02 |
 |---|---|---|---|---|---|

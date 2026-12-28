@@ -10,8 +10,8 @@
 | 27 Dec | Network built, isolation proved | Done |
 | 28 Dec | Five servers built, clean snapshots taken | Done |
 | 28 Dec | Scanners built | Done |
-| 28 Dec | First scans | Nessus done, OpenVAS running |
-| 29 Dec | All scans done, scanners compared | Planned |
+| 28 Dec | First scans | Done, except OpenVAS on payroll |
+| 29 Dec | All scans done, scanners compared | First comparison done 28 Dec |
 | 30 Dec | Fixes ranked, approved and made | Planned |
 | 31 Dec | Second scan, reports, lab deleted | Planned |
 
@@ -45,7 +45,7 @@ R does the work. A makes the final decision. C is asked first. I is told after.
 ## Status report, 28 December 2026
 
 - **Overall:** on plan.
-- **Done:** network, five servers, two scanners, both Nessus scans.
-- **Now:** OpenVAS scan without a login.
-- **Next:** OpenVAS scan with a login, then the comparison.
+- **Done:** network, five servers, two scanners, four scans, first comparison.
+- **Now:** OpenVAS is finishing the payroll server.
+- **Next:** rank the findings, then approve fixes.
 - **Decision needed:** none today.

@@ -2,7 +2,7 @@
 
 ![Cloud Vulnerability Lab: Nessus found 0 of 10 planted flaws without a login and 9 of 10 with one](dashboard/social-preview.png)
 
-**Status: in progress, 28 December 2026.** Network, servers and scanners are built. Both Nessus scans are done. The first OpenVAS scan is done and not yet reviewed. Nothing has been fixed yet.
+**Status: in progress, 28 December 2026.** Network, servers and scanners are built. All four scans have results. The last OpenVAS scan is still finishing the payroll server. Nothing has been fixed yet.
 
 **This is a lab simulation.** Fake data only. No real company, customer or employee data.
 
@@ -12,20 +12,21 @@
 
 I built five weak servers in a private Google Cloud network. I planted 10 flaws: 8 different CVEs, with the sudo flaw on three servers. I also planted 13 weak settings and one decoy. Then I scanned to see what the tools would find.
 
-- Nessus without a login found **0 of 10** planted flaws.
-- Nessus with a login found **9 of 10**.
-- It missed one Samba flaw that I know is there. A clean scan is not proof of a clean server.
-- Logging in did not help with weak settings. Nessus rated 6 of 13 as a risk in both scans. One more was listed as information only. The other six were not flagged.
-- It did not flag the decoy, a patched program with an old version number. No false positive there.
-- Three servers run Debian 9, which is out of support. No finding in either report says so.
+- **With a login, each scanner found 9 of 10 planted flaws. They missed different ones. Together they found all 10.**
+- Without a login, Nessus found 0 of 10 and OpenVAS found 3 of 10.
+- Nessus missed a Samba flaw. OpenVAS did not name PrintNightmare.
+- OpenVAS found the Samba flaw at 30% confidence, so its default view hides it.
+- OpenVAS raised false alarms on the decoy, a patched program with an old version number. Nessus did not.
+- Five of the 13 weak settings were flagged by neither scanner.
+- All four Linux servers are out of support. OpenVAS said so. Nessus did not.
 
-Every result, with the line that proves it: [scan reports](scans/README.md).
+Full results: [scanner comparison](reports/SCANNER-COMPARISON.md). Proof: [scan reports](scans/README.md).
 
 ## Why this matters to a business
 
 A company can scan every week and still not know its real risk. If the scanner cannot log in, it reports very little, and the report looks good. This lab shows the size of that gap with an answer key written before the first scan.
 
-## Results so far
+## Nessus results
 
 | Severity | Without login | With login |
 |---|---|---|
@@ -60,9 +61,9 @@ All 8 planted CVEs are on the CISA list of flaws that attackers are known to use
 | 1 | Build the network and prove it is isolated | Done, 10 of 10 tests passed |
 | 2 | Build and plant five servers | Done |
 | 3 | Build the scanners | Done |
-| 4 | Scan without a login, then with one | Nessus done, OpenVAS under way |
-| 5 | Compare the scanners with the answer key | Next |
-| 6 | Rank what to fix first | Planned |
+| 4 | Scan without a login, then with one | Done, except OpenVAS on payroll |
+| 5 | Compare the scanners with the answer key | [First version done](reports/SCANNER-COMPARISON.md) |
+| 6 | Rank what to fix first | Next |
 | 7 | Approve, reject or accept each risk | Planned |
 | 8 | Fix | Planned |
 | 9 | Scan again and measure | Planned |
@@ -82,7 +83,7 @@ The full list is in [BUILD-LOG.md](docs/BUILD-LOG.md).
 - One person did every job. A real company would split them.
 - Five servers is a small test. The percentages will not be the same elsewhere.
 - I knew the answers before I scanned.
-- The no-login result depends on the scan settings. I used Nessus's Basic Network Scan with its defaults. Some of its checks for the Exim and Drupal flaws were switched off or blocked. See [why the no-login scan missed them](scans/README.md#why-the-no-login-scan-missed-exim-and-drupal).
+- The Nessus no-login result depends on the scan settings. I used Nessus's Basic Network Scan with its defaults. Some of its checks for the Exim and Drupal flaws were switched off or blocked. See [why the no-login scan missed them](scans/README.md#why-the-no-login-scan-missed-exim-and-drupal).
 - I used AI to help write the code and documents. I ran the builds and scans and made the decisions.
 
 ## Documents
@@ -96,6 +97,7 @@ The full list is in [BUILD-LOG.md](docs/BUILD-LOG.md).
 | How it maps to security frameworks | [CONTROL-MAPPING.md](governance/CONTROL-MAPPING.md) |
 | Who does what, and when | [PROGRAM-PLAN.md](program/PROGRAM-PLAN.md) |
 | What comes next | [ROADMAP.md](program/ROADMAP.md) |
+| How the scanners compare | [SCANNER-COMPARISON.md](reports/SCANNER-COMPARISON.md) |
 | Every step taken | [BUILD-LOG.md](docs/BUILD-LOG.md) |
 | The planted flaws | [KNOWN-ISSUES.md](docs/KNOWN-ISSUES.md) |
 

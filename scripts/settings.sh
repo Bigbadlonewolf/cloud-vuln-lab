@@ -35,7 +35,7 @@ esac
 
 # Runs on the target.
 TARGET=$(cat <<'T'
-export LC_ALL=C PATH=/usr/sbin:/usr/bin:/sbin:/bin
+umask 022; export LC_ALL=C PATH=/usr/sbin:/usr/bin:/sbin:/bin
 H=$(hostname -s); echo "START $H $(date -u)"
 ok()  { if eval "$2" >/dev/null 2>&1; then echo "PASS $1"; else echo "FAIL $1"; fi; }
 no()  { if eval "$2" >/dev/null 2>&1; then echo "FAIL $1"; else echo "PASS $1"; fi; }
@@ -49,7 +49,7 @@ database)
   sed -i -E '/^requirepass /d; s/^protected-mode .*/protected-mode yes/' /etc/redis/redis.conf
   echo "requirepass $REDIS_PW" >> /etc/redis/redis.conf
   systemctl restart redis-server
-  mkdir -p /etc/mysql/lab; cert /etc/mysql/lab/db mysql:mysql
+  install -d -m 755 /etc/mysql/lab; cert /etc/mysql/lab/db mysql:mysql
   printf '[mysqld]\nbind-address = 0.0.0.0\nssl_cert = /etc/mysql/lab/db.crt\nssl_key = /etc/mysql/lab/db.key\nrequire_secure_transport = ON\n' > /etc/mysql/mariadb.conf.d/99-lab.cnf
   systemctl restart mariadb; sleep 4
   mysql -e "ALTER USER 'labadmin'@'10.20.%' IDENTIFIED BY '$MARIA_PW' REQUIRE SSL; FLUSH PRIVILEGES;"

@@ -12,7 +12,7 @@ on()  { gcloud compute ssh "$1" --project="$LAB" --zone=$Z --tunnel-through-iap 
 
 # Runs as root on each new server.
 SETUP=$(cat <<'N'
-export DEBIAN_FRONTEND=noninteractive LC_ALL=C PATH=/usr/sbin:/usr/bin:/sbin:/bin
+umask 022; export DEBIAN_FRONTEND=noninteractive LC_ALL=C PATH=/usr/sbin:/usr/bin:/sbin:/bin
 ok() { if eval "$2" >/dev/null 2>&1; then echo "PASS $1"; else echo "FAIL $1"; fi; }
 no() { if eval "$2" >/dev/null 2>&1; then echo "FAIL $1"; else echo "PASS $1"; fi; }
 IP=$(hostname -I | awk '{print $1}')
@@ -31,7 +31,7 @@ if [ "$ROLE" = database ]; then
   apt-get install -y --no-install-recommends redis-server mariadb-server openssl
   sed -i -E '/^requirepass /d; s/^bind .*/bind 0.0.0.0/; s/^protected-mode .*/protected-mode yes/' /etc/redis/redis.conf
   echo "requirepass $REDIS_PW" >> /etc/redis/redis.conf; systemctl restart redis-server
-  mkdir -p /etc/mysql/lab
+  install -d -m 755 /etc/mysql/lab
   [ -s /etc/mysql/lab/db.key ] || openssl req -x509 -newkey rsa:2048 -nodes -days 30 -subj /CN=database-new.lab.bigbadlonewolf.com -keyout /etc/mysql/lab/db.key -out /etc/mysql/lab/db.crt
   chown mysql:mysql /etc/mysql/lab/db.*; chmod 600 /etc/mysql/lab/db.key
   printf '[mariadbd]\nbind-address = 0.0.0.0\nssl_cert = /etc/mysql/lab/db.crt\nssl_key = /etc/mysql/lab/db.key\nrequire_secure_transport = ON\n' > /etc/mysql/mariadb.conf.d/99-lab.cnf

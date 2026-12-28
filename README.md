@@ -6,7 +6,7 @@
 
 **This is a lab simulation.** Fake data only. No real company, customer or employee data.
 
-**Start here:** [What I set out to do](PRD.md) · [Network](architecture/NETWORK.md) · [Decisions](architecture/adr/README.md) · [Planted flaws](docs/KNOWN-ISSUES.md) · [Scan reports](scans/README.md) · [Build log](docs/BUILD-LOG.md)
+**Start here:** [What I set out to do](PRD.md) · [Network](architecture/NETWORK.md) · [Decisions](architecture/adr/README.md) · [Planted flaws](docs/KNOWN-ISSUES.md) · [Scan reports](scans/README.md) · [Evidence](evidence/README.md) · [Build log](docs/BUILD-LOG.md)
 
 ## Bottom line
 

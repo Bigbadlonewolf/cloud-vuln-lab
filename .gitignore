@@ -3,8 +3,7 @@
 *.tfplan
 terraform.tfvars
 backend.hcl
-evidence/
 
-# Local only: state, plans, real values, scan evidence
+# Local only: state, plans, real values
 *.tfvars
 __pycache__/

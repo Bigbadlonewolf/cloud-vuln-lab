@@ -1,0 +1,42 @@
+Output of scripts/patch.sh, 28 December 2026. Times are UTC. New York is 5 hours behind.
+
+===== mail
+START mail Mon Dec 28 20:21:08 UTC 2026
+PASS updates installed
+PASS CVE-2021-3156: sudo 1.8.19p1-2.1+deb9u3
+PASS CVE-2019-10149: exim4-daemon-light 4.89-2+deb9u8
+PASS mail (port 25) works
+PASS mailbox login (port 143) works
+INFO updates still waiting: 0
+INFO restart needed: running 4.9.0-18-amd64, installed 4.9.0-19-amd64
+END mail Mon Dec 28 20:21:57 UTC 2026
+
+===== database
+START database Mon Dec 28 20:23:49 UTC 2026
+PASS updates installed
+PASS CVE-2022-0543: redis-server 5:6.0.16-1+deb11u9
+PASS CVE-2021-4034: policykit-1 0.105-31+deb11u2
+PASS Redis works
+PASS MariaDB data works
+INFO updates still waiting: 0
+END database Mon Dec 28 20:24:07 UTC 2026
+
+===== file
+START file Mon Dec 28 20:24:45 UTC 2026
+PASS updates installed
+PASS CVE-2021-3156: sudo 1.8.19p1-2.1+deb9u3
+PASS CVE-2017-7494: samba 2:4.5.16+dfsg-1+deb9u4
+PASS file share works
+INFO updates still waiting: 0
+INFO restart needed: running 4.9.0-18-amd64, installed 4.9.0-19-amd64
+END file Mon Dec 28 20:25:37 UTC 2026
+
+===== web
+START web Mon Dec 28 20:26:28 UTC 2026
+PASS updates installed
+PASS CVE-2021-3156: sudo 1.8.19p1-2.1+deb9u3
+PASS CVE-2018-7600: drupal7 7.52-2+deb9u18
+PASS Drupal site works
+INFO updates still waiting: 0
+INFO restart needed: running 4.9.0-18-amd64, installed 4.9.0-19-amd64
+END web Mon Dec 28 20:27:14 UTC 2026

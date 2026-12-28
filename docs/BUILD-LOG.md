@@ -334,7 +334,7 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 ### 23. OpenVAS scan without login
 
 - **Status:** stopped by Lanre at 99%, about 1:45 p.m. Complete for the four Linux servers. Partial for payroll.
-- **Reason:** one web check had been running on payroll for 17 minutes. Payroll has no website. The scan with a login repeats the same outside checks.
+- **Reason:** one web check had been running on payroll for 17 minutes. At the time we believed payroll had no website. That was wrong: it runs a small web page, so the check was valid but slow. The scan with a login ran the same outside checks and finished.
 
 | | QoD 70 and up (default view) | All results |
 |---|---|---|

@@ -1,0 +1,17 @@
+Terraform results, 28 December 2026, afternoon.
+
+Remove Rapid7
+Plan: 0 to add, 0 to change, 4 to destroy.
+Apply complete! Resources: 0 added, 0 changed, 4 destroyed.
+
+Open the patch window, first try. The script stopped itself.
+Plan: 2 to add, 0 to change, 2 to destroy.
+STOP. Nothing was changed. Expected: Plan: 2 to add, 0 to change, 0 to destroy
+
+Open the patch window, after Rapid7 was removed
+Plan: 2 to add, 0 to change, 0 to destroy.
+Apply complete! Resources: 2 added, 0 changed, 0 destroyed.
+
+Close the patch window
+Plan: 0 to add, 0 to change, 2 to destroy.
+Apply complete! Resources: 0 added, 0 changed, 2 destroyed.

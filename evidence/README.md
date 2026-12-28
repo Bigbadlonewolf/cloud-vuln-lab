@@ -1,0 +1,16 @@
+# Evidence
+
+**Lab simulation.** Screenshots and outputs behind the claims in this repo. The full scan reports are in [scans](../scans/README.md).
+
+| Claim | Evidence |
+|---|---|
+| The first login scan failed, and its results were not used | [Screenshot](2026-12-28_nessus-02-first-run-login-failed.png): 0 succeeded, 2 failed |
+| The second login scan logged in to all five servers | [Screenshot](2026-12-28_nessus-02-login-passed-all-five.png) |
+| OpenVAS was loaded and ready | [Screenshot](2026-12-28_openvas-ready.png): 199,550 checks |
+| OpenVAS scan 03 was slow on the last server | [Screenshot](2026-12-28_openvas-03-at-99-percent.png) |
+| Scan 03 was stopped at 99% and scan 04 started | [Screenshot](2026-12-28_openvas-03-stopped-04-started.png) |
+| Four Linux servers were patched and still worked | [Output](2026-12-28_patch-results.txt) |
+| Internet access was opened for patching, then closed | [Output](2026-12-28_terraform-changes.txt) |
+| Missing Linux updates fell from 56 to 1 | [Screenshot](2026-12-28_nessus-05-after-patching.png) and [scan 05](../scans/README.md) |
+
+Account names, passwords and license codes are left out on purpose.

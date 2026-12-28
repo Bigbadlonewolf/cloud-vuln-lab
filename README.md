@@ -2,7 +2,7 @@
 
 ![Cloud Vulnerability Lab: Nessus found 0 of 10 planted flaws without a login and 9 of 10 with one](dashboard/social-preview.png)
 
-**Status: in progress, 28 December 2026.** Network, servers and scanners are built. All four scans are done. The four Linux servers are patched, and a new scan is checking the result. Payroll is not patched yet.
+**Status: in progress, 28 December 2026.** Network, servers and scanners are built. All four scans are done. The four Linux servers are patched, and a new scan confirmed it. Payroll is not patched yet.
 
 **This is a lab simulation.** Fake data only. No real company, customer or employee data.
 
@@ -12,6 +12,7 @@
 
 I built five weak servers in a private Google Cloud network. I planted 10 flaws: 8 different CVEs, with the sudo flaw on three servers. I also planted 13 weak settings and one decoy. Then I scanned to see what the tools would find.
 
+- **Patching cut Critical and High findings on the four Linux servers from 46 to 2 in one afternoon.** See the [results](reports/RESULTS-LINUX-PATCHING.md).
 - **With a login, each scanner found 9 of 10 planted flaws. They missed different ones. Together they found all 10.**
 - Without a login, Nessus found 0 of 10 and OpenVAS found 3 of 10.
 - Nessus missed a Samba flaw. OpenVAS did not name PrintNightmare.
@@ -66,7 +67,7 @@ All 8 planted CVEs are on the CISA list of flaws that attackers are known to use
 | 6 | Rank what to fix first | [Done](reports/FIX-PLAN.md) |
 | 7 | Approve, reject or accept each risk | Patches approved, settings waiting |
 | 8 | Fix | Linux patched 28 Dec, payroll next |
-| 9 | Scan again and measure | Started |
+| 9 | Scan again and measure | [Linux done](reports/RESULTS-LINUX-PATCHING.md), except Samba |
 | 10 | Report, then delete the lab | Planned |
 
 ## What went wrong

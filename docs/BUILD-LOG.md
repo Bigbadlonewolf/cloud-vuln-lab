@@ -36,7 +36,8 @@ Account names, billing IDs and passwords are left out on purpose.
 | 24 | Phase 4: OpenVAS scan with login | 2026-12-28 | DONE |
 | 25 | Phases 5 and 6: compare and rank | 2026-12-28 | DONE |
 | 26 | Remove Rapid7, open the patch window | 2026-12-28 | DONE |
-| 27 | Phase 8: patch the four Linux servers | 2026-12-28 | DONE. Rescan not confirmed yet |
+| 27 | Phase 8: patch the four Linux servers | 2026-12-28 | DONE |
+| 28 | Phase 9: Nessus rescan | 2026-12-28 | DONE. Samba still needs OpenVAS |
 
 All five target servers are built and planted. They have no external IPs.
 
@@ -392,6 +393,17 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 - **Still open:** payroll, and all weak settings.
 - **Window closed again:** 0 added, 0 changed, 2 destroyed.
 - **Snapshots:** before-fix-mail, before-fix-database, before-fix-file, before-fix-web. Delete at the end.
+
+## Phase 9: scan again
+
+### 28. Nessus scan after patching Linux
+- **Scan:** `05 Nessus - Linux after patching`, 3:48 to 4:09 p.m., with login. Payroll was included by accident and was not patched.
+- **Login:** worked on all five servers.
+- **Result, four Linux servers:** Critical and High from 46 to 2. Missing Debian updates from 56 to 1. No new findings.
+- **Confirmed fixed:** M1, M2, W1, W2, D1, D2, F2.
+- **Not confirmed:** F1 Samba. Nessus never reported it. OpenVAS must confirm.
+- **Left:** `libdbi-perl` on database. The server uses Debian archives frozen at 30 August 2026, which is the likely reason.
+- **Details:** `reports/RESULTS-LINUX-PATCHING.md`
 
 ## Decisions so far
 

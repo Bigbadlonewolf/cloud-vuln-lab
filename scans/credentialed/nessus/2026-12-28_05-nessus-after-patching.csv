@@ -1,0 +1,584 @@
+host,severity,cvss3,vpr,epss,plugin,name
+10.20.2.4,High,7.5,-,-,42411,Microsoft Windows SMB Shares Unprivileged Access
+10.20.2.4,Medium,5.9,-,-,187315,SSH Terrapin Prefix Truncation Weakness (CVE-2023-48795)
+10.20.2.4,Medium,5.3,-,-,57608,SMB Signing not required
+10.20.2.4,Info,N/A,-,-,156000,Apache Log4j Installed (Linux / Unix)
+10.20.2.4,Info,N/A,-,-,34098,BIOS Info (SSH)
+10.20.2.4,Info,N/A,-,-,39520,Backported Security Patch Detection (SSH)
+10.20.2.4,Info,N/A,-,-,45590,Common Platform Enumeration (CPE)
+10.20.2.4,Info,N/A,-,-,182774,Curl Installed (Linux / Unix)
+10.20.2.4,Info,N/A,-,-,55472,Device Hostname
+10.20.2.4,Info,N/A,-,-,54615,Device Type
+10.20.2.4,Info,N/A,-,-,25203,Enumerate IPv4 Interfaces via SSH
+10.20.2.4,Info,N/A,-,-,25202,Enumerate IPv6 Interfaces via SSH
+10.20.2.4,Info,N/A,-,-,33276,Enumerate MAC Addresses via SSH
+10.20.2.4,Info,N/A,-,-,170170,Enumerate the Network Interface configuration via SSH
+10.20.2.4,Info,N/A,-,-,179200,Enumerate the Network Routing configuration via SSH
+10.20.2.4,Info,N/A,-,-,168980,Enumerate the PATH Variables
+10.20.2.4,Info,N/A,-,-,86420,Ethernet MAC Addresses
+10.20.2.4,Info,N/A,-,-,99169,Google Cloud Platform Compute Engine Instance Metadata Enumeration (Unix)
+10.20.2.4,Info,N/A,-,-,12053,Host Fully Qualified Domain Name (FQDN) Resolution
+10.20.2.4,Info,N/A,-,-,171410,IP Assignment Method Detection
+10.20.2.4,Info,N/A,-,-,151883,Libgcrypt Installed (Linux/UNIX)
+10.20.2.4,Info,N/A,-,-,333918,Linux Environment Variable Enumeration
+10.20.2.4,Info,N/A,-,-,157358,Linux Mounted Devices
+10.20.2.4,Info,N/A,-,-,193143,Linux Time Zone Information
+10.20.2.4,Info,N/A,-,-,95928,Linux User List Enumeration
+10.20.2.4,Info,N/A,-,-,17651,Microsoft Windows SMB : Obtains the Password Policy
+10.20.2.4,Info,N/A,-,-,10859,Microsoft Windows SMB LsaQueryInformationPolicy Function SID Enumeration
+10.20.2.4,Info,N/A,-,-,10785,Microsoft Windows SMB NativeLanManager Remote System Information Disclosure
+10.20.2.4,Info,N/A,-,-,11011,Microsoft Windows SMB Service Detection
+10.20.2.4,Info,N/A,-,-,60119,Microsoft Windows SMB Share Permissions Enumeration
+10.20.2.4,Info,N/A,-,-,10395,Microsoft Windows SMB Shares Enumeration
+10.20.2.4,Info,N/A,-,-,100871,Microsoft Windows SMB Versions Supported (remote check)
+10.20.2.4,Info,N/A,-,-,106716,Microsoft Windows SMB2 and SMB3 Dialects Supported (remote check)
+10.20.2.4,Info,N/A,-,-,19506,Nessus Scan Information
+10.20.2.4,Info,N/A,-,-,64582,Netstat Connection Information
+10.20.2.4,Info,N/A,-,-,14272,Netstat Portscanner (SSH)
+10.20.2.4,Info,N/A,-,-,10884,Network Time Protocol (NTP) Server Detection
+10.20.2.4,Info,N/A,-,-,209654,OS Fingerprints Detected
+10.20.2.4,Info,N/A,-,-,11936,OS Identification
+10.20.2.4,Info,N/A,-,-,97993,OS Identification and Installed Software Enumeration over SSH v2 (Using New SSH Library)
+10.20.2.4,Info,N/A,-,-,117887,OS Security Patch Assessment Available
+10.20.2.4,Info,N/A,-,-,181418,OpenSSH Detection
+10.20.2.4,Info,N/A,-,-,168007,OpenSSL Installed (Linux)
+10.20.2.4,Info,N/A,-,-,179139,Package Manager Packages Report (nix)
+10.20.2.4,Info,N/A,-,-,66334,Patch Report
+10.20.2.4,Info,N/A,-,-,164122,Python Installed Packages
+10.20.2.4,Info,N/A,-,-,277650,Remote Services Not Using Post-Quantum Ciphers
+10.20.2.4,Info,N/A,-,-,10860,SMB Use Host SID to Enumerate Local Users
+10.20.2.4,Info,N/A,-,-,70657,SSH Algorithms and Languages Supported
+10.20.2.4,Info,N/A,-,-,102094,SSH Commands Require Privilege Escalation
+10.20.2.4,Info,N/A,-,-,149334,SSH Password Authentication Accepted
+10.20.2.4,Info,N/A,-,-,10881,SSH Protocol Versions Supported
+10.20.2.4,Info,N/A,-,-,90707,SSH SCP Protocol Detection
+10.20.2.4,Info,N/A,-,-,153588,SSH SHA-1 HMAC Algorithms Enabled
+10.20.2.4,Info,N/A,-,-,10267,SSH Server Type and Version Information
+10.20.2.4,Info,N/A,-,-,25240,Samba Server Detection
+10.20.2.4,Info,N/A,-,-,104887,Samba Version
+10.20.2.4,Info,N/A,-,-,96982,Server Message Block (SMB) Protocol Version 1 Enabled (uncredentialed check)
+10.20.2.4,Info,N/A,-,-,22964,Service Detection
+10.20.2.4,Info,N/A,-,-,298387,Shor's Harvest Now Decrypt Later
+10.20.2.4,Info,N/A,-,-,22869,Software Enumeration (SSH)
+10.20.2.4,Info,N/A,-,-,25220,TCP/IP Timestamps Supported
+10.20.2.4,Info,N/A,-,-,110385,Target Credential Issues by Authentication Protocol - Insufficient Privilege
+10.20.2.4,Info,N/A,-,-,104410,Target Credential Status by Authentication Protocol - Failure for Provided Credentials
+10.20.2.4,Info,N/A,-,-,141118,Target Credential Status by Authentication Protocol - Valid Credentials Provided
+10.20.2.4,Info,N/A,-,-,56468,Time of Last System Startup
+10.20.2.4,Info,N/A,-,-,10287,Traceroute Information
+10.20.2.4,Info,N/A,-,-,192709,Tukaani XZ Utils Installed (Linux / Unix)
+10.20.2.4,Info,N/A,-,-,110483,Unix / Linux Running Processes Information
+10.20.2.4,Info,N/A,-,-,152743,Unix Software Discovery Commands Not Available
+10.20.2.4,Info,N/A,-,-,189731,Vim Installed (Linux)
+10.20.2.4,Info,N/A,-,-,10150,Windows NetBIOS / SMB Remote Host Information Disclosure
+10.20.2.4,Info,N/A,-,-,182848,libcurl Installed (Linux / Unix)
+10.20.2.5,Critical,9.8,-,-,100634,Redis Server Unprotected by Password Authentication
+10.20.2.5,Medium,6.1,-,-,341671,Debian dla-4764 : libdbi-perl - security update
+10.20.2.5,Info,N/A,-,-,156000,Apache Log4j Installed (Linux / Unix)
+10.20.2.5,Info,N/A,-,-,34098,BIOS Info (SSH)
+10.20.2.5,Info,N/A,-,-,39520,Backported Security Patch Detection (SSH)
+10.20.2.5,Info,N/A,-,-,45590,Common Platform Enumeration (CPE)
+10.20.2.5,Info,N/A,-,-,182774,Curl Installed (Linux / Unix)
+10.20.2.5,Info,N/A,-,-,55472,Device Hostname
+10.20.2.5,Info,N/A,-,-,54615,Device Type
+10.20.2.5,Info,N/A,-,-,25203,Enumerate IPv4 Interfaces via SSH
+10.20.2.5,Info,N/A,-,-,25202,Enumerate IPv6 Interfaces via SSH
+10.20.2.5,Info,N/A,-,-,33276,Enumerate MAC Addresses via SSH
+10.20.2.5,Info,N/A,-,-,170170,Enumerate the Network Interface configuration via SSH
+10.20.2.5,Info,N/A,-,-,179200,Enumerate the Network Routing configuration via SSH
+10.20.2.5,Info,N/A,-,-,168980,Enumerate the PATH Variables
+10.20.2.5,Info,N/A,-,-,86420,Ethernet MAC Addresses
+10.20.2.5,Info,N/A,-,-,99169,Google Cloud Platform Compute Engine Instance Metadata Enumeration (Unix)
+10.20.2.5,Info,N/A,-,-,12053,Host Fully Qualified Domain Name (FQDN) Resolution
+10.20.2.5,Info,N/A,-,-,171410,IP Assignment Method Detection
+10.20.2.5,Info,N/A,-,-,151883,Libgcrypt Installed (Linux/UNIX)
+10.20.2.5,Info,N/A,-,-,333918,Linux Environment Variable Enumeration
+10.20.2.5,Info,N/A,-,-,157358,Linux Mounted Devices
+10.20.2.5,Info,N/A,-,-,193143,Linux Time Zone Information
+10.20.2.5,Info,N/A,-,-,95928,Linux User List Enumeration
+10.20.2.5,Info,N/A,-,-,130626,MariaDB Client/Server Installed (Linux)
+10.20.2.5,Info,N/A,-,-,10719,MySQL Server Detection
+10.20.2.5,Info,N/A,-,-,19506,Nessus Scan Information
+10.20.2.5,Info,N/A,-,-,64582,Netstat Connection Information
+10.20.2.5,Info,N/A,-,-,14272,Netstat Portscanner (SSH)
+10.20.2.5,Info,N/A,-,-,209654,OS Fingerprints Detected
+10.20.2.5,Info,N/A,-,-,11936,OS Identification
+10.20.2.5,Info,N/A,-,-,97993,OS Identification and Installed Software Enumeration over SSH v2 (Using New SSH Library)
+10.20.2.5,Info,N/A,-,-,117887,OS Security Patch Assessment Available
+10.20.2.5,Info,N/A,-,-,181418,OpenSSH Detection
+10.20.2.5,Info,N/A,-,-,168007,OpenSSL Installed (Linux)
+10.20.2.5,Info,N/A,-,-,179139,Package Manager Packages Report (nix)
+10.20.2.5,Info,N/A,-,-,66334,Patch Report
+10.20.2.5,Info,N/A,-,-,164122,Python Installed Packages
+10.20.2.5,Info,N/A,-,-,321958,Redis Installed (Linux)
+10.20.2.5,Info,N/A,-,-,100635,Redis Server Detection
+10.20.2.5,Info,N/A,-,-,277650,Remote Services Not Using Post-Quantum Ciphers
+10.20.2.5,Info,N/A,-,-,70657,SSH Algorithms and Languages Supported
+10.20.2.5,Info,N/A,-,-,102094,SSH Commands Require Privilege Escalation
+10.20.2.5,Info,N/A,-,-,149334,SSH Password Authentication Accepted
+10.20.2.5,Info,N/A,-,-,10881,SSH Protocol Versions Supported
+10.20.2.5,Info,N/A,-,-,90707,SSH SCP Protocol Detection
+10.20.2.5,Info,N/A,-,-,153588,SSH SHA-1 HMAC Algorithms Enabled
+10.20.2.5,Info,N/A,-,-,10267,SSH Server Type and Version Information
+10.20.2.5,Info,N/A,-,-,22964,Service Detection
+10.20.2.5,Info,N/A,-,-,17975,Service Detection (GET request)
+10.20.2.5,Info,N/A,-,-,298387,Shor's Harvest Now Decrypt Later
+10.20.2.5,Info,N/A,-,-,22869,Software Enumeration (SSH)
+10.20.2.5,Info,N/A,-,-,25220,TCP/IP Timestamps Supported
+10.20.2.5,Info,N/A,-,-,110385,Target Credential Issues by Authentication Protocol - Insufficient Privilege
+10.20.2.5,Info,N/A,-,-,141118,Target Credential Status by Authentication Protocol - Valid Credentials Provided
+10.20.2.5,Info,N/A,-,-,56468,Time of Last System Startup
+10.20.2.5,Info,N/A,-,-,10287,Traceroute Information
+10.20.2.5,Info,N/A,-,-,192709,Tukaani XZ Utils Installed (Linux / Unix)
+10.20.2.5,Info,N/A,-,-,110483,Unix / Linux Running Processes Information
+10.20.2.5,Info,N/A,-,-,152743,Unix Software Discovery Commands Not Available
+10.20.2.5,Info,N/A,-,-,189731,Vim Installed (Linux)
+10.20.2.5,Info,N/A,-,-,182848,libcurl Installed (Linux / Unix)
+10.20.2.6,Medium,5.9,-,-,187315,SSH Terrapin Prefix Truncation Weakness (CVE-2023-48795)
+10.20.2.6,Info,N/A,-,-,156000,Apache Log4j Installed (Linux / Unix)
+10.20.2.6,Info,N/A,-,-,34098,BIOS Info (SSH)
+10.20.2.6,Info,N/A,-,-,39520,Backported Security Patch Detection (SSH)
+10.20.2.6,Info,N/A,-,-,45590,Common Platform Enumeration (CPE)
+10.20.2.6,Info,N/A,-,-,182774,Curl Installed (Linux / Unix)
+10.20.2.6,Info,N/A,-,-,55472,Device Hostname
+10.20.2.6,Info,N/A,-,-,54615,Device Type
+10.20.2.6,Info,N/A,-,-,25203,Enumerate IPv4 Interfaces via SSH
+10.20.2.6,Info,N/A,-,-,25202,Enumerate IPv6 Interfaces via SSH
+10.20.2.6,Info,N/A,-,-,33276,Enumerate MAC Addresses via SSH
+10.20.2.6,Info,N/A,-,-,170170,Enumerate the Network Interface configuration via SSH
+10.20.2.6,Info,N/A,-,-,179200,Enumerate the Network Routing configuration via SSH
+10.20.2.6,Info,N/A,-,-,168980,Enumerate the PATH Variables
+10.20.2.6,Info,N/A,-,-,86420,Ethernet MAC Addresses
+10.20.2.6,Info,N/A,-,-,99169,Google Cloud Platform Compute Engine Instance Metadata Enumeration (Unix)
+10.20.2.6,Info,N/A,-,-,12053,Host Fully Qualified Domain Name (FQDN) Resolution
+10.20.2.6,Info,N/A,-,-,11414,IMAP Service Banner Retrieval
+10.20.2.6,Info,N/A,-,-,171410,IP Assignment Method Detection
+10.20.2.6,Info,N/A,-,-,151883,Libgcrypt Installed (Linux/UNIX)
+10.20.2.6,Info,N/A,-,-,333918,Linux Environment Variable Enumeration
+10.20.2.6,Info,N/A,-,-,157358,Linux Mounted Devices
+10.20.2.6,Info,N/A,-,-,193143,Linux Time Zone Information
+10.20.2.6,Info,N/A,-,-,95928,Linux User List Enumeration
+10.20.2.6,Info,N/A,-,-,19506,Nessus Scan Information
+10.20.2.6,Info,N/A,-,-,64582,Netstat Connection Information
+10.20.2.6,Info,N/A,-,-,14272,Netstat Portscanner (SSH)
+10.20.2.6,Info,N/A,-,-,10884,Network Time Protocol (NTP) Server Detection
+10.20.2.6,Info,N/A,-,-,209654,OS Fingerprints Detected
+10.20.2.6,Info,N/A,-,-,11936,OS Identification
+10.20.2.6,Info,N/A,-,-,97993,OS Identification and Installed Software Enumeration over SSH v2 (Using New SSH Library)
+10.20.2.6,Info,N/A,-,-,117887,OS Security Patch Assessment Available
+10.20.2.6,Info,N/A,-,-,181418,OpenSSH Detection
+10.20.2.6,Info,N/A,-,-,168007,OpenSSL Installed (Linux)
+10.20.2.6,Info,N/A,-,-,179139,Package Manager Packages Report (nix)
+10.20.2.6,Info,N/A,-,-,66334,Patch Report
+10.20.2.6,Info,N/A,-,-,164122,Python Installed Packages
+10.20.2.6,Info,N/A,-,-,277650,Remote Services Not Using Post-Quantum Ciphers
+10.20.2.6,Info,N/A,-,-,10263,SMTP Server Detection
+10.20.2.6,Info,N/A,-,-,70657,SSH Algorithms and Languages Supported
+10.20.2.6,Info,N/A,-,-,102094,SSH Commands Require Privilege Escalation
+10.20.2.6,Info,N/A,-,-,149334,SSH Password Authentication Accepted
+10.20.2.6,Info,N/A,-,-,10881,SSH Protocol Versions Supported
+10.20.2.6,Info,N/A,-,-,90707,SSH SCP Protocol Detection
+10.20.2.6,Info,N/A,-,-,153588,SSH SHA-1 HMAC Algorithms Enabled
+10.20.2.6,Info,N/A,-,-,10267,SSH Server Type and Version Information
+10.20.2.6,Info,N/A,-,-,22964,Service Detection
+10.20.2.6,Info,N/A,-,-,298387,Shor's Harvest Now Decrypt Later
+10.20.2.6,Info,N/A,-,-,22869,Software Enumeration (SSH)
+10.20.2.6,Info,N/A,-,-,25220,TCP/IP Timestamps Supported
+10.20.2.6,Info,N/A,-,-,110385,Target Credential Issues by Authentication Protocol - Insufficient Privilege
+10.20.2.6,Info,N/A,-,-,141118,Target Credential Status by Authentication Protocol - Valid Credentials Provided
+10.20.2.6,Info,N/A,-,-,56468,Time of Last System Startup
+10.20.2.6,Info,N/A,-,-,10287,Traceroute Information
+10.20.2.6,Info,N/A,-,-,192709,Tukaani XZ Utils Installed (Linux / Unix)
+10.20.2.6,Info,N/A,-,-,110483,Unix / Linux Running Processes Information
+10.20.2.6,Info,N/A,-,-,152743,Unix Software Discovery Commands Not Available
+10.20.2.6,Info,N/A,-,-,189731,Vim Installed (Linux)
+10.20.2.6,Info,N/A,-,-,182848,libcurl Installed (Linux / Unix)
+10.20.2.7,Medium,6.5,-,-,142960,HSTS Missing From HTTPS Server (RFC 6797)
+10.20.2.7,Medium,6.5,-,-,51192,SSL Certificate Cannot Be Trusted
+10.20.2.7,Medium,6.5,-,-,57582,SSL Self-Signed Certificate
+10.20.2.7,Medium,6.5,-,-,104743,TLS Version 1.0 Protocol Detection
+10.20.2.7,Medium,6.5,-,-,157288,TLS Version 1.1 Deprecated Protocol
+10.20.2.7,Medium,5.9,-,-,187315,SSH Terrapin Prefix Truncation Weakness (CVE-2023-48795)
+10.20.2.7,Medium,5.3,-,-,10677,Apache mod_status /server-status Information Disclosure
+10.20.2.7,Info,N/A,-,-,141394,Apache HTTP Server Installed (Linux)
+10.20.2.7,Info,N/A,-,-,142640,Apache HTTP Server Site Enumeration
+10.20.2.7,Info,N/A,-,-,48204,Apache HTTP Server Version
+10.20.2.7,Info,N/A,-,-,156000,Apache Log4j Installed (Linux / Unix)
+10.20.2.7,Info,N/A,-,-,34098,BIOS Info (SSH)
+10.20.2.7,Info,N/A,-,-,39520,Backported Security Patch Detection (SSH)
+10.20.2.7,Info,N/A,-,-,39521,Backported Security Patch Detection (WWW)
+10.20.2.7,Info,N/A,-,-,45590,Common Platform Enumeration (CPE)
+10.20.2.7,Info,N/A,-,-,182774,Curl Installed (Linux / Unix)
+10.20.2.7,Info,N/A,-,-,55472,Device Hostname
+10.20.2.7,Info,N/A,-,-,54615,Device Type
+10.20.2.7,Info,N/A,-,-,18638,Drupal Software Detection
+10.20.2.7,Info,N/A,-,-,25203,Enumerate IPv4 Interfaces via SSH
+10.20.2.7,Info,N/A,-,-,25202,Enumerate IPv6 Interfaces via SSH
+10.20.2.7,Info,N/A,-,-,33276,Enumerate MAC Addresses via SSH
+10.20.2.7,Info,N/A,-,-,170170,Enumerate the Network Interface configuration via SSH
+10.20.2.7,Info,N/A,-,-,179200,Enumerate the Network Routing configuration via SSH
+10.20.2.7,Info,N/A,-,-,168980,Enumerate the PATH Variables
+10.20.2.7,Info,N/A,-,-,86420,Ethernet MAC Addresses
+10.20.2.7,Info,N/A,-,-,99169,Google Cloud Platform Compute Engine Instance Metadata Enumeration (Unix)
+10.20.2.7,Info,N/A,-,-,84502,HSTS Missing From HTTPS Server
+10.20.2.7,Info,N/A,-,-,10107,HTTP Server Type and Version
+10.20.2.7,Info,N/A,-,-,12053,Host Fully Qualified Domain Name (FQDN) Resolution
+10.20.2.7,Info,N/A,-,-,24260,HyperText Transfer Protocol (HTTP) Information
+10.20.2.7,Info,N/A,-,-,171410,IP Assignment Method Detection
+10.20.2.7,Info,N/A,-,-,151883,Libgcrypt Installed (Linux/UNIX)
+10.20.2.7,Info,N/A,-,-,333918,Linux Environment Variable Enumeration
+10.20.2.7,Info,N/A,-,-,157358,Linux Mounted Devices
+10.20.2.7,Info,N/A,-,-,193143,Linux Time Zone Information
+10.20.2.7,Info,N/A,-,-,95928,Linux User List Enumeration
+10.20.2.7,Info,N/A,-,-,130626,MariaDB Client/Server Installed (Linux)
+10.20.2.7,Info,N/A,-,-,19506,Nessus Scan Information
+10.20.2.7,Info,N/A,-,-,64582,Netstat Connection Information
+10.20.2.7,Info,N/A,-,-,14272,Netstat Portscanner (SSH)
+10.20.2.7,Info,N/A,-,-,10884,Network Time Protocol (NTP) Server Detection
+10.20.2.7,Info,N/A,-,-,209654,OS Fingerprints Detected
+10.20.2.7,Info,N/A,-,-,11936,OS Identification
+10.20.2.7,Info,N/A,-,-,97993,OS Identification and Installed Software Enumeration over SSH v2 (Using New SSH Library)
+10.20.2.7,Info,N/A,-,-,117887,OS Security Patch Assessment Available
+10.20.2.7,Info,N/A,-,-,181418,OpenSSH Detection
+10.20.2.7,Info,N/A,-,-,50845,OpenSSL Detection
+10.20.2.7,Info,N/A,-,-,168007,OpenSSL Installed (Linux)
+10.20.2.7,Info,N/A,-,-,216936,PHP Scripting Language Installed (Unix)
+10.20.2.7,Info,N/A,-,-,179139,Package Manager Packages Report (nix)
+10.20.2.7,Info,N/A,-,-,66334,Patch Report
+10.20.2.7,Info,N/A,-,-,164122,Python Installed Packages
+10.20.2.7,Info,N/A,-,-,277650,Remote Services Not Using Post-Quantum Ciphers
+10.20.2.7,Info,N/A,-,-,70657,SSH Algorithms and Languages Supported
+10.20.2.7,Info,N/A,-,-,102094,SSH Commands Require Privilege Escalation
+10.20.2.7,Info,N/A,-,-,149334,SSH Password Authentication Accepted
+10.20.2.7,Info,N/A,-,-,10881,SSH Protocol Versions Supported
+10.20.2.7,Info,N/A,-,-,90707,SSH SCP Protocol Detection
+10.20.2.7,Info,N/A,-,-,153588,SSH SHA-1 HMAC Algorithms Enabled
+10.20.2.7,Info,N/A,-,-,10267,SSH Server Type and Version Information
+10.20.2.7,Info,N/A,-,-,56984,SSL / TLS Versions Supported
+10.20.2.7,Info,N/A,-,-,10863,SSL Certificate Information
+10.20.2.7,Info,N/A,-,-,70544,SSL Cipher Block Chaining Cipher Suites Supported
+10.20.2.7,Info,N/A,-,-,21643,SSL Cipher Suites Supported
+10.20.2.7,Info,N/A,-,-,57041,SSL Perfect Forward Secrecy Cipher Suites Supported
+10.20.2.7,Info,N/A,-,-,156899,SSL/TLS Recommended Cipher Suites
+10.20.2.7,Info,N/A,-,-,22964,Service Detection
+10.20.2.7,Info,N/A,-,-,298387,Shor's Harvest Now Decrypt Later
+10.20.2.7,Info,N/A,-,-,22869,Software Enumeration (SSH)
+10.20.2.7,Info,N/A,-,-,25220,TCP/IP Timestamps Supported
+10.20.2.7,Info,N/A,-,-,84821,TLS ALPN Supported Protocol Enumeration
+10.20.2.7,Info,N/A,-,-,277654,TLS Supported Groups
+10.20.2.7,Info,N/A,-,-,121010,TLS Version 1.1 Protocol Detection
+10.20.2.7,Info,N/A,-,-,136318,TLS Version 1.2 Protocol Detection
+10.20.2.7,Info,N/A,-,-,110385,Target Credential Issues by Authentication Protocol - Insufficient Privilege
+10.20.2.7,Info,N/A,-,-,141118,Target Credential Status by Authentication Protocol - Valid Credentials Provided
+10.20.2.7,Info,N/A,-,-,56468,Time of Last System Startup
+10.20.2.7,Info,N/A,-,-,10287,Traceroute Information
+10.20.2.7,Info,N/A,-,-,192709,Tukaani XZ Utils Installed (Linux / Unix)
+10.20.2.7,Info,N/A,-,-,110483,Unix / Linux Running Processes Information
+10.20.2.7,Info,N/A,-,-,152743,Unix Software Discovery Commands Not Available
+10.20.2.7,Info,N/A,-,-,189731,Vim Installed (Linux)
+10.20.2.7,Info,N/A,-,-,10302,Web Server robots.txt Information Disclosure
+10.20.2.7,Info,N/A,-,-,182848,libcurl Installed (Linux / Unix)
+10.20.2.8,Critical,9.9,-,-,136501,KB4551853: Windows 10 Version 1809 and Windows Server 2019 May 2020 Security Update
+10.20.2.8,Critical,9.9,-,-,143561,KB4592440: Windows 10 Version 1809 and Windows Server 2019 December 2020 Security Update
+10.20.2.8,Critical,9.9,-,-,151588,KB5004244: Windows 10 version 1809 / Windows Server 2019 Security Update (July 2021)
+10.20.2.8,Critical,9.9,-,-,152435,KB5005030: Windows 10 Version 1809 and Windows Server 2019 Security Update (August 2021)
+10.20.2.8,Critical,9.9,-,-,270378,KB5066586: Windows 10 version 1809 / Windows Server 2019 Security Update (October 2025)
+10.20.2.8,Critical,9.8,-,-,137253,Adobe Flash Player <= 32.0.0.371 (APSB20-30)
+10.20.2.8,Critical,9.8,-,-,132859,KB4534273: Windows 10 Version 1809 and Windows Server 2019 January 2020 Security Update
+10.20.2.8,Critical,9.8,-,-,134368,KB4538461: Windows 10 Version 1809 and Windows Server 2019 March 2020 Security Update
+10.20.2.8,Critical,9.8,-,-,137265,KB4561600: Security update for Adobe Flash Player (June 2020)
+10.20.2.8,Critical,9.8,-,-,142693,KB4586793: Windows 10 Version 1809 and Windows Server 2019 November 2020 Security Update
+10.20.2.8,Critical,9.8,-,-,144887,KB4598230: Windows 10 Version 1809 and Windows Server 2019 January 2021 Security Update
+10.20.2.8,Critical,9.8,-,-,156071,KB5008218: Windows 10 version 1809 / Windows Server 2019 Security Update (December 2021)
+10.20.2.8,Critical,9.8,-,-,156621,KB5009557: Windows 10 Version 1809 and Windows Server 2019 Security Update (January 2022)
+10.20.2.8,Critical,9.8,-,-,159675,KB5012647: Windows 10 version 1809 / Windows Server 2019 Security Update (April 2022)
+10.20.2.8,Critical,9.8,-,-,163946,KB5016623: Windows 10 version 1809 / Windows Server 2019 Security Update (August 2022)
+10.20.2.8,Critical,9.8,-,-,164997,KB5017315: Windows 10 version 1809 / Windows Server 2019 Security Update (September 2022)
+10.20.2.8,Critical,9.8,-,-,171441,KB5022840: Windows 10 version 1809 / Windows Server 2019 Security Update (February 2023)
+10.20.2.8,Critical,9.8,-,-,172533,KB5023702: Windows 10 version 1809 / Windows Server 2019 Security Update (March 2023)
+10.20.2.8,Critical,9.8,-,-,174108,KB5025229: Windows 10 version 1809 / Windows Server 2019 Security Update (April 2023)
+10.20.2.8,Critical,9.8,-,-,175347,KB5026362: Windows 10 version 1809 / Windows Server 2019 Security Update (May 2023)
+10.20.2.8,Critical,9.8,-,-,177247,KB5027222: Windows 10 version 1809 / Windows Server 2019 Security Update (June 2023)
+10.20.2.8,Critical,9.8,-,-,178150,KB5028168: Windows 10 version 1809 / Windows Server 2019 Security Update (July 2023)
+10.20.2.8,Critical,9.8,-,-,179487,KB5029247: Windows 10 version 1809 / Windows Server 2019 Security Update (August 2023)
+10.20.2.8,Critical,9.8,-,-,182865,KB5031361: Windows 10 version 1809 / Windows Server 2019 Security Update (October 2023)
+10.20.2.8,Critical,9.8,-,-,185579,KB5032196: Windows 10 version 1809 / Windows Server 2019 Security Update (November 2023)
+10.20.2.8,Critical,9.8,-,-,202028,KB5040430: Windows 10 version 1809 / Windows Server 2019 Security Update (July 2024)
+10.20.2.8,Critical,9.8,-,-,205461,KB5041578: Windows 10 version 1809 / Windows Server 2019 Security Update (August 2024)
+10.20.2.8,Critical,9.8,-,-,206898,KB5043050: Windows 10 version 1809 / Windows Server 2019 Security Update (September 2024)
+10.20.2.8,Critical,9.8,-,-,210860,KB5046615: Windows 10 version 1809 / Windows Server 2019 Security Update (November 2024)
+10.20.2.8,Critical,9.8,-,-,249130,KB5063877: Windows 10 version 1809 / Windows Server 2019 Security Update (August 2025)
+10.20.2.8,Critical,9.8,-,-,326875,KB5099538: Windows 10 version 1809 / Windows Server 2019 Security Update (July 2026)
+10.20.2.8,Critical,9.8,-,-,343869,KB5122876: Windows 10 version 1809 / Windows Server 2019 Security Update (September 2026)
+10.20.2.8,Critical,9.8,-,-,365475,KB5126651: Windows 10 version 1809 / Windows Server 2019 Security Update (October 2026)
+10.20.2.8,Critical,9.8,-,-,395736,KB5134640: Windows 10 version 1809 / Windows Server 2019 Security Update (December 2026)
+10.20.2.8,Critical,9.8,-,-,366093,Microsoft .NET Framework (October 2026)
+10.20.2.8,Critical,9.8,-,-,396258,Security Updates for Microsoft .NET Framework (December 2026)
+10.20.2.8,Critical,9.8,-,-,132999,Security Updates for Microsoft .NET Framework (January 2020)
+10.20.2.8,Critical,9.8,-,-,187901,Security Updates for Microsoft .NET Framework (January 2024)
+10.20.2.8,Critical,9.8,-,-,329339,Security Updates for Microsoft .NET Framework (July 2026)
+10.20.2.8,Critical,9.8,-,-,185887,Security Updates for Microsoft .NET Framework (November 2023)
+10.20.2.8,Critical,9.8,-,-,399233,Security Updates for Microsoft Malware Protection Engine (December 2026)
+10.20.2.8,Critical,9.0,-,-,154993,KB5007206: Windows 10 Version 1809 and Windows Server 2019 Security Update (November 2021)
+10.20.2.8,Critical,9.0,-,-,208285,KB5044277: Windows 10 version 1809 / Windows Server 2019 Security Update (October 2024)
+10.20.2.8,Critical,10.0,-,-,59196,Adobe Flash Player Unsupported Version Detection
+10.20.2.8,High,8.8,-,-,133607,Adobe Flash Player <= 32.0.0.321 (APSB20-06)
+10.20.2.8,High,8.8,-,-,141494,Adobe Flash Player <= 32.0.0.433 (APSB20-58)
+10.20.2.8,High,8.8,-,-,133608,KB4532691: Windows 10 Version 1809 and Windows Server 2019 February 2020 Security Update
+10.20.2.8,High,8.8,-,-,133618,KB4537759: Security update for Adobe Flash Player (February 2020)
+10.20.2.8,High,8.8,-,-,135463,KB4549949: Windows 10 Version 1809 and Windows Server 2019 April 2020 Security Update
+10.20.2.8,High,8.8,-,-,138453,KB4558998: Windows 10 Version 1809 and Windows Server 2019 July 2020 Security Update
+10.20.2.8,High,8.8,-,-,137256,KB4561608: Windows 10 Version 1809 and Windows Server 2019 June 2020 Security Update
+10.20.2.8,High,8.8,-,-,139484,KB4565349: Windows 10 Version 1809 and Windows Server 2019 August 2020 Security Update
+10.20.2.8,High,8.8,-,-,140414,KB4570333: Windows 10 Version 1809 and Windows Server 2019 September 2020 Security Update
+10.20.2.8,High,8.8,-,-,141433,KB4577668: Windows 10 Version 1809 and Windows Server 2019 October 2020 Security Update
+10.20.2.8,High,8.8,-,-,141493,KB4580325: Security update for Adobe Flash Player (October 2020)
+10.20.2.8,High,8.8,-,-,147223,KB5000822: Windows 10 Version 1809 and Windows Server 2019 March 2021 Security Update
+10.20.2.8,High,8.8,-,-,151473,KB5004947: Windows 10 1809 and Windows Server 2019 OOB Security Update RCE (July 2021)
+10.20.2.8,High,8.8,-,-,153373,KB5005568: Windows 10 Version 1809 and Windows Server 2019 September 2021 Security Update
+10.20.2.8,High,8.8,-,-,154026,KB5006672: Windows 10 Version 1809 and Windows Server 2019 Security Update (October 2021)
+10.20.2.8,High,8.8,-,-,158712,KB5011503: Windows 10 version 1809 / Windows Server 2019 Security Update (March 2022)
+10.20.2.8,High,8.8,-,-,160928,KB5013941: Windows 10 version 1809 / Windows Server 2019 Security Update (May 2022)
+10.20.2.8,High,8.8,-,-,163046,KB5015811: Windows 10 version 1809 / Windows Server 2019 Security Update (July 2022)
+10.20.2.8,High,8.8,-,-,166025,KB5018419: Windows 10 version 1809 / Windows Server 2019 Security Update (October 2022)
+10.20.2.8,High,8.8,-,-,167112,KB5019966: Windows 10 version 1809 / Windows Server 2019 Security Update (November 2022)
+10.20.2.8,High,8.8,-,-,169788,KB5022286: Windows 10 version 1809 / Windows Server 2019 Security Update (January 2023)
+10.20.2.8,High,8.8,-,-,181303,KB5030214: Windows 10 version 1809 / Windows Server 2019 Security Update (September 2023)
+10.20.2.8,High,8.8,-,-,186789,KB5033371: Windows 10 version 1809 / Windows Server 2019 Security Update (December 2023)
+10.20.2.8,High,8.8,-,-,187803,KB5034127: Windows 10 version 1809 / Windows Server 2019 Security Update (January 2024)
+10.20.2.8,High,8.8,-,-,190482,KB5034768: Windows 10 version 1809 / Windows Server 2019 Security Update (February 2024)
+10.20.2.8,High,8.8,-,-,197006,KB5037765: Windows 10 version 1809 / Windows Server 2019 Security Update (May 2024)
+10.20.2.8,High,8.8,-,-,214115,KB5050008: Windows 10 version 1809 / Windows Server 2019 Security Update (January 2025)
+10.20.2.8,High,8.8,-,-,216131,KB5052000: Windows 10 version 1809 / Windows Server 2019 Security Update (February 2025)
+10.20.2.8,High,8.8,-,-,232617,KB5053596: Windows 10 version 1809 / Windows Server 2019 Security Update (March 2025)
+10.20.2.8,High,8.8,-,-,234046,KB5055519: Windows 10 version 1809 / Windows Server 2019 Security Update (April 2025)
+10.20.2.8,High,8.8,-,-,235845,KB5058392: Windows 10 version 1809 / Windows Server 2019 Security Update (May 2025)
+10.20.2.8,High,8.8,-,-,238080,KB5060531: Windows 10 version 1809 / Windows Server 2019 Security Update (June 2025)
+10.20.2.8,High,8.8,-,-,261799,KB5065428: Windows 10 version 1809 / Windows Server 2019 Security Update (September 2025)
+10.20.2.8,High,8.8,-,-,274782,KB5068791: Windows 10 version 1809 / Windows Server 2019 Security Update (November 2025)
+10.20.2.8,High,8.8,-,-,378491,KB5131085: Windows 10 version 1809 / Windows Server 2019 Security Update (November 2026)
+10.20.2.8,High,8.8,-,-,344819,Microsoft .NET Framework (September 2026)
+10.20.2.8,High,8.8,-,-,150361,Security Update for Forefront Endpoint Protection (June 2021)
+10.20.2.8,High,8.8,-,-,150359,Security Update for Windows Defender (June 2021)
+10.20.2.8,High,8.8,-,-,179664,Security Updates for Microsoft .NET Framework (August 2023)
+10.20.2.8,High,8.8,-,-,214274,Security Updates for Microsoft .NET Framework (January 2025)
+10.20.2.8,High,8.8,-,-,177393,Security Updates for Microsoft .NET Framework (June 2023)
+10.20.2.8,High,8.8,-,-,384515,Security Updates for Microsoft Malware Protection Engine (November 2026)
+10.20.2.8,High,8.8,-,-,166555,WinVerifyTrust Signature Validation CVE-2013-3900 Mitigation (EnableCertPaddingCheck)
+10.20.2.8,High,8.5,-,-,168693,KB5021237: Windows 10 version 1809 / Windows Server 2019 Security Update (December 2022)
+10.20.2.8,High,8.4,-,-,212239,KB5048661: Windows 10 version 1809 / Windows Server 2019 Security Update (December 2024)
+10.20.2.8,High,8.1,-,-,191938,KB5035849: Windows 10 version 1809 / Windows Server 2019 Security Update (March 2024)
+10.20.2.8,High,8.1,-,-,334607,KB5120238: Windows 10 version 1809 / Windows Server 2019 Security Update (August 2026)
+10.20.2.8,High,8.1,-,-,399015,KB5143582: Windows 10 version 1809 / Windows Server 2019 Security Update (December 2026)
+10.20.2.8,High,7.9,-,-,157432,KB5010351: Windows 10 version 1809 / Windows Server 2019 Security Update (February 2022)
+10.20.2.8,High,7.8,-,-,146337,KB4601345: Windows 10 Version 1809 and Windows Server 2019 February 2021 Security Update
+10.20.2.8,High,7.8,-,-,148473,KB5001342: Windows 10 version 1809 / Windows Server 2019 Security Update (Apr 2021)
+10.20.2.8,High,7.8,-,-,150374,KB5003646: Windows 10 version 1809 / Windows Server 2019 Security Update (June 2021)
+10.20.2.8,High,7.8,-,-,162197,KB5014692: Windows 10 version 1809 / Windows Server 2019 Security Update (June 2022)
+10.20.2.8,High,7.8,-,-,193091,KB5036896: Windows 10 version 1809 / Windows Server 2019 Security Update (April 2024)
+10.20.2.8,High,7.8,-,-,241548,KB5062557: Windows 10 version 1809 / Windows Server 2019 Security Update (July 2025)
+10.20.2.8,High,7.8,-,-,283470,KB5073723: Windows 10 version 1809 / Windows Server 2019 Security Update (January 2026)
+10.20.2.8,High,7.8,-,-,306436,KB5082123: Windows 10 version 1809 / Windows Server 2019 Security Update (April 2026)
+10.20.2.8,High,7.8,-,-,320189,KB5094123: Windows 10 version 1809 / Windows Server 2019 Security Update (June 2026)
+10.20.2.8,High,7.8,-,-,341336,Microsoft .NET Framework (August 2026)
+10.20.2.8,High,7.8,-,-,140132,Microsoft Windows Defender Elevation of Privilege Vulnerability (CVE-2020-1163 & CVE-2020-1170)
+10.20.2.8,High,7.8,-,-,146332,Security Update for Forefront Endpoint Protection (February 2021)
+10.20.2.8,High,7.8,-,-,144886,Security Update for Forefront Endpoint Protection (January 2021)
+10.20.2.8,High,7.8,-,-,152427,Security Update for Windows Defender (August 2021)
+10.20.2.8,High,7.8,-,-,146334,Security Update for Windows Defender (February 2021)
+10.20.2.8,High,7.8,-,-,144876,Security Update for Windows Defender (January 2021)
+10.20.2.8,High,7.8,-,-,151647,Security Update for Windows Defender (July 2021)
+10.20.2.8,High,7.8,-,-,316462,Security Update for Windows Defender (May 2026) (CVE-2026-41091)
+10.20.2.8,High,7.8,-,-,139598,Security Updates for Microsoft .NET Framework (August 2020)
+10.20.2.8,High,7.8,-,-,168745,Security Updates for Microsoft .NET Framework (December 2022)
+10.20.2.8,High,7.8,-,-,171598,Security Updates for Microsoft .NET Framework (February 2023)
+10.20.2.8,High,7.8,-,-,138464,Security Updates for Microsoft .NET Framework (July 2020)
+10.20.2.8,High,7.8,-,-,136564,Security Updates for Microsoft .NET Framework (May 2020)
+10.20.2.8,High,7.8,-,-,181375,Security Updates for Microsoft .NET Framework (September 2023)
+10.20.2.8,High,7.8,-,-,330603,Security Updates for Microsoft Malware Protection Engine (July 2026)
+10.20.2.8,High,7.8,-,-,135719,Security Updates for Windows Defender (April 2020)
+10.20.2.8,High,7.8,-,-,306740,Security Updates for Windows Defender (April 2026)
+10.20.2.8,High,7.8,-,-,179675,Security Updates for Windows Defender (August 2023)
+10.20.2.8,High,7.8,-,-,154991,Security Updates for Windows Defender (November 2021)
+10.20.2.8,High,7.8,-,-,185900,Security Updates for Windows Defender (November 2023)
+10.20.2.8,High,7.8,-,-,181341,Security Updates for Windows Defender (September 2023)
+10.20.2.8,High,7.8,-,-,364472,Windows Defender <= 1.1.26070.7 Elevation of Privilege (ShieldBreak) (CVE-2026-69414)
+10.20.2.8,High,7.8,-,-,135901,Windows Malicious Software Removal Tool Elevation of Privilege Vulnerability
+10.20.2.8,High,7.5,-,-,200349,KB5039217: Windows 10 version 1809 / Windows Server 2019 Security Update (June 2024)
+10.20.2.8,High,7.5,-,-,277987,KB5071544: Windows 10 version 1809 / Windows Server 2019 Security Update (December 2025)
+10.20.2.8,High,7.5,-,-,42873,SSL Medium Strength Cipher Suites Supported (SWEET32)
+10.20.2.8,High,7.5,-,-,168395,Security Updates for Microsoft .NET Framework (April 2022)
+10.20.2.8,High,7.5,-,-,168396,Security Updates for Microsoft .NET Framework (February 2021)
+10.20.2.8,High,7.5,-,-,168397,Security Updates for Microsoft .NET Framework (January 2022)
+10.20.2.8,High,7.5,-,-,208757,Security Updates for Microsoft .NET Framework (October 2024)
+10.20.2.8,High,7.5,-,-,174162,Security Updates for Windows Defender (April 2023)
+10.20.2.8,High,7.5,-,-,186903,Security Updates for Windows Defender (December 2023)
+10.20.2.8,High,7.3,-,-,193217,Security Updates for Microsoft .NET Framework (April 2024)
+10.20.2.8,High,7.3,-,-,202304,Security Updates for Microsoft .NET Framework (July 2024)
+10.20.2.8,High,7.1,-,-,135718,Security Updates for Microsoft Defender (April 2020)
+10.20.2.8,High,7.1,-,-,166769,Security Updates for Windows Defender (October 2022)
+10.20.2.8,High,7.0,-,-,298548,KB5075904: Windows 10 version 1809 / Windows Server 2019 Security Update (February 2026)
+10.20.2.8,High,7.0,-,-,314346,KB5087538: Windows 10 version 1809 / Windows Server 2019 Security Update (May 2026)
+10.20.2.8,High,7.0,-,-,178243,Security Updates for Windows Defender (July 2023)
+10.20.2.8,High,7.0,-,-,326451,Windows Defender <= 1.1.26050.11 Elevation of Privilege (RoguePlanet) (CVE-2026-50656)
+10.20.2.8,High,N/A,-,-,103569,Windows Defender Antimalware/Antivirus Signature Definition Check
+10.20.2.8,Medium,6.5,-,-,149382,KB5003171: Windows 10 version 1809 / Windows Server 2019 Security Update (May 2021)
+10.20.2.8,Medium,6.5,-,-,51192,SSL Certificate Cannot Be Trusted
+10.20.2.8,Medium,6.5,-,-,57582,SSL Self-Signed Certificate
+10.20.2.8,Medium,6.5,-,-,104743,TLS Version 1.0 Protocol Detection
+10.20.2.8,Medium,6.5,-,-,157288,TLS Version 1.1 Deprecated Protocol
+10.20.2.8,Medium,6.5,-,-,132101,Windows Speculative Execution Configuration Check
+10.20.2.8,Medium,6.5,-,-,302873,Windows Speculative Execution Configuration Check - Intel BHI (CVE-2022-0001)
+10.20.2.8,Medium,6.3,-,-,172577,Security Updates for Windows Defender (March 2023)
+10.20.2.8,Medium,6.3,-,-,169783,Security Updates for Windows Malicious Software Removal Tool (January 2023)
+10.20.2.8,Medium,5.9,-,-,171859,Curl Use-After-Free < 7.87 (CVE-2022-43552)
+10.20.2.8,Medium,5.8,-,-,167254,Security Updates for Microsoft .NET Framework (November 2022)
+10.20.2.8,Medium,5.7,-,-,271264,Security Updates for Microsoft .NET Framework (October 2025)
+10.20.2.8,Medium,5.5,-,-,167885,Security Updates for Microsoft .NET Framework (May 2022)
+10.20.2.8,Medium,5.5,-,-,159916,Security Updates for Windows Defender (April 2022)
+10.20.2.8,Medium,5.5,-,-,192025,Security Updates for Windows Defender (March 2024)
+10.20.2.8,Medium,5.5,-,-,366465,Security Updates for Windows Defender (October 2026)
+10.20.2.8,Medium,5.3,-,-,57608,SMB Signing not required
+10.20.2.8,Medium,4.8,-,-,301771,KB5078752: Windows 10 version 1809 / Windows Server 2019 Security Update (March 2026)
+10.20.2.8,Medium,4.7,-,-,141503,Security Updates for Microsoft .NET Framework (October 2020)
+10.20.2.8,Medium,4.0,-,-,58453,Terminal Services Doesn't Use Network Level Authentication (NLA) Only
+10.20.2.8,Medium,4.0,-,-,316484,Windows Defender < 4.18.26040.7 DoS (CVE-2026-45498)
+10.20.2.8,Low,3.3,-,-,140501,Security Updates for Microsoft .NET Framework (September 2020)
+10.20.2.8,Info,N/A,-,-,46180,Additional DNS Hostnames
+10.20.2.8,Info,N/A,-,-,16193,Antivirus Software Check
+10.20.2.8,Info,N/A,-,-,92415,Application Compatibility Cache
+10.20.2.8,Info,N/A,-,-,34097,BIOS Info (SMB)
+10.20.2.8,Info,N/A,-,-,34096,BIOS Info (WMI)
+10.20.2.8,Info,N/A,-,-,45590,Common Platform Enumeration (CPE)
+10.20.2.8,Info,N/A,-,-,24270,Computer Manufacturer Information (WMI)
+10.20.2.8,Info,N/A,-,-,171860,Curl Installed (Windows)
+10.20.2.8,Info,N/A,-,-,10736,DCE Services Enumeration
+10.20.2.8,Info,N/A,-,-,139785,DISM Package List (Windows)
+10.20.2.8,Info,N/A,-,-,55472,Device Hostname
+10.20.2.8,Info,N/A,-,-,54615,Device Type
+10.20.2.8,Info,N/A,-,-,71246,Enumerate Local Group Memberships
+10.20.2.8,Info,N/A,-,-,72684,Enumerate Users via WMI
+10.20.2.8,Info,N/A,-,-,168980,Enumerate the PATH Variables
+10.20.2.8,Info,N/A,-,-,86420,Ethernet MAC Addresses
+10.20.2.8,Info,N/A,-,-,28211,Flash Player Detection
+10.20.2.8,Info,N/A,-,-,99170,Google Cloud Platform Compute Engine Instance Metadata Enumeration (Windows)
+10.20.2.8,Info,N/A,-,-,43111,HTTP Methods Allowed (per directory)
+10.20.2.8,Info,N/A,-,-,10107,HTTP Server Type and Version
+10.20.2.8,Info,N/A,-,-,12053,Host Fully Qualified Domain Name (FQDN) Resolution
+10.20.2.8,Info,N/A,-,-,24260,HyperText Transfer Protocol (HTTP) Information
+10.20.2.8,Info,N/A,-,-,171410,IP Assignment Method Detection
+10.20.2.8,Info,N/A,-,-,179947,Intel CPUID detection
+10.20.2.8,Info,N/A,-,-,160301,Link-Local Multicast Name Resolution (LLMNR) Service Detection
+10.20.2.8,Info,N/A,-,-,22319,MSRPC Service Detection
+10.20.2.8,Info,N/A,-,-,92424,MUICache Program Execution History
+10.20.2.8,Info,N/A,-,-,51351,Microsoft .NET Framework Detection
+10.20.2.8,Info,N/A,-,-,99364,Microsoft .NET Security Rollup Enumeration
+10.20.2.8,Info,N/A,-,-,72879,Microsoft Internet Explorer Enhanced Security Configuration Detection
+10.20.2.8,Info,N/A,-,-,162560,Microsoft Internet Explorer Installed
+10.20.2.8,Info,N/A,-,-,72367,Microsoft Internet Explorer Version Detection
+10.20.2.8,Info,N/A,-,-,66424,Microsoft Malicious Software Removal Tool Installed
+10.20.2.8,Info,N/A,-,-,57033,Microsoft Patch Bulletin Feasibility Check
+10.20.2.8,Info,N/A,-,-,125835,Microsoft Remote Desktop Connection Installed
+10.20.2.8,Info,N/A,-,-,93962,Microsoft Security Rollup Enumeration
+10.20.2.8,Info,N/A,-,-,10902,Microsoft Windows 'Administrators' Group User List
+10.20.2.8,Info,N/A,-,-,48763,Microsoft Windows 'CWDIllegalInDllSearch' Registry Setting
+10.20.2.8,Info,N/A,-,-,10913,Microsoft Windows - Local Users Information : Disabled Accounts
+10.20.2.8,Info,N/A,-,-,10914,Microsoft Windows - Local Users Information : Never Changed Passwords
+10.20.2.8,Info,N/A,-,-,10916,Microsoft Windows - Local Users Information : Passwords Never Expire
+10.20.2.8,Info,N/A,-,-,10915,Microsoft Windows - Local Users Information : User Has Never Logged In
+10.20.2.8,Info,N/A,-,-,92370,Microsoft Windows ARP Table
+10.20.2.8,Info,N/A,-,-,92371,Microsoft Windows DNS Cache
+10.20.2.8,Info,N/A,-,-,92364,Microsoft Windows Environment Variables
+10.20.2.8,Info,N/A,-,-,92365,Microsoft Windows Hosts File
+10.20.2.8,Info,N/A,-,-,187318,Microsoft Windows Installed
+10.20.2.8,Info,N/A,-,-,20811,Microsoft Windows Installed Software Enumeration (credentialed check)
+10.20.2.8,Info,N/A,-,-,178102,Microsoft Windows Installed Software Version Enumeration
+10.20.2.8,Info,N/A,-,-,92366,Microsoft Windows Last Boot Time
+10.20.2.8,Info,N/A,-,-,161502,Microsoft Windows Logged On Users
+10.20.2.8,Info,N/A,-,-,63080,Microsoft Windows Mounted Devices
+10.20.2.8,Info,N/A,-,-,42410,Microsoft Windows NTLMSSP Authentication Request Remote Network Name Disclosure
+10.20.2.8,Info,N/A,-,-,103871,Microsoft Windows Network Adapters
+10.20.2.8,Info,N/A,-,-,92367,Microsoft Windows PowerShell Execution Policy
+10.20.2.8,Info,N/A,-,-,151440,Microsoft Windows Print Spooler Service Enabled
+10.20.2.8,Info,N/A,-,-,70329,Microsoft Windows Process Information
+10.20.2.8,Info,N/A,-,-,70331,Microsoft Windows Process Module Information
+10.20.2.8,Info,N/A,-,-,34252,Microsoft Windows Remote Listeners Enumeration (WMI)
+10.20.2.8,Info,N/A,-,-,17651,Microsoft Windows SMB : Obtains the Password Policy
+10.20.2.8,Info,N/A,-,-,38689,Microsoft Windows SMB Last Logged On User Disclosure
+10.20.2.8,Info,N/A,-,-,10394,Microsoft Windows SMB Log In Possible
+10.20.2.8,Info,N/A,-,-,10859,Microsoft Windows SMB LsaQueryInformationPolicy Function SID Enumeration
+10.20.2.8,Info,N/A,-,-,10785,Microsoft Windows SMB NativeLanManager Remote System Information Disclosure
+10.20.2.8,Info,N/A,-,-,367860,Microsoft Windows SMB Registry : Autologon Configuration
+10.20.2.8,Info,N/A,-,-,48942,Microsoft Windows SMB Registry : OS Version and Processor Architecture
+10.20.2.8,Info,N/A,-,-,11457,Microsoft Windows SMB Registry : Winlogon Cached Password Weakness
+10.20.2.8,Info,N/A,-,-,10400,Microsoft Windows SMB Registry Remotely Accessible
+10.20.2.8,Info,N/A,-,-,44401,Microsoft Windows SMB Service Config Enumeration
+10.20.2.8,Info,N/A,-,-,11011,Microsoft Windows SMB Service Detection
+10.20.2.8,Info,N/A,-,-,10456,Microsoft Windows SMB Service Enumeration
+10.20.2.8,Info,N/A,-,-,92373,Microsoft Windows SMB Sessions
+10.20.2.8,Info,N/A,-,-,60119,Microsoft Windows SMB Share Permissions Enumeration
+10.20.2.8,Info,N/A,-,-,10396,Microsoft Windows SMB Shares Access
+10.20.2.8,Info,N/A,-,-,10395,Microsoft Windows SMB Shares Enumeration
+10.20.2.8,Info,N/A,-,-,100871,Microsoft Windows SMB Versions Supported (remote check)
+10.20.2.8,Info,N/A,-,-,106716,Microsoft Windows SMB2 and SMB3 Dialects Supported (remote check)
+10.20.2.8,Info,N/A,-,-,92368,Microsoft Windows Scripting Host Settings
+10.20.2.8,Info,N/A,-,-,342130,Microsoft Windows Security App Detection
+10.20.2.8,Info,N/A,-,-,200493,Microsoft Windows Start Menu Software Version Enumeration
+10.20.2.8,Info,N/A,-,-,58452,Microsoft Windows Startup Software Enumeration
+10.20.2.8,Info,N/A,-,-,38153,Microsoft Windows Summary of Missing Patches
+10.20.2.8,Info,N/A,-,-,92369,Microsoft Windows Time Zone Information
+10.20.2.8,Info,N/A,-,-,19506,Nessus Scan Information
+10.20.2.8,Info,N/A,-,-,64582,Netstat Connection Information
+10.20.2.8,Info,N/A,-,-,34220,Netstat Portscanner (WMI)
+10.20.2.8,Info,N/A,-,-,24272,Network Interfaces Enumeration (WMI)
+10.20.2.8,Info,N/A,-,-,209654,OS Fingerprints Detected
+10.20.2.8,Info,N/A,-,-,11936,OS Identification
+10.20.2.8,Info,N/A,-,-,117887,OS Security Patch Assessment Available
+10.20.2.8,Info,N/A,-,-,66334,Patch Report
+10.20.2.8,Info,N/A,-,-,66173,RDP Screenshot
+10.20.2.8,Info,N/A,-,-,92429,Recycle Bin Files
+10.20.2.8,Info,N/A,-,-,10940,Remote Desktop Protocol Service Detection
+10.20.2.8,Info,N/A,-,-,277650,Remote Services Not Using Post-Quantum Ciphers
+10.20.2.8,Info,N/A,-,-,62042,SMB QuickFixEngineering (QFE) Enumeration
+10.20.2.8,Info,N/A,-,-,10860,SMB Use Host SID to Enumerate Local Users
+10.20.2.8,Info,N/A,-,-,56984,SSL / TLS Versions Supported
+10.20.2.8,Info,N/A,-,-,10863,SSL Certificate Information
+10.20.2.8,Info,N/A,-,-,70544,SSL Cipher Block Chaining Cipher Suites Supported
+10.20.2.8,Info,N/A,-,-,21643,SSL Cipher Suites Supported
+10.20.2.8,Info,N/A,-,-,57041,SSL Perfect Forward Secrecy Cipher Suites Supported
+10.20.2.8,Info,N/A,-,-,156899,SSL/TLS Recommended Cipher Suites
+10.20.2.8,Info,N/A,-,-,97086,Server Message Block (SMB) Protocol Version 1 Enabled
+10.20.2.8,Info,N/A,-,-,96982,Server Message Block (SMB) Protocol Version 1 Enabled (uncredentialed check)
+10.20.2.8,Info,N/A,-,-,160486,Server Message Block (SMB) Protocol Version Detection
+10.20.2.8,Info,N/A,-,-,22964,Service Detection
+10.20.2.8,Info,N/A,-,-,298387,Shor's Harvest Now Decrypt Later
+10.20.2.8,Info,N/A,-,-,84821,TLS ALPN Supported Protocol Enumeration
+10.20.2.8,Info,N/A,-,-,277654,TLS Supported Groups
+10.20.2.8,Info,N/A,-,-,121010,TLS Version 1.1 Protocol Detection
+10.20.2.8,Info,N/A,-,-,136318,TLS Version 1.2 Protocol Detection
+10.20.2.8,Info,N/A,-,-,110095,Target Credential Issues by Authentication Protocol - No Issues Found
+10.20.2.8,Info,N/A,-,-,141118,Target Credential Status by Authentication Protocol - Valid Credentials Provided
+10.20.2.8,Info,N/A,-,-,64814,Terminal Services Use SSL/TLS
+10.20.2.8,Info,N/A,-,-,161691,The Microsoft Windows Support Diagnostic Tool (MSDT) RCE Workaround Detection (CVE-2022-30190)
+10.20.2.8,Info,N/A,-,-,56468,Time of Last System Startup
+10.20.2.8,Info,N/A,-,-,10287,Traceroute Information
+10.20.2.8,Info,N/A,-,-,92434,User Download Folder Files
+10.20.2.8,Info,N/A,-,-,92435,UserAssist Execution History
+10.20.2.8,Info,N/A,-,-,24269,WMI Available
+10.20.2.8,Info,N/A,-,-,52001,WMI QuickFixEngineering (QFE) Enumeration
+10.20.2.8,Info,N/A,-,-,44871,WMI Windows Feature Enumeration
+10.20.2.8,Info,N/A,-,-,33139,WS-Management Server Detection
+10.20.2.8,Info,N/A,-,-,162174,Windows Always Installed Elevated Status
+10.20.2.8,Info,N/A,-,-,48337,Windows ComputerSystemProduct Enumeration (WMI)
+10.20.2.8,Info,N/A,-,-,159817,Windows Credential Guard Status
+10.20.2.8,Info,N/A,-,-,58181,Windows DNS Server Enumeration
+10.20.2.8,Info,N/A,-,-,131023,Windows Defender Installed
+10.20.2.8,Info,N/A,-,-,164690,Windows Disabled Command Prompt Enumeration
+10.20.2.8,Info,N/A,-,-,171956,Windows Enumerate Accounts
+10.20.2.8,Info,N/A,-,-,159929,Windows LSA Protection Status
+10.20.2.8,Info,N/A,-,-,148541,Windows Language Settings Detection
+10.20.2.8,Info,N/A,-,-,10150,Windows NetBIOS / SMB Remote Host Information Disclosure
+10.20.2.8,Info,N/A,-,-,155963,Windows Printer Driver Enumeration
+10.20.2.8,Info,N/A,-,-,63620,Windows Product Key Retrieval
+10.20.2.8,Info,N/A,-,-,160576,Windows Services Registry ACL
+10.20.2.8,Info,N/A,-,-,204960,Windows System Driver Enumeration (Windows)

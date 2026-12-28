@@ -2,7 +2,7 @@
 
 ![Cloud Vulnerability Lab: Nessus found 0 of 10 planted flaws without a login and 9 of 10 with one](dashboard/social-preview.png)
 
-**Status: in progress, 28 December 2026.** Network, servers and scanners are built. All four scans have results. The last OpenVAS scan is still finishing the payroll server. Nothing has been fixed yet.
+**Status: in progress, 28 December 2026.** Network, servers and scanners are built. All four scans are done. The four Linux servers are patched, and a new scan is checking the result. Payroll is not patched yet.
 
 **This is a lab simulation.** Fake data only. No real company, customer or employee data.
 
@@ -61,12 +61,12 @@ All 8 planted CVEs are on the CISA list of flaws that attackers are known to use
 | 1 | Build the network and prove it is isolated | Done, 10 of 10 tests passed |
 | 2 | Build and plant five servers | Done |
 | 3 | Build the scanners | Done |
-| 4 | Scan without a login, then with one | Done, except OpenVAS on payroll |
+| 4 | Scan without a login, then with one | Done |
 | 5 | Compare the scanners with the answer key | [First version done](reports/SCANNER-COMPARISON.md) |
-| 6 | Rank what to fix first | Next |
-| 7 | Approve, reject or accept each risk | Planned |
-| 8 | Fix | Planned |
-| 9 | Scan again and measure | Planned |
+| 6 | Rank what to fix first | [Done](reports/FIX-PLAN.md) |
+| 7 | Approve, reject or accept each risk | Patches approved, settings waiting |
+| 8 | Fix | Linux patched 28 Dec, payroll next |
+| 9 | Scan again and measure | Started |
 | 10 | Report, then delete the lab | Planned |
 
 ## What went wrong

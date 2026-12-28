@@ -1,0 +1,6 @@
+ip,hostname,role,business_unit,system_owner,risk_approver,criticality,data_class,internet_facing,notes
+10.20.2.8,payroll,Payroll file server,Human Resources,Payroll Systems Owner (simulated),Head of HR (simulated),High,Staff pay data (fake),No,Importance agreed by Lanre 28 Dec 2026
+10.20.2.5,database,Business database,Operations,Database Owner (simulated),Head of Operations (simulated),High,Business data (fake),No,Importance agreed by Lanre 28 Dec 2026
+10.20.2.4,file,Shared file server,Operations,File Services Owner (simulated),Head of Operations (simulated),Medium,Internal documents (fake),No,Importance agreed by Lanre 28 Dec 2026
+10.20.2.6,mail,Mail server,IT,Mail Services Owner (simulated),Head of IT (simulated),Medium,Staff email (fake),No,Importance agreed by Lanre 28 Dec 2026
+10.20.2.7,web,Company website,Marketing,Website Owner (simulated),Head of Marketing (simulated),Medium,Public content (fake),No,Would face the internet in a real company

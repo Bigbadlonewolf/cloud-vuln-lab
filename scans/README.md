@@ -12,7 +12,7 @@ The two scanners side by side: [scanner comparison](../reports/SCANNER-COMPARISO
 | OpenVAS scan | Data | Note |
 |---|---|---|
 | 03, no login | [CSV](non-credentialed/openvas/2026-12-28_03-openvas-no-login.csv) | All confidence levels. Stopped at 99%, partial for payroll |
-| 04, with login | [CSV](credentialed/openvas/2026-12-28_04-openvas-with-login_qod70.csv) | Confidence 70 and up. Taken at 99% |
+| 04, with login | [CSV](credentialed/openvas/2026-12-28_04-openvas-with-login_qod70.csv) | Confidence 70 and up. Same 195 findings as the final report |
 | 04, planted flaws | [Text](credentialed/openvas/2026-12-28_04-planted-flaws-all-confidence.txt) | All confidence levels, read from the OpenVAS database |
 
 The HTML files are as Nessus made them. The trial cannot export CSV, so [nessus_html.py](../scripts/nessus_html.py) reads the HTML. It stops if its counts do not match the report's own totals.

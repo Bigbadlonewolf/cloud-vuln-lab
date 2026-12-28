@@ -33,7 +33,10 @@ Account names, billing IDs and passwords are left out on purpose.
 | 21 | Phase 4: Nessus scan without login | 2026-12-28 | DONE |
 | 22 | Phase 4: Nessus scan with login | 2026-12-28 | DONE |
 | 23 | Phase 4: OpenVAS scan without login | 2026-12-28 | DONE for Linux, partial for payroll |
-| 24 | Phase 4: OpenVAS scan with login | 2026-12-28 | OPEN. At 99%, payroll still running |
+| 24 | Phase 4: OpenVAS scan with login | 2026-12-28 | DONE |
+| 25 | Phases 5 and 6: compare and rank | 2026-12-28 | DONE |
+| 26 | Remove Rapid7, open the patch window | 2026-12-28 | DONE |
+| 27 | Phase 8: patch the four Linux servers | 2026-12-28 | DONE. Rescan not confirmed yet |
 
 All five target servers are built and planted. They have no external IPs.
 
@@ -346,16 +349,49 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 - **Out of support:** reported on all four Linux servers. Debian 11 ended 2026-08-31.
 - **To check:** CVE-2023-42118 on mail, QoD 80, version only. It needs libspf2.
 
-### 24. OpenVAS scan with login (provisional)
+### 24. OpenVAS scan with login
+
+- **Finished:** 1:45 to 2:51 p.m., all five servers complete. This was before any patching, which began at 3:21 p.m.
 
 - **Login check, 2:26 p.m.:** SSH worked on file, database, mail and web. SMB worked on payroll. WinRM to payroll failed.
-- **Export at 2:29 p.m., scan at 99%:** 195 rated findings: 56 Critical, 77 High, 49 Medium, 13 Low. The export still used QoD 70, so lower-confidence findings are missing.
+- **Result, confidence 70 and up:** 195 rated findings: 56 Critical, 77 High, 49 Medium, 13 Low. The export at 2:29 p.m. and the final report show the same 195.
 - **All results, read from the database at 2:44 p.m.:** 948 rated findings, 753 of them below QoD 70.
 - **Planted CVEs named: 9 of 10** in all results, 8 of 10 in the default view. M1, M2, W1, W2, D1, D2, F2, P2. The sudo flaw was confirmed by an active check, QoD 100, on all three servers.
 - **P1 PrintNightmare:** not named. OpenVAS reported the July 2021 monthly update, KB5004244, as missing.
 - **F1 Samba:** found at QoD 30, hidden in the default view.
 - **Weak settings:** D3, M4, W3 (status page) and W4. No change from scan 03 in the default view.
 - **X1 decoy:** no version-only findings in the default view.
+
+## Phase 5 to 8: compare, rank, approve, fix
+
+### 25. Compare and rank
+- **Comparison:** each scanner named 9 of 10 planted CVEs with a login. Together, all 10. See `reports/SCANNER-COMPARISON.md`.
+- **Ranking:** `vmtriage` with CISA KEV (23 Dec 2026), EPSS (28 Dec 2026), CVSS and server importance. 195 findings became 21 decisions. See `reports/FIX-PLAN.md`.
+- **Server importance, agreed by Lanre:** payroll and database High. File, mail and web Medium.
+- **Decision (Lanre):** "We won't leave any out-of-support server. We migrate the data and shut down the server." This replaces the suggested risk acceptance.
+
+### 26. Remove Rapid7 and open the patch window
+- **Rapid7:** scanner-2, its DNS record and two password-read permissions removed. 0 added, 0 changed, 4 destroyed.
+- **First attempt to open the window stopped itself:** the plan showed two extra deletions. Nothing changed. Removing Rapid7 first cleared it.
+- **Window opened:** 2 added, 0 changed, 0 destroyed.
+
+### 27. Patch the four Linux servers
+- **Decision (Lanre, 28 Dec):** patch today, one server after another. Mail went first as a trial.
+- **How:** `scripts/patch.sh`, Ansible from scanner-1. Snapshot first, then all waiting updates, then version and service checks.
+- **New tool:** `sshpass` on scanner-1, so Ansible can log in with a password.
+
+| Server | Patched (New York time) | Fixed | Service check |
+|---|---|---|---|
+| mail | 3:21 p.m. | CVE-2019-10149, CVE-2021-3156 | SMTP and IMAP working |
+| database | 3:24 p.m. | CVE-2022-0543, CVE-2021-4034 | Redis and MariaDB working |
+| file | 3:25 p.m. | CVE-2017-7494, CVE-2021-3156 | Share working |
+| web | 3:27 p.m. | CVE-2018-7600, CVE-2021-3156 | Drupal working |
+
+- **Result:** eight of ten planted CVEs patched by version check. No updates waiting on any of the four.
+- **Not proved yet:** a new scan must confirm it. Mail, file and web need a restart for the new kernel.
+- **Still open:** payroll, and all weak settings.
+- **Window closed again:** 0 added, 0 changed, 2 destroyed.
+- **Snapshots:** before-fix-mail, before-fix-database, before-fix-file, before-fix-web. Delete at the end.
 
 ## Decisions so far
 

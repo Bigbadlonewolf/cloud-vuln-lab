@@ -92,6 +92,6 @@ OpenVAS reported all four Linux servers as out of support. Nessus reported none.
 ## Limits
 
 - OpenVAS scan 03 was stopped at 99%. It is complete for the Linux servers and partial for payroll.
-- OpenVAS scan 04 was at 99% when these results were read. Payroll was still being scanned.
+- The full-confidence results for OpenVAS scan 04 were read seven minutes before it finished. The count at 70 and up did not change after that.
 - Both scanners used their standard settings.
 - Five servers and ten flaws is a small test.

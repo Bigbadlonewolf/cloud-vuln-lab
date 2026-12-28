@@ -35,7 +35,8 @@ Full list: [risk register](../governance/RISK-REGISTER.md).
 |---|---|---|
 | Patch all servers, most dangerous flaws first | Lanre Oluokun | 28 Dec 2026 |
 | Replace out-of-support servers. Do not accept the risk | Lanre Oluokun | 28 Dec 2026 |
-| Accept one shared scan password until the lab is deleted | Waiting for signature | |
+| Accept one shared scan password until the lab is deleted | Lanre Oluokun | 28 Dec 2026 |
+| Move the database and file servers. Retire mail and web | Lanre Oluokun | 28 Dec 2026 |
 
 ## Lessons
 

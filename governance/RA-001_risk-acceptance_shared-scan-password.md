@@ -1,6 +1,6 @@
 # RA-001: Risk acceptance, shared scan password
 
-**Lab simulation. Draft. Not signed.**
+**Lab simulation. Accepted.**
 
 | | |
 |---|---|
@@ -15,7 +15,7 @@
 1. The servers stay isolated, with no external addresses.
 2. On the Linux servers, the account works only from the scanner network.
 3. The data is fake.
-4. The lab is deleted by 31 December 2026.
+4. The lab is deleted when the work is finished, planned for 28 December 2026.
 
 If any condition stops being true, the password is changed that day.
 
@@ -27,7 +27,7 @@ This would not be accepted. Each server would have its own password, changed on 
 
 | | |
 |---|---|
-| Accepted by | |
+| Accepted by | Lanre Oluokun |
 | Role | Risk owner |
-| Date | |
-| Expires | 31 December 2026 |
+| Date | 28 December 2026 |
+| Expires | When the lab is deleted, and no later than 31 December 2026 |

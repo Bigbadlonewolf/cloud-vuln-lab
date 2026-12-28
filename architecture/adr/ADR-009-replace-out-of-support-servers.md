@@ -14,6 +14,8 @@ File, mail and web run Debian 9. Database runs Debian 11. None of them gets secu
 
 Leave no out-of-support server. Move the data to supported servers and shut the old ones down.
 
+Scope, agreed 28 December 2026: move database and file to new Debian 13 servers. Retire mail and web without a replacement, because the lab is deleted the same day.
+
 ## Why
 
 "We won't leave any out-of-support server. We migrate the data and shut down the server."

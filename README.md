@@ -2,7 +2,7 @@
 
 ![Cloud Vulnerability Lab: Nessus found 0 of 10 planted flaws without a login and 9 of 10 with one](dashboard/social-preview.png)
 
-**Status: in progress, 28 December 2026.** Network, servers and scanners are built. Both Nessus scans are done. OpenVAS is running. Nothing has been fixed yet.
+**Status: in progress, 28 December 2026.** Network, servers and scanners are built. Both Nessus scans are done. The first OpenVAS scan is done and not yet reviewed. Nothing has been fixed yet.
 
 **This is a lab simulation.** Fake data only. No real company, customer or employee data.
 
@@ -10,11 +10,14 @@
 
 ## Bottom line
 
-I built five weak servers in a private Google Cloud network and planted ten known flaws. Then I scanned to see what the tools would find.
+I built five weak servers in a private Google Cloud network. I planted 10 flaws: 8 different CVEs, with the sudo flaw on three servers. I also planted 13 weak settings and one decoy. Then I scanned to see what the tools would find.
 
-- Nessus without a login found **0 of 10**.
+- Nessus without a login found **0 of 10** planted flaws.
 - Nessus with a login found **9 of 10**.
 - It missed one Samba flaw that I know is there. A clean scan is not proof of a clean server.
+- Logging in did not help with weak settings. Nessus rated 6 of 13 as a risk in both scans. One more was listed as information only. The other six were not flagged.
+- It did not flag the decoy, a patched program with an old version number. No false positive there.
+- Three servers run Debian 9, which is out of support. No finding in either report says so.
 
 Every result, with the line that proves it: [scan reports](scans/README.md).
 
@@ -47,7 +50,7 @@ The payroll server has 166 of the 234 rated findings. 148 of those are Windows, 
 
 Two scanners do the work: Nessus and OpenVAS. Both run on one separate server.
 
-All ten planted flaws are on the CISA list of flaws that attackers are known to use. See [KNOWN-ISSUES.md](docs/KNOWN-ISSUES.md).
+All 8 planted CVEs are on the CISA list of flaws that attackers are known to use. See [KNOWN-ISSUES.md](docs/KNOWN-ISSUES.md).
 
 ## Progress
 
@@ -57,7 +60,7 @@ All ten planted flaws are on the CISA list of flaws that attackers are known to 
 | 1 | Build the network and prove it is isolated | Done, 10 of 10 tests passed |
 | 2 | Build and plant five servers | Done |
 | 3 | Build the scanners | Done |
-| 4 | Scan without a login, then with one | Nessus done, OpenVAS running |
+| 4 | Scan without a login, then with one | Nessus done, OpenVAS under way |
 | 5 | Compare the scanners with the answer key | Next |
 | 6 | Rank what to fix first | Planned |
 | 7 | Approve, reject or accept each risk | Planned |
@@ -79,6 +82,7 @@ The full list is in [BUILD-LOG.md](docs/BUILD-LOG.md).
 - One person did every job. A real company would split them.
 - Five servers is a small test. The percentages will not be the same elsewhere.
 - I knew the answers before I scanned.
+- The no-login result depends on the scan settings. I used Nessus's Basic Network Scan with its defaults. Some of its checks for the Exim and Drupal flaws were switched off or blocked. See [why the no-login scan missed them](scans/README.md#why-the-no-login-scan-missed-exim-and-drupal).
 - I used AI to help write the code and documents. I ran the builds and scans and made the decisions.
 
 ## Documents

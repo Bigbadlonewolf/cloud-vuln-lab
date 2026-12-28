@@ -29,4 +29,18 @@ The reports name Debian advisories and Microsoft updates, not CVE numbers. The m
 
 **Why was F1 missed?** Likely cause: Debian never published a security notice for this flaw on Debian 9, and Nessus checks Debian servers against those notices. See [Debian's tracker](https://security-tracker.debian.org/tracker/CVE-2017-7494). This is an inference, not proved.
 
+## Why the no-login scan missed Exim and Drupal
+
+My answer key says Exim, Drupal and Samba should show without a login. Nessus has checks that work from outside for Exim and Drupal. These are the likely reasons they did not report:
+
+| Check | What Tenable says it needs | In this lab |
+|---|---|---|
+| Exim, [plugin 125737](https://www.tenable.com/plugins/nessus/125737) | Paranoid mode | Off. Accuracy was set to Normal |
+| Exim, [plugin 127100](https://www.tenable.com/plugins/nessus/127100) | The mail server must ping the scanner | Blocked. Weak servers cannot reach the scanner |
+| Drupal, [plugin 109041](https://www.tenable.com/plugins/nessus/109041) | Thorough checks | Off |
+
+So 0 of 10 is a fair result for a default scan. It is not the best Nessus can do without a login. The settings were read from scan 02, which uses the same template. I have not tested other settings yet.
+
+## Failed run
+
 An earlier run of scan 02 failed to log in and was not used. See [BUILD-LOG.md](../docs/BUILD-LOG.md), entry 22.

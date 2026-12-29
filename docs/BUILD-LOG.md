@@ -44,6 +44,7 @@ Account names, billing IDs and passwords are left out on purpose.
 | 32 | Phase 9: OpenVAS scan of old and new Linux servers | 2026-12-28 | DONE. Samba confirmed fixed |
 | 33 | Phase 9: Nessus scan of all servers | 2026-12-28 | DONE. All ten planted flaws confirmed fixed |
 | 34 | Phase 9: shut down the old servers | 2026-12-28 | DONE. Four servers off |
+| 35 | Phase 8: close weak settings on payroll | 2026-12-28 | DONE. All nine checks passed |
 
 All five target servers are built and planted. They have no external IPs.
 
@@ -479,6 +480,14 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 - **Safety check:** the script reads the saved result of the data move. It stops if that result is not three passes.
 - **Result:** database, file, mail and web show TERMINATED. database-new, file-new, payroll and scanner-1 show RUNNING.
 - **Still there:** the disks and snapshots of the old servers. They are deleted with the lab.
+
+### 35. Close weak settings on payroll
+- **Command:** `scripts/settings-payroll.sh start`. Finished 8:25 p.m.
+- **Snapshot first:** `before-settings-payroll`, READY.
+- **Changed:** TLS 1.0, TLS 1.1, 3DES and SMBv1 off. SMB signing required. Remote Desktop asks for a login first (NLA). Payroll share closed to Everyone.
+- **Restarted** once.
+- **Result:** all nine checks passed. The share, the file and the web page still work.
+- **Next:** confirm with a scan.
 
 ## Decisions so far
 

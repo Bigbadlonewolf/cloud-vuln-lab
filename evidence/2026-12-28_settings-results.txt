@@ -48,3 +48,18 @@ END web Mon Dec 28 22:12:29 UTC 2026
 tls1: New, (NONE), Cipher is (NONE)
 tls1_1: New, (NONE), Cipher is (NONE)
 tls1_2: New, TLSv1.2, Cipher is ECDHE-RSA-AES256-GCM-SHA384
+
+=== payroll, finished 28 Dec 2026, 8:25 p.m. New York time
+before BUILD 17763.9625
+settings changed, restarting
+PASS TLS 1.0 is off
+PASS TLS 1.1 is off
+PASS 3DES is off
+PASS SMBv1 is off
+PASS SMB signing is required
+PASS Remote Desktop needs NLA
+PASS payroll share is closed to everyone
+PASS payroll share and file are there
+PASS web page works
+FINISHED code 0 Tue Dec 29 01:25:29 UTC 2026
+10.20.2.8 : ok=8 changed=4 unreachable=0 failed=0

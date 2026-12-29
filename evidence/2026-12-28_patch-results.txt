@@ -40,3 +40,19 @@ PASS Drupal site works
 INFO updates still waiting: 0
 INFO restart needed: running 4.9.0-18-amd64, installed 4.9.0-19-amd64
 END web Mon Dec 28 20:27:14 UTC 2026
+
+=== payroll (Windows Server 2019), finished 28 Dec 2026, 8:02 p.m. New York time. Log times are UTC
+00:15 round 1 build 17763.9245, found 3
+00:15   KB4052623 (Defender platform 4.18.2001.10), KB4589208, KB5143582 (December 2026 cumulative)
+00:18   downloaded, code 2
+00:54   installed 3 of 3, restart needed: True
+01:00 round 2 build 17763.9625, found 2
+01:00   KB4052623 (Defender platform 4.18.26110.10), KB2267602 (Defender definitions)
+01:01   installed 2 of 2, restart needed: False
+01:02 round 3 build 17763.9625, found 0
+01:02 DONE build 17763.9625
+PASS CVE-2020-0601 fixed
+PASS CVE-2021-34527 fixed
+PASS payroll share and file are there
+PASS web page works
+PASS Flash is gone

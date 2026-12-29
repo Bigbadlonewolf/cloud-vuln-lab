@@ -38,7 +38,7 @@ Account names, billing IDs and passwords are left out on purpose.
 | 26 | Remove Rapid7, open the patch window | 2026-12-28 | DONE |
 | 27 | Phase 8: patch the four Linux servers | 2026-12-28 | DONE |
 | 28 | Phase 9: Nessus rescan | 2026-12-28 | DONE. Samba still needs OpenVAS |
-| 29 | Phase 8: update payroll | 2026-12-28 | OPEN. Three updates left |
+| 29 | Phase 8: update payroll | 2026-12-28 | DONE. No updates left |
 | 30 | Phase 8: close weak settings on Linux | 2026-12-28 | DONE. New scan still to confirm |
 | 31 | Phase 8: build two supported servers and move the data | 2026-12-28 | DONE |
 | 32 | Phase 9: OpenVAS scan of old and new Linux servers | 2026-12-28 | DONE. Samba confirmed fixed |
@@ -418,7 +418,9 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 - **First attempt stopped at 5:39 p.m.** Ansible lost its connection to Windows during a long install. Nobody noticed until 7:09 p.m., because the check still said "running" the last time it was used.
 - **Fix:** `scripts/payroll-update.sh`. Windows runs the updates itself from a startup task and writes a log.
 - **Found at the restart, 7:14 p.m.:** the first attempt had moved Windows from build 17763.914 to 17763.9245. Three updates were left.
-- **Status:** the last three are installing.
+- **Finished, 8:02 p.m.:** five updates installed in two rounds. The third round found none. Build is now 17763.9625.
+- **Checks:** all five passed. CVE-2020-0601 fixed, CVE-2021-34527 fixed, share and file present, web page works, Flash gone.
+- **Problem at 8:15 p.m.:** the check printed a blank result once. The next run worked. The cause is not known. The check now prints the raw result when it gets nothing back.
 
 ### 30. Close weak settings on the Linux servers
 - **Approved by Lanre:** items 12 to 18, 28 December 2026.

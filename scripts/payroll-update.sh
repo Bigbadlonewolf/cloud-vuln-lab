@@ -90,7 +90,7 @@ export LC_ALL=C.UTF-8 ANSIBLE_NOCOLOR=1; date -u +"now %H:%M UTC"
 ansible-playbook -i "10.20.2.8," $D/x.yml > $D/o 2>&1 < /dev/null
 if grep -q PAYLINE $D/o; then grep -oE "\"PAYLINE [^\"]*\"" $D/o | tr -d "\"" | sed "s/PAYLINE //"
 elif grep -qiE "unreachable\": true|timed out|refused" $D/o; then echo "Windows is not answering. It is probably restarting. Try again in 10 minutes."
-else grep -E "fatal|ERROR" $D/o | cut -c1-600; fi' 2>/dev/null
+else echo "--- raw result"; tail -20 $D/o | cut -c1-600; echo "--- scanner"; df -h / | tail -1; free -m | sed -n 2p; fi' 2>/dev/null
 }
 case "${1:-}" in
   start) gcloud compute snapshots describe before-fix-payroll --project="$LAB" --format='value(status)' 2>/dev/null | grep -q READY || { echo "STOP. No snapshot."; exit 1; }

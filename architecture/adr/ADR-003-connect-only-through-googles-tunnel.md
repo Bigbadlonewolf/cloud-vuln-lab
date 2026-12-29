@@ -14,7 +14,7 @@ Give no server an external address. Connect only through Google's Identity-Aware
 
 ## Why
 
-[LANRE TO WRITE]
+Attackers scan the internet for open login ports all day. With the tunnel, no server has a public address, and Google checks who I am before I can reach anything. There is no open door to attack.
 
 ## Consequences
 

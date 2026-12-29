@@ -14,7 +14,7 @@ Run each scanner twice, first without a login and then with one. Run one scanner
 
 ## Why
 
-[LANRE TO WRITE]
+It's standard practice to run both and compare them. Without a login, I see what an outsider sees. With a login, I see what is really missing. In my lab, Nessus went from 0 of 10 flaws to 9 of 10.
 
 ## Consequences
 

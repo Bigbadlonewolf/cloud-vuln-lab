@@ -14,7 +14,7 @@ Use a separate project and a private network. Weak servers cannot connect to the
 
 ## Why
 
-[LANRE TO WRITE]
+These servers are weak on purpose. If someone broke into one, they could use it to attack others. I tested the isolation first, because once the weak software is installed, a mistake in the firewall is a real risk, not a test result.
 
 ## Consequences
 

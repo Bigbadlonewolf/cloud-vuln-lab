@@ -49,6 +49,7 @@ Account names, billing IDs and passwords are left out on purpose.
 | 37 | Phase 9: final Nessus scan of payroll | 2026-12-28 | DONE. 1 High left |
 | 38 | Phase 8: fix CVE-2013-3900 on payroll | 2026-12-28 | DONE. Four checks passed. Confirmed by Nessus |
 | 39 | Phase 9: scan payroll again | 2026-12-28 | DONE. 0 Critical, 0 High |
+| 40 | Phase 9: last OpenVAS scan of payroll | 2026-12-28 | STOPPED EARLY. Partial results only |
 
 All five target servers are built and planted. They have no external IPs.
 
@@ -524,6 +525,12 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 - **Result:** 0 Critical, 0 High, 4 Medium, 0 Low. CVE-2013-3900 is gone.
 - **OpenVAS** scanned the same server at the same time. That broke our own rule of one scanner at a time. We accepted it to save time.
 - **Not deleted on 28 December as planned.** The servers stopped by themselves at 1:00 a.m. The report was downloaded on 29 December, with only scanner-1 running.
+
+### 40. Last OpenVAS scan of payroll
+- **Scan:** `11 OpenVAS - final payroll`, started about 9:28 p.m. Status on 29 December: Interrupted. Most likely the 1:00 a.m. automatic stop cut it off.
+- **Not run again.** Nessus had already confirmed payroll.
+- **Partial result:** no planted flaw reported. One High, CVE-2018-0598 in IExpress, listed twice. It has a workaround, no update.
+- **Our mistake:** this flaw was in the ranked list from scan 04 but was left out of the fix plan. It is now in the risk register as R-13.
 
 ## Decisions so far
 

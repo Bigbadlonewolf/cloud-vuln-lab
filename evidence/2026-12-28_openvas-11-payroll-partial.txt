@@ -1,0 +1,16 @@
+OpenVAS scan 11, payroll, with login. Started 28 Dec 2026, about 9:28 p.m. Read on 29 Dec, 7:07 a.m.
+PARTIAL. The scan was interrupted before it finished.
+
+SCAN 11 OpenVAS - final payroll: Interrupted
+--- confidence 70 and up (server | level | count)
+10.20.2.8|2 High|2
+10.20.2.8|3 Medium|3
+10.20.2.8|4 Low|1
+--- planted flaws still reported, any confidence
+--- everything at confidence 70 and up
+10.20.2.8|general/tcp|7.8|80|Windows IExpress Untrusted Search Path Vulnerability
+10.20.2.8|general/tcp|6.9|80|Microsoft Windows HID Functionality (Over USB) Code Execution Vulnerability (Jan 2011)
+10.20.2.8|135/tcp|5|80|DCE/RPC and MSRPC Services Enumeration Reporting
+10.20.2.8|general/tcp|3.3|80|Microsoft Windows Snipping Tool Information Disclosure Vulnerability (May 2025) - Windows
+--- count under confidence 70
+10.20.2.8|4

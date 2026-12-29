@@ -18,5 +18,6 @@ Rating is likelihood times impact, each scored 1 to 5. High is 15 or more. Mediu
 | R-10 | Neither scanner flags weak settings | all | 12 Medium | Mitigate: check settings by hand | 8 Medium | 5 of 13 were missed by both. 12 of 13 are now closed by hand |
 | R-11 | Ranking from one scanner leaves a dangerous flaw out of the plan | payroll | 15 High | Mitigate: rank both scanners together | 8 Medium | It happened once, with CVE-2013-3900. That flaw is fixed. The ranking method is not changed yet |
 | R-12 | Payroll uses a self-signed certificate and default processor settings | payroll | 6 Low | None yet. Ends when the lab is deleted | 6 Low | Open |
+| R-13 | A flaw in a built-in Windows tool has no update (IExpress, CVE-2018-0598) | payroll | 8 Medium | None yet. Suggested: accept, because the lab is being deleted | 8 Medium | Open, waiting for Lanre |
 
 Every score assumes a real company. In this lab the servers are isolated and the data is fake.

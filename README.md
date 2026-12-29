@@ -12,7 +12,7 @@
 
 I built five weak servers in a private Google Cloud network. I planted 10 flaws: 8 different CVEs, with the sudo flaw on three servers. I also planted 13 weak settings and one decoy. Then I scanned to see what the tools would find.
 
-- **Critical and High findings went from 190 to 0 in one day.** All ten planted flaws are confirmed fixed. See the [results](reports/RESULTS.md).
+- **Critical and High findings in Nessus went from 190 to 0 in one day.** All ten planted flaws are confirmed fixed. See the [results](reports/RESULTS.md).
 - **No out-of-support server is left running.** I moved the data from two servers to new ones, and shut down all four old ones.
 - **With a login, each scanner found 9 of 10 planted flaws. They missed different ones. Together they found all 10.**
 - Without a login, Nessus found 0 of 10 and OpenVAS found 3 of 10.
@@ -22,6 +22,7 @@ I built five weak servers in a private Google Cloud network. I planted 10 flaws:
 - Five of the 13 weak settings were flagged by neither scanner.
 - All four Linux servers were out of support. OpenVAS said so. Nessus did not.
 - **My fix plan missed one flaw on the CISA list.** I ranked the fixes from OpenVAS results, and only Nessus reported it. The final scan caught it and I fixed it.
+- One High is still open on payroll. Only OpenVAS reports it, and there is no update for it. See [what is left](reports/RESULTS.md#what-is-left).
 
 Full results: [scanner comparison](reports/SCANNER-COMPARISON.md). Proof: [scan reports](scans/README.md).
 

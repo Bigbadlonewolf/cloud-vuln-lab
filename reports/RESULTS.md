@@ -4,7 +4,7 @@
 
 ## Bottom line
 
-**Critical and High findings went from 190 to 0 in one day. All ten planted flaws are confirmed fixed.**
+**Critical and High findings in Nessus went from 190 to 0 in one day. All ten planted flaws are confirmed fixed.**
 
 Four servers were out of support. Two were replaced and all four were shut down. Every service that was kept still worked.
 
@@ -64,6 +64,12 @@ Twelve of the 13 were closed, each checked by a test on the server. The last one
 - **The plan missed a flaw on the KEV list.** I ranked the fixes from OpenVAS results. OpenVAS did not report CVE-2013-3900 on payroll. Nessus had reported it since the first login scan. The final scan caught it. The lesson: rank both scanners together.
 - **Payroll's first update stopped at 5:39 p.m. and nobody noticed until 7:09 p.m.** The connection to Windows dropped. The second method runs inside Windows, so a dropped connection cannot stop it.
 
+## OpenVAS on payroll: not finished
+
+The last OpenVAS scan of payroll was cut off, most likely by the 1:00 a.m. automatic stop. Its results are partial, so they are not used as proof that anything is fixed.
+
+It did show one High that Nessus does not report: **CVE-2018-0598 in IExpress**, a tool built into Windows. Microsoft offers a workaround, not an update. OpenVAS had already found it in the first login scan. It was in the ranked list, but I left it out of the fix plan by mistake. It is still open.
+
 ## False alarms
 
 - OpenVAS rated an Exim flaw on mail as High. It was a [proven false positive](../evidence/2026-12-28_false-positive-exim-spf.txt).
@@ -73,6 +79,8 @@ Twelve of the 13 were closed, each checked by a test on the server. The last one
 
 | Server | Finding | Severity | Why it is open |
 |---|---|---|---|
+| payroll | IExpress, CVE-2018-0598, OpenVAS only | High | No update exists. Avoid opening self-extracting files from shared folders |
+| payroll | USB keyboard and mouse service, CVE-2011-0638, OpenVAS only | Medium | No update exists. This is a cloud server with no USB ports |
 | payroll | Self-signed certificate, two findings | Medium | Needs a company certificate authority |
 | payroll | Processor flaw settings, two findings | Medium | Can slow the server. Needs testing first |
 

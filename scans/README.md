@@ -12,6 +12,7 @@ The two scanners side by side: [scanner comparison](../reports/SCANNER-COMPARISO
 | 07, with login, after all Linux fixes | [HTML](credentialed/nessus/2026-12-28_07-nessus-final.html) | [CSV](credentialed/nessus/2026-12-28_07-nessus-final.csv) |
 | 08, with login, payroll after all its fixes | [HTML](credentialed/nessus/2026-12-28_08-nessus-final-payroll.html) | [CSV](credentialed/nessus/2026-12-28_08-nessus-final-payroll.csv) |
 | 08b, the same scan again, after the last payroll fix | [HTML](credentialed/nessus/2026-12-28_08b-nessus-final-payroll-rescan.html) | [CSV](credentialed/nessus/2026-12-28_08b-nessus-final-payroll-rescan.csv) |
+| 11, OpenVAS with login, final payroll. Cut off, partial | | [Text](../evidence/2026-12-28_openvas-11-payroll-partial.txt) |
 
 | OpenVAS scan | Data | Note |
 |---|---|---|

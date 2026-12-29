@@ -28,8 +28,9 @@ Customer records and shared files were compared before and after the move. They 
 
 ## What is still a risk
 
-1. **Payroll's certificate is self-made.** Staff would see a browser warning. It needs a company certificate.
-2. **Servers get old again.** Without monthly updates, this comes back.
+1. **One payroll flaw has no update.** It is in a tool built into Windows. Our second scanner rates it serious. Staff should not open self-extracting files from shared folders.
+2. **Payroll's certificate is self-made.** Staff would see a browser warning. It needs a company certificate.
+3. **Servers get old again.** Without monthly updates, this comes back.
 
 ## What we would need next
 

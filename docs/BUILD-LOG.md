@@ -45,6 +45,7 @@ Account names, billing IDs and passwords are left out on purpose.
 | 33 | Phase 9: Nessus scan of all servers | 2026-12-28 | DONE. All ten planted flaws confirmed fixed |
 | 34 | Phase 9: shut down the old servers | 2026-12-28 | DONE. Four servers off |
 | 35 | Phase 8: close weak settings on payroll | 2026-12-28 | DONE. All nine checks passed |
+| 36 | Phase 8: close the patch window | 2026-12-28 | DONE. 2 destroyed |
 
 All five target servers are built and planted. They have no external IPs.
 
@@ -488,6 +489,12 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 - **Restarted** once.
 - **Result:** all nine checks passed. The share, the file and the web page still work.
 - **Next:** confirm with a scan.
+
+### 36. Close the patch window
+- **Command:** `scripts/window.sh close`, about 8:28 p.m.
+- **Plan:** 0 to add, 0 to change, 2 to destroy: the outbound web rule and the internet gateway for the weak servers.
+- **Applied:** 0 added, 0 changed, 2 destroyed.
+- **Open for:** just under four hours, from about 4:37 p.m. Payroll's failed first update is why it was that long.
 
 ## Decisions so far
 

@@ -15,3 +15,9 @@ Apply complete! Resources: 2 added, 0 changed, 0 destroyed.
 Close the patch window
 Plan: 0 to add, 0 to change, 2 to destroy.
 Apply complete! Resources: 0 added, 0 changed, 2 destroyed.
+
+=== 28 Dec 2026, about 8:28 p.m. New York time: patch window closed
+  # google_compute_firewall.targets_web_out[0] will be destroyed
+  # google_compute_router_nat.targets[0] will be destroyed
+Plan: 0 to add, 0 to change, 2 to destroy.
+Apply complete! Resources: 0 added, 0 changed, 2 destroyed.

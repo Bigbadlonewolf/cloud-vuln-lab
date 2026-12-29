@@ -46,6 +46,7 @@ Account names, billing IDs and passwords are left out on purpose.
 | 34 | Phase 9: shut down the old servers | 2026-12-28 | DONE. Four servers off |
 | 35 | Phase 8: close weak settings on payroll | 2026-12-28 | DONE. All nine checks passed |
 | 36 | Phase 8: close the patch window | 2026-12-28 | DONE. 2 destroyed |
+| 37 | Phase 9: final Nessus scan of payroll | 2026-12-28 | DONE. 1 High left |
 
 All five target servers are built and planted. They have no external IPs.
 
@@ -495,6 +496,19 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 - **Plan:** 0 to add, 0 to change, 2 to destroy: the outbound web rule and the internet gateway for the weak servers.
 - **Applied:** 0 added, 0 changed, 2 destroyed.
 - **Open for:** just under four hours, from about 4:37 p.m. Payroll's failed first update is why it was that long.
+
+### 37. Final Nessus scan of payroll
+- **Scan:** `08 Nessus - final payroll`, with login. Report time 8:50 p.m. The login worked.
+
+| Scan | Critical | High | Medium | Low |
+|---|---|---|---|---|
+| 02, before the fixes | 44 | 100 | 21 | 1 |
+| 08, after the fixes | 0 | 1 | 4 | 0 |
+
+- **High left:** CVE-2013-3900. Windows needs a setting turned on. Updates do not turn it on.
+- **Medium left:** two for the self-signed certificate, two for processor flaw settings.
+- **Our mistake:** CVE-2013-3900 is on the CISA KEV list, and Nessus had reported it since scan 02. The fix plan was ranked from OpenVAS results, and OpenVAS did not report it. It never got into the plan.
+- **Lesson:** rank the results of both scanners together, not one.
 
 ## Decisions so far
 

@@ -1,0 +1,5 @@
+START move
+PASS customer data: 2 rows, checksum d7e9c3a01efdd6db7cf607d4b8e36a5d
+PASS Redis keys: 0
+PASS shared files (checksum, count): e520d57c3ef6728d 1
+END move

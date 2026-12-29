@@ -1,0 +1,23 @@
+Isolation test, lab simulation
+Mon Dec 28 12:50:25 AM UTC 2026
+project: cloud-vuln-lab-5cd8
+scanner 10.20.1.2, target-a 10.20.2.3, target-b 10.20.2.2
+
+Should work
+PASS  1  scanner to target-a, SSH                     expected OPEN     got OPEN
+PASS  2  scanner to target-a, other port 8080         expected OPEN     got OPEN
+PASS  3  scanner to target-b, SSH                     expected OPEN     got OPEN
+PASS  4  scanner to internet                          expected OPEN     got OPEN
+Should be blocked
+PASS  5  target-a to scanner, SSH                     expected BLOCKED  got BLOCKED
+PASS  6  target-a to target-b, SSH                    expected BLOCKED  got BLOCKED
+PASS  7  target-a to internet, HTTPS                  expected BLOCKED  got BLOCKED
+PASS  8  target-a to internet, HTTP                   expected BLOCKED  got BLOCKED
+PASS  9  servers with an external IP                  expected none     got none
+
+Firewall log, blocked connections from target-a (can take a minute to appear)
+2026-12-28T00:51:10.360419874Z	10.20.2.2	22	network:lab-vpc/firewall:targets-deny-internal-out
+2026-12-28T00:51:01.218339292Z	10.20.1.2	22	network:lab-vpc/firewall:targets-deny-internal-out
+PASS  10 blocked attempts are logged                  expected yes      got yes
+
+RESULT: all 10 checks passed

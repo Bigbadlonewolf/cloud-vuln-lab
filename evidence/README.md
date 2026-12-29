@@ -4,6 +4,11 @@
 
 | Claim | Evidence |
 |---|---|
+| The network was isolated before any weak server was built | [Output](build/2026-12-27_isolation-test.txt): 10 of 10 checks passed |
+| Google's open default network was deleted first | [Output](build/2026-12-27_default-network-deleted.txt) |
+| Only one account can read the Terraform state | [Output](build/2026-12-27_state-bucket-private.txt) |
+| Clean copies were taken before the first scan | [Output](build/2026-12-28_clean-snapshots.txt) |
+| Data on the new servers matched the old ones | [Output](build/2026-12-28_data-move.txt) |
 | The first login scan failed, and its results were not used | [Screenshot](2026-12-28_nessus-02-first-run-login-failed.png): 0 succeeded, 2 failed |
 | The second login scan logged in to all five servers | [Screenshot](2026-12-28_nessus-02-login-passed-all-five.png) |
 | OpenVAS was loaded and ready | [Screenshot](2026-12-28_openvas-ready.png): 199,550 checks |

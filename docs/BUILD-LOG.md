@@ -50,6 +50,7 @@ Account names, billing IDs and passwords are left out on purpose.
 | 38 | Phase 8: fix CVE-2013-3900 on payroll | 2026-12-28 | DONE. Four checks passed. Confirmed by Nessus |
 | 39 | Phase 9: scan payroll again | 2026-12-28 | DONE. 0 Critical, 0 High |
 | 40 | Phase 9: last OpenVAS scan of payroll | 2026-12-28 | STOPPED EARLY. Partial results only |
+| 41 | Phase 10: save the evidence | 2026-12-29 | DONE. 92 files checked |
 
 All five target servers are built and planted. They have no external IPs.
 
@@ -532,6 +533,12 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 - **Partial result:** no planted flaw reported. One High, CVE-2018-0598 in IExpress, listed twice. It has a workaround, no update.
 - **Our mistake:** this flaw was in the ranked list from scan 04 but was left out of the fix plan. It is now in the risk register as R-13.
 - **Decision (Lanre, 29 Dec 2026):** accept R-13 until the lab is deleted. See RA-002.
+
+### 41. Save the evidence
+- **Command:** `scripts/teardown.sh bundle`. 92 files, downloaded to the PC.
+- **Checked:** no passwords or keys in it. The account email and project number were removed from what is published here.
+- **Code compared:** the Terraform files match this repo. Eight scripts here have small later corrections, such as a better TLS check and a second try when OpenVAS starts.
+- **Missing:** the outputs of phase 0 steps 1 to 6 were never saved to a file. Their results are in entries 1 to 6 of this log.
 
 ## Decisions so far
 

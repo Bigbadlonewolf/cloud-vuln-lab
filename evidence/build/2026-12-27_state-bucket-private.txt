@@ -1,0 +1,14 @@
+Operation "operations/acat.p2-[project number]-fe3d11e7-039f-4e33-bfc2-578b412684d6" finished successfully.
+Creating gs://cloud-vuln-lab-5cd8-tfstate/...
+  
+Updating gs://cloud-vuln-lab-5cd8-tfstate/...
+
+--- bucket settings
+location: US-CENTRAL1
+name: cloud-vuln-lab-5cd8-tfstate
+public_access_prevention: enforced
+uniform_bucket_level_access: true
+versioning_enabled: true
+--- people with access to this project
+roles/owner	user:[owner account]
+--- done

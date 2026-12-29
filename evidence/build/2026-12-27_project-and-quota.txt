@@ -1,0 +1,23 @@
+Mon Dec 28 12:28:07 AM UTC 2026
+project: cloud-vuln-lab-5cd8
+billing: True
+--- limits
+CPUS_ALL_REGIONS 32.0
+CPUS 200.0
+DISKS_TOTAL_GB 4096.0
+SSD_TOTAL_GB 500.0
+E2_CPUS 24.0
+--- networks
+default
+--- firewall rules
+default-allow-icmp	0.0.0.0/0
+default-allow-internal	10.128.0.0/9
+default-allow-rdp	0.0.0.0/0
+default-allow-ssh	0.0.0.0/0
+--- services
+compute.googleapis.com
+dns.googleapis.com
+iam.googleapis.com
+iap.googleapis.com
+logging.googleapis.com
+secretmanager.googleapis.com

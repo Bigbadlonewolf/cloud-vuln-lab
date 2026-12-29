@@ -15,6 +15,6 @@
 | P-09 | SMBv1, no signing, no NLA, open share | payroll | Change settings | 27 Jan 2027 | After P-01 | Open |
 | P-10 | TLS 1.0, status page, SMB signing | web, file | Change settings | 27 Jan 2027 | 28 Dec 2026 | Done, scan to confirm |
 | P-11 | Open relay, unencrypted mail login | mail | Change settings | 28 Mar 2027 | 28 Dec 2026 | Done, scan to confirm |
-| P-12 | Two possible false positives | mail, database | Check, then close or fix | 27 Jan 2027 | 29 Dec 2026 | Open |
+| P-12 | Two possible false positives | mail, database | Check, then close or fix | 27 Jan 2027 | 29 Dec 2026 | Closed by Lanre, 28 Dec 2026 |
 
 Deadlines come from the [fix plan](../reports/FIX-PLAN.md).

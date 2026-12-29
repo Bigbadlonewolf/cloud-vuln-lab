@@ -70,8 +70,8 @@ Lanre's decision: no out-of-support server stays. Accepting the risk was suggest
 
 | # | Server | Finding | What to check | Priority | Decision |
 |---|---|---|---|---|---|
-| 20 | mail | CVE-2023-42118 | Is the SPF add-on installed? If not, it is a false positive | P2 | |
-| 21 | database | OpenSSH version findings | Three are already fixed by Debian. Check the other eight | None yet | |
+| 20 | mail | CVE-2023-42118 | Is the SPF add-on installed? If not, it is a false positive | P2 | Closed: false positive |
+| 21 | database | OpenSSH version findings | Three are already fixed by Debian. Check the other eight | None yet | Closed: 3 false, 8 retired unchecked |
 
 ## Left for later
 
@@ -85,5 +85,5 @@ Low-risk items, such as TCP timestamps, weak SSH settings, old jQuery files and 
 | Date | 28 December 2026 |
 | Approved | Items 1 to 18 |
 | Item 19 | Migrate the data and shut the old servers down |
-| Item 20 | False positive, proven 28 Dec. Waiting for Lanre to close it |
-| Item 21 | Not decided yet |
+| Item 20 | Closed by Lanre, 28 Dec 2026. False positive, proven |
+| Item 21 | Closed by Lanre, 28 Dec 2026. Three proven false. Eight not checked, and end when the server is retired |

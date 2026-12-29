@@ -52,6 +52,7 @@ Account names, billing IDs and passwords are left out on purpose.
 | 40 | Phase 9: last OpenVAS scan of payroll | 2026-12-28 | STOPPED EARLY. Partial results only |
 | 41 | Phase 10: save the evidence | 2026-12-29 | DONE. 92 files checked |
 | 42 | Phase 10: delete the lab | 2026-12-29 | DONE. Nothing left |
+| 43 | Phase 10: delete the project | 2026-12-29 | DONE. Delete requested |
 
 All five target servers are built and planted. They have no external IPs.
 
@@ -546,6 +547,11 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 - **Why three:** Cloud Shell lost its connection to Google twice. Each run picked up what was left: 42, then 20, then 14 to destroy.
 - **Result:** 0 servers, 0 disks, 0 snapshots, 0 networks, 0 firewall rules, 0 addresses, 0 routers, 0 secrets.
 - **Passwords:** the scan and OpenVAS passwords that leaked into the AI chat no longer open anything.
+
+### 43. Delete the project
+- **Command:** `scripts/teardown.sh project`, about 7:24 a.m. Lanre typed the project name.
+- **Result:** project state DELETE_REQUESTED. Google removes it for good after about 30 days. The private bucket with the Terraform state goes with it.
+- **The project is closed.**
 
 ## Decisions so far
 

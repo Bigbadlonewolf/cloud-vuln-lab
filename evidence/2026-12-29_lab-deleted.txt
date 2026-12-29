@@ -31,3 +31,6 @@ firewall rules: 0
 addresses: 0
 routers: 0
 secrets: 0
+
+Command: teardown.sh project, about 7:24 a.m. New York time
+Project state: DELETE_REQUESTED

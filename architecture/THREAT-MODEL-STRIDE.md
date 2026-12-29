@@ -30,9 +30,11 @@ STRIDE is a checklist of six ways a system can be attacked. This page asks what 
 | Elevation of privilege: gaining more access | One broken server is used to attack the others | Weak servers cannot connect to each other or the scanner | Tested |
 | Elevation of privilege | A broken server is used to reach Google Cloud | Each server's account has no project permissions | In place |
 
-## What is still open
+## What was still open at the end
+
+The lab was deleted on 29 December 2026, so all four ended with it.
 
 1. **DNS lookups from weak servers.** Low risk with fake data. In a real network, use a DNS server that filters and logs.
 2. **One password for five servers.** If it leaks, all five are open to anyone on the scanner subnet. See [ADR-004](adr/ADR-004-use-one-scan-password-on-all-servers.md).
-3. **The password leaked once.** It was pasted into an AI chat on 28 December. It was not changed, because the lab is isolated and deleted this week. In a real company it would be changed at once.
+3. **The password leaked once.** It was pasted into an AI chat on 28 December. It was not changed, because the lab was isolated and about to be deleted. In a real company it would be changed at once.
 4. **One weak password is in the code on purpose.** It is planted flaw D4 on the database server.

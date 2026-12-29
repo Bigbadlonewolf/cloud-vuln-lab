@@ -43,6 +43,7 @@ Account names, billing IDs and passwords are left out on purpose.
 | 31 | Phase 8: build two supported servers and move the data | 2026-12-28 | DONE |
 | 32 | Phase 9: OpenVAS scan of old and new Linux servers | 2026-12-28 | DONE. Samba confirmed fixed |
 | 33 | Phase 9: Nessus scan of all servers | 2026-12-28 | DONE. All ten planted flaws confirmed fixed |
+| 34 | Phase 9: shut down the old servers | 2026-12-28 | DONE. Four servers off |
 
 All five target servers are built and planted. They have no external IPs.
 
@@ -438,7 +439,7 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 - **Setup:** all checks passed on both. No updates waiting.
 - **Data moved through scanner-1**, the only server allowed to reach both sides.
 - **Compared:** customer data 2 rows, same checksum. Redis 0 keys on both. Shared files 1 file, same checksum.
-- **Old servers:** still running until the last scans are done.
+- **Old servers:** kept running until the last scans were done. Shut down in entry 34.
 
 ### 32. OpenVAS scan of old and new Linux servers
 - **Scan:** `06 OpenVAS - final Linux`, 6:11 to 6:59 p.m., with login, started with `scripts/openvas.sh`.
@@ -470,6 +471,12 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 - **Confirmed fixed on payroll:** P1 PrintNightmare and P2. All ten planted flaws are now confirmed fixed.
 - **Confirmed closed:** open share, SMB signing on file, Redis password, web status page, TLS 1.0 on web.
 - **New on mail:** old TLS versions, caused by the settings script. See entry 32.
+
+### 34. Shut down the old servers
+- **Command:** `migrate.sh retire`, about 7:50 p.m., after the final scans.
+- **Safety check:** the script reads the saved result of the data move. It stops if that result is not three passes.
+- **Result:** database, file, mail and web show TERMINATED. database-new, file-new, payroll and scanner-1 show RUNNING.
+- **Still there:** the disks and snapshots of the old servers. They are deleted with the lab.
 
 ## Decisions so far
 

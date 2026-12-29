@@ -1,0 +1,12 @@
+Command: migrate.sh retire
+Date: 2026-12-28, about 7:50 p.m. New York time
+Copied from Cloud Shell output
+
+database      TERMINATED
+database-new  RUNNING
+file          TERMINATED
+file-new      RUNNING
+mail          TERMINATED
+payroll       RUNNING
+scanner-1     RUNNING
+web           TERMINATED

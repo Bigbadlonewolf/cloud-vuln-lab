@@ -24,7 +24,7 @@ STRIDE is a checklist of six ways a system can be attacked. This page asks what 
 | Tampering | Someone changes the Terraform state | Private bucket, one user, old versions kept | In place |
 | Repudiation: denying an action | Nobody can show who connected or what was blocked | Every firewall rule is logged. A build log records each step | In place |
 | Information disclosure: leaking data | A password ends up in code or output | Passwords are generated and kept in Secret Manager | One leak, see below |
-| Information disclosure | A weak server sends data out through DNS lookups | Nothing blocks it. Data is fake | Open |
+| Information disclosure | A weak server sends data out through DNS lookups | Nothing blocked it. Data was fake | Not fixed. Closed when the lab was deleted (R-08) |
 | Denial of service: stopping or draining it | A forgotten lab runs up a bill | Nightly stop at 1:00 a.m. and budget alerts | In place |
 | Denial of service | A scan crashes a server | Nessus safe checks are on. Clean snapshots exist | In place |
 | Elevation of privilege: gaining more access | One broken server is used to attack the others | Weak servers cannot connect to each other or the scanner | Tested |

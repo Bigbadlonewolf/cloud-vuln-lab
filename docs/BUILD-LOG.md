@@ -102,7 +102,7 @@ gcloud billing accounts list --format="table(displayName,open)"
 | cs-hc | Off | Nothing |
 
 - **Limits:** other services were not checked. Lists were cut at four items each.
-- **Open decision:** whether to turn billing back on for securevault-demo and bankvault-demo. [LANRE TO WRITE]
+- **Decision (Lanre, 28 Dec 2026):** leave billing off for securevault-demo and bankvault-demo.
 
 ### 6. Install Terraform
 - **Did:** installed Terraform in the home folder, so it survives Cloud Shell restarts. Installed only after the checksum matched.

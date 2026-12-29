@@ -22,6 +22,6 @@ A patch can break a service. I approve each fix so someone accountable decides w
 - Every change has a name and a date on it.
 - A bad fix can be undone from the snapshot.
 
-## Options rejected (draft, Lanre to confirm)
+## Options rejected
 
 - Patch everything automatically: rejected, nobody would be accountable for a broken service.

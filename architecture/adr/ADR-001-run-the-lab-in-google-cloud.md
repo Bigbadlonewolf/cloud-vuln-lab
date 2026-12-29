@@ -21,6 +21,6 @@ Together, the two labs show I can do the same work on-site and in the cloud.
 - Servers cost money while they run. They stop every night, and budget alerts are on.
 - Access and network rules must be right, because the lab is hosted on a public cloud.
 
-## Options rejected (draft, Lanre to confirm)
+## Options rejected
 
 - VirtualBox again: rejected, it would repeat what I have already shown.

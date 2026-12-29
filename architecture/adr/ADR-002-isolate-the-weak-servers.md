@@ -22,6 +22,6 @@ These servers are weak on purpose. If someone broke into one, they could use it 
 - Weak servers cannot download updates. Access opens only during a build or patch, and closes after.
 - Name lookups through Google's DNS are still possible. This is a known gap.
 
-## Options rejected (draft, Lanre to confirm)
+## Options rejected
 
 - Put the servers in an existing project: rejected, a mistake could affect other work.

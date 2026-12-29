@@ -23,6 +23,6 @@ It makes scanning with a login easier. I did not want to enter a different usern
 - The password leaked once, into an AI chat. It was not changed, because the lab is isolated and deleted this week.
 - I would not do this in a real company. Each server would have its own password, changed on a schedule.
 
-## Options rejected (draft, Lanre to confirm)
+## Options rejected
 
 - A different password for each server: safer, but rejected for a four-day lab.

@@ -22,6 +22,6 @@ Out-of-support servers should be isolated. Access to them should be approved and
 - The servers will still be unsupported after they are patched. That risk needs a signed acceptance.
 - Nessus did not report that Debian 9 is out of support.
 
-## Options rejected (draft, Lanre to confirm)
+## Options rejected
 
 - Use a newer Debian: rejected, the approved flaws are not in its packages.

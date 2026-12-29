@@ -22,6 +22,6 @@ A scanner without a license cannot scan. Waiting would use up the four days.
 - Rapid7 is not claimed as a tool used here.
 - Lesson: get the license before building the server.
 
-## Options rejected (draft, Lanre to confirm)
+## Options rejected
 
 - Wait for a Rapid7 license: rejected, no date was given.

@@ -22,6 +22,6 @@ It's standard practice to run both and compare them. Without a login, I see what
 - The first login scan failed because of a wrong password. The check caught it, and those results were not used.
 - Four scans take longer than two.
 
-## Options rejected (draft, Lanre to confirm)
+## Options rejected
 
 - Scan only with a login: rejected, it would not show how much the login adds.

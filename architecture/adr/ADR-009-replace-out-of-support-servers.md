@@ -27,6 +27,6 @@ Scope, agreed 28 December 2026: move database and file to new Debian 13 servers.
 - The old servers are patched first, because known flaws should not wait for a migration.
 - The website needs more than a new server. Drupal 7 is out of support too.
 
-## Options rejected (draft, Lanre to confirm)
+## Options rejected
 
 - Accept the risk until the lab is deleted: rejected by Lanre. It leaves the problem in place.

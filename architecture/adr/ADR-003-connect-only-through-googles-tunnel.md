@@ -22,6 +22,6 @@ Attackers scan the internet for open login ports all day. With the tunnel, no se
 - Scanner pages need a tunnel from my PC. This was slower to set up.
 - If my Google account is taken over, the lab is too.
 
-## Options rejected (draft, Lanre to confirm)
+## Options rejected
 
 - External addresses with a firewall allow-list: rejected, it leaves login ports facing the internet.

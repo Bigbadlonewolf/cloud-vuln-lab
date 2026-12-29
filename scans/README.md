@@ -1,6 +1,6 @@
 # Scan reports
 
-**Lab simulation.** Four scans before the fixes and two after, 28 December 2026. Nessus Professional trial 10.12.7 and OpenVAS (Greenbone Community).
+**Lab simulation.** Four scans before the fixes and three after, 28 December 2026. Nessus Professional trial 10.12.7 and OpenVAS (Greenbone Community).
 
 The two scanners side by side: [scanner comparison](../reports/SCANNER-COMPARISON.md).
 
@@ -9,6 +9,7 @@ The two scanners side by side: [scanner comparison](../reports/SCANNER-COMPARISO
 | 01, no login | [HTML](non-credentialed/nessus/2026-12-28_01-nessus-no-login.html) | [CSV](non-credentialed/nessus/2026-12-28_01-nessus-no-login.csv) |
 | 02, with login | [HTML](credentialed/nessus/2026-12-28_02-nessus-with-login.html) | [CSV](credentialed/nessus/2026-12-28_02-nessus-with-login.csv) |
 | 05, with login, after patching Linux | [HTML](credentialed/nessus/2026-12-28_05-nessus-after-patching.html) | [CSV](credentialed/nessus/2026-12-28_05-nessus-after-patching.csv) |
+| 07, with login, after all Linux fixes | [HTML](credentialed/nessus/2026-12-28_07-nessus-final.html) | [CSV](credentialed/nessus/2026-12-28_07-nessus-final.csv) |
 
 | OpenVAS scan | Data | Note |
 |---|---|---|

@@ -38,10 +38,11 @@ Account names, billing IDs and passwords are left out on purpose.
 | 26 | Remove Rapid7, open the patch window | 2026-12-28 | DONE |
 | 27 | Phase 8: patch the four Linux servers | 2026-12-28 | DONE |
 | 28 | Phase 9: Nessus rescan | 2026-12-28 | DONE. Samba still needs OpenVAS |
-| 29 | Phase 8: update payroll | 2026-12-28 | OPEN. Running |
+| 29 | Phase 8: update payroll | 2026-12-28 | OPEN. Three updates left |
 | 30 | Phase 8: close weak settings on Linux | 2026-12-28 | DONE. New scan still to confirm |
 | 31 | Phase 8: build two supported servers and move the data | 2026-12-28 | DONE |
 | 32 | Phase 9: OpenVAS scan of old and new Linux servers | 2026-12-28 | DONE. Samba confirmed fixed |
+| 33 | Phase 9: Nessus scan of all servers | 2026-12-28 | DONE. All ten planted flaws confirmed fixed |
 
 All five target servers are built and planted. They have no external IPs.
 
@@ -413,7 +414,10 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 
 ### 29. Update payroll
 - **Started:** about 4:37 p.m., with `scripts/patch-payroll.sh`. Snapshot first. Windows build before: 17763.914.
-- **Status:** OPEN.
+- **First attempt stopped at 5:39 p.m.** Ansible lost its connection to Windows during a long install. Nobody noticed until 7:09 p.m., because the check still said "running" the last time it was used.
+- **Fix:** `scripts/payroll-update.sh`. Windows runs the updates itself from a startup task and writes a log.
+- **Found at the restart, 7:14 p.m.:** the first attempt had moved Windows from build 17763.914 to 17763.9245. Three updates were left.
+- **Status:** the last three are installing.
 
 ### 30. Close weak settings on the Linux servers
 - **Approved by Lanre:** items 12 to 18, 28 December 2026.
@@ -447,6 +451,25 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 - **False positive proven:** CVE-2023-42118 on mail, rated High. Exim is built without SPF and libspf2 is not installed.
 - **Lost time:** the script stopped an earlier scan started by hand from the web page, because it had a different name.
 - **Second password exposure:** the OpenVAS admin password was pasted into the AI chat. Not changed. The page opens only through Google's tunnel and the lab is deleted the same day.
+
+### 33. Nessus scan of all servers
+- **Scan:** `07 Nessus - final Linux`, 7:18 to about 7:41 p.m., with login. Payroll was included by accident, in the middle of its updates.
+- **Login:** worked on all seven.
+
+| Server | Critical and High in scan 02 | Critical and High in scan 07 |
+|---|---|---|
+| file | 12 | 0 |
+| database | 9 | 0 |
+| mail | 10 | 0 |
+| web | 15 | 0 |
+| payroll | 144 | 12, updates not finished |
+| database-new | New | 0 |
+| file-new | New | 0 |
+
+- **New servers:** no rated finding of any level.
+- **Confirmed fixed on payroll:** P1 PrintNightmare and P2. All ten planted flaws are now confirmed fixed.
+- **Confirmed closed:** open share, SMB signing on file, Redis password, web status page, TLS 1.0 on web.
+- **New on mail:** old TLS versions, caused by the settings script. See entry 32.
 
 ## Decisions so far
 

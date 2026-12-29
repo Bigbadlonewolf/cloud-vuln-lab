@@ -531,6 +531,7 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 - **Not run again.** Nessus had already confirmed payroll.
 - **Partial result:** no planted flaw reported. One High, CVE-2018-0598 in IExpress, listed twice. It has a workaround, no update.
 - **Our mistake:** this flaw was in the ranked list from scan 04 but was left out of the fix plan. It is now in the risk register as R-13.
+- **Decision (Lanre, 29 Dec 2026):** accept R-13 until the lab is deleted. See RA-002.
 
 ## Decisions so far
 

@@ -17,7 +17,7 @@
 | Approve each fix before it is made | Done | ID.RA-07 | CM-3 | 7.2 | A.8.32 | 500.5 |
 | Take a snapshot before each fix | Done | PR.DS-11 | CP-9 | 11.2 | A.8.13 | 500.16 |
 | Fix, then scan again to confirm | Done | ID.RA-06 | SI-2 | 7.7 | A.8.8 | 500.5 |
-| Sign off any risk that stays open | Done, RA-001 | GV.RM-04, ID.RA-07 | RA-7 | 7.2 | Clause 6.1.3 | 500.9 |
+| Sign off any risk that stays open | Done, RA-001 and RA-002 | GV.RM-04, ID.RA-07 | RA-7 | 7.2 | Clause 6.1.3 | 500.9 |
 | Isolate unsupported servers, then replace them | Done | ID.AM-08 | SA-22 | 2.2 | A.8.8 | 500.5 |
 | Keep dated evidence | Done | GV.OV-03 | CA-7 | 7.1 | A.5.36 | 500.4 |
 

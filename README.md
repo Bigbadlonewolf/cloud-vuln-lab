@@ -70,7 +70,7 @@ All 8 planted CVEs are on the CISA list of flaws that attackers are known to use
 | 4 | Scan without a login, then with one | Done |
 | 5 | Compare the scanners with the answer key | [Done](reports/SCANNER-COMPARISON.md) |
 | 6 | Rank what to fix first | [Done](reports/FIX-PLAN.md) |
-| 7 | Approve, reject or accept each risk | Done. One [risk accepted](governance/RA-001_risk-acceptance_shared-scan-password.md) |
+| 7 | Approve, reject or accept each risk | Done. Two risks accepted: [RA-001](governance/RA-001_risk-acceptance_shared-scan-password.md), [RA-002](governance/RA-002_risk-acceptance_iexpress.md) |
 | 8 | Fix, and replace old servers | Done |
 | 9 | Scan again and measure | [Done](reports/RESULTS.md) |
 | 10 | Report, then delete the lab | Reports done, deletion next |

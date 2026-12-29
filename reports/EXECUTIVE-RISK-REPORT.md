@@ -4,7 +4,7 @@
 
 ## Bottom line
 
-Serious security findings fell from 190 to 0 in one day. No out-of-support server is running. One decision is waiting: accept a payroll flaw that has no update.
+Serious security findings fell from 190 to 0 in one day. No out-of-support server is running. No decision is waiting.
 
 ## Key numbers
 
@@ -23,7 +23,7 @@ Source: Nessus, with a login.
 |---|---|---|
 | One password opens every server | Medium | Accepted until the lab is deleted |
 | Scanners miss some weak settings | Medium | Settings were checked by hand. A regular check is on the roadmap |
-| A flaw in a Windows tool on payroll has no update | Medium | Open. The second scanner rates it High. Workaround only |
+| A flaw in a Windows tool on payroll has no update | Medium | Accepted until the lab is deleted. The second scanner rates it High |
 | Payroll uses a self-signed certificate | Low | Open. Needs a company certificate authority |
 
 Full list: [risk register](../governance/RISK-REGISTER.md).
@@ -36,6 +36,7 @@ Full list: [risk register](../governance/RISK-REGISTER.md).
 | Replace out-of-support servers. Do not accept the risk | Lanre Oluokun | 28 Dec 2026 |
 | Move the database and file servers. Retire mail and web | Lanre Oluokun | 28 Dec 2026 |
 | Accept one shared scan password until the lab is deleted | Lanre Oluokun | 28 Dec 2026 |
+| Accept the payroll flaw that has no update, until the lab is deleted | Lanre Oluokun | 29 Dec 2026 |
 
 ## Lessons
 

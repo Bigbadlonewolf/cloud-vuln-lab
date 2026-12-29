@@ -68,7 +68,7 @@ Twelve of the 13 were closed, each checked by a test on the server. The last one
 
 The last OpenVAS scan of payroll was cut off, most likely by the 1:00 a.m. automatic stop. Its results are partial, so they are not used as proof that anything is fixed.
 
-It did show one High that Nessus does not report: **CVE-2018-0598 in IExpress**, a tool built into Windows. Microsoft offers a workaround, not an update. OpenVAS had already found it in the first login scan. It was in the ranked list, but I left it out of the fix plan by mistake. It is still open.
+It did show one High that Nessus does not report: **CVE-2018-0598 in IExpress**, a tool built into Windows. Microsoft offers a workaround, not an update. OpenVAS had already found it in the first login scan. It was in the ranked list, but I left it out of the fix plan by mistake. It is accepted until the lab is deleted.
 
 ## False alarms
 
@@ -79,7 +79,7 @@ It did show one High that Nessus does not report: **CVE-2018-0598 in IExpress**,
 
 | Server | Finding | Severity | Why it is open |
 |---|---|---|---|
-| payroll | IExpress, CVE-2018-0598, OpenVAS only | High | No update exists. Avoid opening self-extracting files from shared folders |
+| payroll | IExpress, CVE-2018-0598, OpenVAS only | High | No update exists. [Accepted](../governance/RA-002_risk-acceptance_iexpress.md) until the lab is deleted |
 | payroll | USB keyboard and mouse service, CVE-2011-0638, OpenVAS only | Medium | No update exists. This is a cloud server with no USB ports |
 | payroll | Self-signed certificate, two findings | Medium | Needs a company certificate authority |
 | payroll | Processor flaw settings, two findings | Medium | Can slow the server. Needs testing first |

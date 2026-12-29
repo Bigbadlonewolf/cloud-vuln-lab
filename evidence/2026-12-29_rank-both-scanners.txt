@@ -1,0 +1,18 @@
+$ python3 scripts/rank_both.py --check
+PASS OpenVAS alone gives the same tier counts as the original plan
+PASS OpenVAS alone gives the same scores as the original plan
+PASS OpenVAS alone does not contain CVE-2013-3900
+PASS Both scanners together contain CVE-2013-3900
+PASS CVE-2013-3900 is ranked P1
+
+$ python3 scripts/rank_both.py
+OpenVAS 195 + Nessus 234 = 429 findings
+  P1: 274
+  P2: 99
+  P3: 47
+  P4: 9
+Nessus findings with no CVE that could be looked up: 111. Ranked by CVSS only.
+KEV flaws that only Nessus reported:
+  payroll  CVE-2013-3900  P1, rank 110 of 429  WinVerifyTrust Signature Validation CVE-2013-3900 Mitigation (EnableCertPaddingCheck)
+  payroll  CVE-2026-41091  P1, rank 132 of 429  Security Update for Windows Defender (May 2026) (CVE-2026-41091)
+  payroll  CVE-2026-45498  P1, rank 133 of 429  Windows Defender < 4.18.26040.7 DoS (CVE-2026-45498)

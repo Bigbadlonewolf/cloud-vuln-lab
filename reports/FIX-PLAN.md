@@ -66,6 +66,34 @@ Added after the final payroll scan:
 
 Item 22 was missed at first. The plan was ranked from OpenVAS results, and only Nessus reported this flaw.
 
+## Ranking both scanners together
+
+Written on 29 December, after the lab was deleted. It uses the saved scans, so it shows what the plan would have caught. It did not drive the fixes.
+
+[rank_both.py](../scripts/rank_both.py) puts Nessus scan 02 and OpenVAS scan 04 in one list, with the rules above.
+
+| Test | Result |
+|---|---|
+| OpenVAS alone gives the same 195 scores as the original plan | Pass |
+| OpenVAS alone does not contain CVE-2013-3900 | Pass |
+| Both together contain it, ranked P1 | Pass |
+
+The list has 429 findings and CVE-2013-3900 is number 110, because Windows updates fill the top. So the script also prints a short list of KEV flaws that only Nessus reported. There are three, all on payroll:
+
+| Flaw | Where it was fixed |
+|---|---|
+| CVE-2013-3900 | Item 22, added late |
+| CVE-2026-41091, Defender | Item 10, by the Defender update |
+| CVE-2026-45498, Defender | Item 10, by the Defender update |
+
+**Limits**
+
+- The same problem can appear twice, once from each scanner.
+- The Nessus trial report names updates, not CVEs. The script looks the CVEs up in OpenVAS's text for the same update. For 111 of 234 Nessus findings it found none, so those are ranked by CVSS only. PrintNightmare is one of them.
+- I wrote it knowing which flaw it had to catch.
+
+The full list: [ranked findings, both scanners](../data/2026-12-28_ranked-both-scanners.csv).
+
 ## Out of support
 
 | # | Server | Problem | Fix | Priority | Decision |
@@ -79,7 +107,7 @@ Lanre's decision: no out-of-support server stays. Accepting the risk was suggest
 | # | Server | Finding | What to check | Priority | Decision |
 |---|---|---|---|---|---|
 | 20 | mail | CVE-2023-42118 | Is the SPF add-on installed? If not, it is a false positive | P2 | Closed: false positive |
-| 21 | database | OpenSSH version findings | Three are already fixed by Debian. Check the other eight | None yet | Closed: 3 false, 8 retired unchecked |
+| 21 | database | OpenSSH version findings | Three are already fixed by Debian. Check the other eight | None yet | Closed. [All 11 checked by 29 Dec](SCANNER-COMPARISON.md#false-positives): 6 false, 5 minor |
 
 ## Left for later
 
@@ -94,4 +122,4 @@ Low-risk items, such as TCP timestamps, weak SSH settings, old jQuery files and 
 | Approved | Items 1 to 18 |
 | Item 19 | Migrate the data and shut the old servers down |
 | Item 20 | Closed by Lanre, 28 Dec 2026. False positive, proven |
-| Item 21 | Closed by Lanre, 28 Dec 2026. Three proven false. Eight not checked, and end when the server is retired |
+| Item 21 | Closed by Lanre, 28 Dec 2026. Three proven false. Eight not checked at the time. Checked on 29 December |

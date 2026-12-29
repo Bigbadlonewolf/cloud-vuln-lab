@@ -1,6 +1,6 @@
 Isolation test, lab simulation
 Mon Dec 28 12:50:25 AM UTC 2026
-project: cloud-vuln-lab-5cd8
+project: PROJECT-ID
 scanner 10.20.1.2, target-a 10.20.2.3, target-b 10.20.2.2
 
 Should work

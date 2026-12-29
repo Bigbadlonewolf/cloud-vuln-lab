@@ -4,18 +4,18 @@
 
 ## Bottom line
 
-Serious security findings fell from 190 to 0 in one day. No out-of-support server is running. No decision is waiting. The lab was deleted on 29 December, so these risks ended with it.
+Serious security findings in Nessus, our main scanner, fell from 190 to 0 in one day. Our second scanner, OpenVAS, still shows one High on payroll. It has no update, and I accepted it. No out-of-support server is running. No decision is waiting. The lab was deleted on 29 December, so these risks ended with it.
 
 ## Key numbers
 
 | Measure | Before | Now | Target |
 |---|---|---|---|
-| Critical and High findings, all servers | 190 | 0 | 0 |
+| Critical and High findings in Nessus, all servers | 190 | 0 | 0 |
 | Flaws we tracked, confirmed fixed | 0 of 10 | 10 of 10 | 10 of 10 |
 | Out-of-support servers running | 4 | 0 | 0 |
 | Fixes done on time | | 20 of 20 | 100% |
 
-Source: Nessus, with a login.
+Source: Nessus, with a login. OpenVAS still reports one High: [RA-002](../governance/RA-002_risk-acceptance_iexpress.md).
 
 ## Top risks at the end
 
@@ -24,7 +24,7 @@ Source: Nessus, with a login.
 | One password opens every server | Medium | Accepted. Ended when the lab was deleted |
 | Scanners miss some weak settings | Medium | Settings were checked by hand. A regular check is on the roadmap |
 | A flaw in a Windows tool on payroll has no update | Medium | Accepted. The second scanner rates it High |
-| Payroll uses a self-signed certificate | Low | Open. Needs a company certificate authority |
+| Payroll uses a self-signed certificate | Low | Not fixed. Ended when the lab was deleted |
 
 Full list: [risk register](../governance/RISK-REGISTER.md).
 

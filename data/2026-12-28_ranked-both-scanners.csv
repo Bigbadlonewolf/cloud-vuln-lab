@@ -1,0 +1,430 @@
+rank,tier,score,server,scanner,cvss,highest_epss,kev_cves,cves_known,title
+1,P1,1152.5,payroll,Nessus,9.9,0.99999,CVE-2025-24990 CVE-2025-47827 CVE-2025-59230 CVE-2025-59287,Y,KB5066586: Windows 10 version 1809 / Windows Server 2019 Security Update (October 2025)
+2,P1,1152.5,payroll,OpenVAS,9.9,0.99999,CVE-2025-24990 CVE-2025-47827 CVE-2025-59230 CVE-2025-59287,Y,Microsoft Windows Multiple Vulnerabilities (KB5066586)
+3,P1,1152.0,payroll,Nessus,9.8,0.99999,CVE-2023-36563 CVE-2023-36584 CVE-2023-44487,Y,KB5031361: Windows 10 version 1809 / Windows Server 2019 Security Update (October 2023)
+4,P1,1152.0,payroll,OpenVAS,9.8,0.99999,CVE-2023-36563 CVE-2023-36584 CVE-2023-44487,Y,Microsoft Windows Multiple Vulnerabilities (KB5031361)
+5,P1,1151.44,payroll,Nessus,9.8,0.99439,CVE-2023-36884,Y,KB5029247: Windows 10 version 1809 / Windows Server 2019 Security Update (August 2023)
+6,P1,1151.44,payroll,OpenVAS,9.8,0.99439,CVE-2023-36884,Y,Microsoft Windows Multiple Vulnerabilities (KB5029247)
+7,P1,1151.16,payroll,OpenVAS,9.8,0.99157,CVE-2020-0646,Y,Microsoft .NET Framework Multiple RCE Vulnerabilities (KB4535101)
+8,P1,1150.99,web,Nessus,9.8,0.99991,CVE-2018-7600,Y,Debian DSA-4156-1 : drupal7 - security update (Drupalgeddon 2)
+9,P1,1150.99,web,OpenVAS,9.8,0.99991,CVE-2018-7600,Y,Debian: Security Advisory (DSA-4156-1)
+10,P1,1150.96,mail,Nessus,9.8,0.99961,CVE-2019-10149,Y,Debian DSA-4456-1 : exim4 - security update
+11,P1,1150.96,mail,OpenVAS,9.8,0.99961,CVE-2019-10149,Y,Debian: Security Advisory (DSA-4456-1)
+12,P1,1150.12,web,Nessus,9.8,0.9912,CVE-2018-7602,Y,Debian DSA-4180-1 : drupal7 - security update (Drupalgeddon 2)
+13,P1,1150.12,web,OpenVAS,9.8,0.9912,CVE-2018-7602,Y,Debian: Security Advisory (DSA-4180-1)
+14,P1,1150.07,database,Nessus,10.0,0.97071,CVE-2022-0543,Y,Debian DSA-5081-1 : redis - security update
+15,P1,1150.07,database,OpenVAS,10.0,0.97071,CVE-2022-0543,Y,Debian: Security Advisory (DSA-5081-1)
+16,P1,1150.07,database,OpenVAS,10.0,0.97071,CVE-2022-0543,Y,Redis RCE Vulnerability (CVE-2022-0543) - Active Check
+17,P1,1149.93,payroll,Nessus,9.8,0.97933,CVE-2022-21882 CVE-2022-21919,Y,KB5009557: Windows 10 Version 1809 and Windows Server 2019 Security Update (January 2022)
+18,P1,1149.93,payroll,OpenVAS,9.8,0.97933,CVE-2022-21882 CVE-2022-21919,Y,Microsoft Windows Multiple Vulnerabilities (KB5009557)
+19,P1,1149.72,payroll,OpenVAS,10.0,0.96721,CVE-2020-1350,Y,Microsoft Windows Multiple Vulnerabilities (KB4558998)
+20,P1,1147.41,payroll,Nessus,9.8,0.95412,CVE-2023-28229 CVE-2023-28252,Y,KB5025229: Windows 10 version 1809 / Windows Server 2019 Security Update (April 2023)
+21,P1,1147.41,payroll,OpenVAS,9.8,0.95412,CVE-2023-28229 CVE-2023-28252,Y,Microsoft Windows Multiple Vulnerabilities (KB5025229)
+22,P1,1146.99,payroll,Nessus,8.8,0.9999,CVE-2024-21338 CVE-2024-21351 CVE-2024-21412,Y,KB5034768: Windows 10 version 1809 / Windows Server 2019 Security Update (February 2024)
+23,P1,1146.99,payroll,OpenVAS,8.8,0.9999,CVE-2024-21338 CVE-2024-21351 CVE-2024-21412,Y,Microsoft Windows Multiple Vulnerabilities (KB5034768)
+24,P1,1144.84,payroll,Nessus,8.8,0.9784,CVE-2021-36955 CVE-2021-40444,Y,KB5005568: Windows 10 Version 1809 and Windows Server 2019 September 2021 Security Update
+25,P1,1144.84,payroll,OpenVAS,8.8,0.9784,CVE-2021-36955 CVE-2021-40444,Y,Microsoft Windows Multiple Vulnerabilities (KB5005568)
+26,P1,1143.72,payroll,Nessus,8.8,0.96721,CVE-2020-1350,Y,KB4558998: Windows 10 Version 1809 and Windows Server 2019 July 2020 Security Update
+27,P1,1142.96,payroll,Nessus,9.8,0.90961,CVE-2022-24521 CVE-2022-26904,Y,KB5012647: Windows 10 version 1809 / Windows Server 2019 Security Update (April 2022)
+28,P1,1142.96,payroll,OpenVAS,9.8,0.90961,CVE-2022-24521 CVE-2022-26904,Y,Microsoft Windows Multiple Vulnerabilities (KB5012647)
+29,P1,1142.39,payroll,Nessus,9.8,0.90388,CVE-2023-36025 CVE-2023-36033 CVE-2023-36036 CVE-2023-36424,Y,KB5032196: Windows 10 version 1809 / Windows Server 2019 Security Update (November 2023)
+30,P1,1142.39,payroll,OpenVAS,9.8,0.90388,CVE-2023-36025 CVE-2023-36033 CVE-2023-36036 CVE-2023-36424,Y,Microsoft Windows Multiple Vulnerabilities (KB5032196)
+31,P1,1141.08,payroll,Nessus,9.8,0.89078,CVE-2020-0601 CVE-2020-0638,Y,KB4534273: Windows 10 Version 1809 and Windows Server 2019 January 2020 Security Update
+32,P1,1141.08,payroll,OpenVAS,9.8,0.89078,CVE-2020-0601 CVE-2020-0638,Y,Microsoft Windows Multiple Vulnerabilities (KB4534273)
+33,P1,1140.96,file,Nessus,7.8,0.99962,CVE-2021-3156,Y,Debian DLA-2534-1 : sudo security update
+34,P1,1140.96,file,OpenVAS,7.8,0.99962,CVE-2021-3156,Y,Debian: Security Advisory (DLA-2534-1)
+35,P1,1140.96,file,OpenVAS,7.8,0.99962,CVE-2021-3156,Y,Sudo Heap-Based Buffer Overflow Vulnerability (Baron Samedit) - Active Check
+36,P1,1140.96,mail,Nessus,7.8,0.99962,CVE-2021-3156,Y,Debian DLA-2534-1 : sudo security update
+37,P1,1140.96,mail,OpenVAS,7.8,0.99962,CVE-2021-3156,Y,Debian: Security Advisory (DLA-2534-1)
+38,P1,1140.96,mail,OpenVAS,7.8,0.99962,CVE-2021-3156,Y,Sudo Heap-Based Buffer Overflow Vulnerability (Baron Samedit) - Active Check
+39,P1,1140.96,web,Nessus,7.8,0.99962,CVE-2021-3156,Y,Debian DLA-2534-1 : sudo security update
+40,P1,1140.96,web,OpenVAS,7.8,0.99962,CVE-2021-3156,Y,Debian: Security Advisory (DLA-2534-1)
+41,P1,1140.96,web,OpenVAS,7.8,0.99962,CVE-2021-3156,Y,Sudo Heap-Based Buffer Overflow Vulnerability (Baron Samedit) - Active Check
+42,P1,1139.53,payroll,Nessus,8.8,0.92529,CVE-2023-21674,Y,KB5022286: Windows 10 version 1809 / Windows Server 2019 Security Update (January 2023)
+43,P1,1139.53,payroll,OpenVAS,8.8,0.92529,CVE-2023-21674,Y,Microsoft Windows Multiple Vulnerabilities (KB5022286)
+44,P1,1138.89,file,OpenVAS,7.5,0.99389,CVE-2020-1472,Y,Debian: Security Advisory (DLA-2463-1)
+45,P1,1137.81,payroll,Nessus,9.8,0.85812,CVE-2022-37969,Y,KB5017315: Windows 10 version 1809 / Windows Server 2019 Security Update (September 2022)
+46,P1,1137.81,payroll,OpenVAS,9.8,0.85812,CVE-2022-37969,Y,Microsoft Windows Multiple Vulnerabilities (KB5017315)
+47,P1,1136.92,database,Nessus,7.8,0.94921,CVE-2021-4034,Y,Debian DSA-5059-1 : policykit-1 - security update
+48,P1,1136.92,database,OpenVAS,7.8,0.94921,CVE-2021-4034,Y,Debian: Security Advisory (DSA-5059-1)
+49,P1,1136.35,payroll,Nessus,9.8,0.84345,CVE-2024-38112,Y,KB5040430: Windows 10 version 1809 / Windows Server 2019 Security Update (July 2024)
+50,P1,1136.35,payroll,OpenVAS,9.8,0.84345,CVE-2024-38112,Y,"Microsoft Windows Multiple Vulnerabilities (KB5040430, Blast-RADIUS)"
+51,P1,1136.3,payroll,Nessus,9.8,0.84299,CVE-2023-24880,Y,KB5023702: Windows 10 version 1809 / Windows Server 2019 Security Update (March 2023)
+52,P1,1136.3,payroll,OpenVAS,9.8,0.84299,CVE-2023-24880,Y,Microsoft Windows Multiple Vulnerabilities (KB5023702)
+53,P1,1136.27,payroll,Nessus,9.8,0.84266,CVE-2024-43451 CVE-2024-49039,Y,KB5046615: Windows 10 version 1809 / Windows Server 2019 Security Update (November 2024)
+54,P1,1136.27,payroll,OpenVAS,9.8,0.84266,CVE-2024-43451 CVE-2024-49039,Y,Microsoft Windows Multiple Vulnerabilities (KB5046615)
+55,P1,1135.5,payroll,OpenVAS,9.8,0.835,CVE-2022-26923 CVE-2022-26925,Y,Microsoft Windows Multiple Vulnerabilities (KB5013941)
+56,P1,1135.47,payroll,OpenVAS,9.8,0.83466,CVE-2024-49138,Y,Microsoft Windows Multiple Vulnerabilities (KB5048661)
+57,P1,1134.78,payroll,OpenVAS,9.4,0.84777,CVE-2021-1675 CVE-2021-31199 CVE-2021-31201 CVE-2021-31955 CVE-2021-31956 CVE-2021-33742,Y,Microsoft Windows Multiple Vulnerabilities (KB5003646)
+58,P1,1133.86,payroll,Nessus,8.8,0.86863,CVE-2020-0674 CVE-2020-0683,Y,KB4532691: Windows 10 Version 1809 and Windows Server 2019 February 2020 Security Update
+59,P1,1133.86,payroll,OpenVAS,8.8,0.86863,CVE-2020-0674 CVE-2020-0683,Y,Microsoft Windows Multiple Vulnerabilities (KB4532691)
+60,P1,1131.71,web,Nessus,6.1,0.99215,CVE-2020-11023,Y,Debian DSA-4693-1 : drupal7 - security update
+61,P1,1131.71,web,OpenVAS,6.1,0.99215,CVE-2020-11023,Y,Debian: Security Advisory (DSA-4693-1)
+62,P1,1131.53,payroll,Nessus,8.8,0.84528,CVE-2025-33053 CVE-2025-33073,Y,KB5060531: Windows 10 version 1809 / Windows Server 2019 Security Update (June 2025)
+63,P1,1131.53,payroll,OpenVAS,8.8,0.84528,CVE-2025-33053 CVE-2025-33073,Y,Microsoft Windows Multiple Vulnerabilities (KB5060531)
+64,P1,1130.5,payroll,Nessus,8.8,0.835,CVE-2022-26923 CVE-2022-26925,Y,KB5013941: Windows 10 version 1809 / Windows Server 2019 Security Update (May 2022)
+65,P1,1130.38,payroll,OpenVAS,9.8,0.78376,CVE-2021-1732,Y,Microsoft Windows Multiple Vulnerabilities (KB4601345)
+66,P1,1129.78,payroll,Nessus,9.8,0.77775,CVE-2022-34713,Y,KB5016623: Windows 10 version 1809 / Windows Server 2019 Security Update (August 2022)
+67,P1,1129.78,payroll,OpenVAS,9.8,0.77775,CVE-2022-34713,Y,Microsoft Windows Multiple Vulnerabilities (KB5016623)
+68,P1,1128.47,payroll,Nessus,8.4,0.83466,CVE-2024-49138,Y,KB5048661: Windows 10 version 1809 / Windows Server 2019 Security Update (December 2024)
+69,P1,1126.78,payroll,Nessus,7.8,0.84777,CVE-2021-1675 CVE-2021-31199 CVE-2021-31201 CVE-2021-31955 CVE-2021-31956 CVE-2021-33742,Y,KB5003646: Windows 10 version 1809 / Windows Server 2019 Security Update (June 2021)
+70,P1,1126.3,payroll,OpenVAS,9.8,0.74295,CVE-2024-30088 CVE-2024-35250 CVE-2024-38213,Y,Microsoft Windows Multiple Vulnerabilities (KB5039217)
+71,P1,1125.55,web,Nessus,7.8,0.84554,CVE-2020-28949,Y,Debian DLA-2466-1 : drupal7 security update
+72,P1,1125.55,web,OpenVAS,7.8,0.84554,CVE-2020-28949,Y,Debian: Security Advisory (DLA-2466-1)
+73,P1,1125.17,payroll,Nessus,9.0,0.7717,CVE-2021-41379 CVE-2021-42278 CVE-2021-42287,Y,KB5007206: Windows 10 Version 1809 and Windows Server 2019 Security Update (November 2021)
+74,P1,1125.17,payroll,OpenVAS,9.0,0.7717,CVE-2021-41379 CVE-2021-42278 CVE-2021-42287,Y,Microsoft Windows Multiple Vulnerabilities (KB5007206)
+75,P1,1124.15,payroll,Nessus,9.8,0.72149,CVE-2024-38106 CVE-2024-38107 CVE-2024-38178 CVE-2024-38193,Y,KB5041578: Windows 10 version 1809 / Windows Server 2019 Security Update (August 2024)
+76,P1,1124.15,payroll,OpenVAS,9.8,0.72149,CVE-2024-38106 CVE-2024-38107 CVE-2024-38178 CVE-2024-38193,Y,Microsoft Windows Multiple Vulnerabilities (KB5041578)
+77,P1,1122.89,file,Nessus,4.3,0.99389,CVE-2020-1472,Y,Debian DLA-2463-1 : samba security update
+78,P1,1120.49,payroll,Nessus,8.5,0.74986,CVE-2022-44698,Y,KB5021237: Windows 10 version 1809 / Windows Server 2019 Security Update (December 2022)
+79,P1,1120.49,payroll,OpenVAS,8.5,0.74986,CVE-2022-44698,Y,Microsoft Windows Multiple Vulnerabilities (KB5021237)
+80,P1,1120.38,payroll,Nessus,7.8,0.78376,CVE-2021-1732,Y,KB4601345: Windows 10 Version 1809 and Windows Server 2019 February 2021 Security Update
+81,P1,1118.52,payroll,Nessus,9.9,0.66023,CVE-2021-34484 CVE-2021-34486 CVE-2021-36942 CVE-2021-36948,Y,KB5005030: Windows 10 Version 1809 and Windows Server 2019 Security Update (August 2021)
+82,P1,1118.52,payroll,OpenVAS,9.9,0.66023,CVE-2021-34484 CVE-2021-34486 CVE-2021-36942 CVE-2021-36948,Y,Microsoft Windows Multiple Vulnerabilities (KB5005030)
+83,P1,1116.78,payroll,Nessus,7.9,0.74277,CVE-2022-21971 CVE-2022-21999 CVE-2022-22718,Y,KB5010351: Windows 10 version 1809 / Windows Server 2019 Security Update (February 2022)
+84,P1,1116.78,payroll,OpenVAS,7.9,0.74277,CVE-2022-21971 CVE-2022-21999 CVE-2022-22718,Y,Microsoft Windows Multiple Vulnerabilities (KB5010351)
+85,P1,1114.93,payroll,Nessus,9.0,0.66926,CVE-2024-43572 CVE-2024-43573,Y,KB5044277: Windows 10 version 1809 / Windows Server 2019 Security Update (October 2024)
+86,P1,1114.93,payroll,OpenVAS,9.0,0.66926,CVE-2024-43572 CVE-2024-43573,Y,Microsoft Windows Multiple Vulnerabilities (KB5044277)
+87,P1,1114.8,payroll,Nessus,7.5,0.74295,CVE-2024-30088 CVE-2024-35250 CVE-2024-38213,Y,KB5039217: Windows 10 version 1809 / Windows Server 2019 Security Update (June 2024)
+88,P1,1111.1,payroll,OpenVAS,8.8,0.64102,CVE-2021-28310,Y,Microsoft Windows Multiple Vulnerabilities (KB5001342)
+89,P1,1110.1,web,Nessus,7.5,0.70595,CVE-2020-36193,Y,Debian DLA-2530-1 : drupal7 security update
+90,P1,1110.1,web,OpenVAS,7.5,0.70595,CVE-2020-36193,Y,Debian: Security Advisory (DLA-2530-1)
+91,P1,1109.58,payroll,OpenVAS,8.8,0.62576,CVE-2024-29988,Y,Microsoft Windows Multiple Vulnerabilities (KB5036896)
+92,P1,1107.17,payroll,Nessus,8.8,0.60169,CVE-2020-0986,Y,KB4561608: Windows 10 Version 1809 and Windows Server 2019 June 2020 Security Update
+93,P1,1107.17,payroll,OpenVAS,8.8,0.60169,CVE-2020-0986,Y,Microsoft Windows Multiple Vulnerabilities (KB4561608)
+94,P1,1106.49,payroll,Nessus,9.8,0.54486,CVE-2024-38014 CVE-2024-38217 CVE-2024-43461,Y,KB5043050: Windows 10 version 1809 / Windows Server 2019 Security Update (September 2024)
+95,P1,1106.49,payroll,OpenVAS,9.8,0.54486,CVE-2024-38014 CVE-2024-38217 CVE-2024-43461,Y,Microsoft Windows Multiple Vulnerabilities (KB5043050)
+96,P1,1106.1,payroll,Nessus,7.8,0.64102,CVE-2021-28310,Y,KB5001342: Windows 10 version 1809 / Windows Server 2019 Security Update (Apr 2021)
+97,P1,1104.58,payroll,Nessus,7.8,0.62576,CVE-2024-29988,Y,KB5036896: Windows 10 version 1809 / Windows Server 2019 Security Update (April 2024)
+98,P1,1103.27,payroll,Nessus,8.8,0.56269,CVE-2022-38028 CVE-2022-41033,Y,KB5018419: Windows 10 version 1809 / Windows Server 2019 Security Update (October 2022)
+99,P1,1103.27,payroll,OpenVAS,8.8,0.56269,CVE-2022-38028 CVE-2022-41033,Y,Microsoft Windows Multiple Vulnerabilities (KB5018419)
+100,P1,1096.43,payroll,Nessus,9.8,0.44435,CVE-2023-32046 CVE-2023-32049 CVE-2023-36874,Y,KB5028168: Windows 10 version 1809 / Windows Server 2019 Security Update (July 2023)
+101,P1,1096.43,payroll,OpenVAS,9.8,0.44435,CVE-2023-32046 CVE-2023-32049 CVE-2023-36874,Y,Microsoft Windows Multiple Vulnerabilities (KB5028168)
+102,P1,1095.26,payroll,Nessus,8.8,0.4826,CVE-2025-24054 CVE-2025-24984 CVE-2025-24985 CVE-2025-24991 CVE-2025-24993 CVE-2025-26633,Y,KB5053596: Windows 10 version 1809 / Windows Server 2019 Security Update (March 2025)
+103,P1,1095.26,payroll,OpenVAS,8.8,0.4826,CVE-2025-24054 CVE-2025-24984 CVE-2025-24985 CVE-2025-24991 CVE-2025-24993 CVE-2025-26633,Y,Microsoft Windows Multiple Vulnerabilities (KB5053596)
+104,P1,1095.17,payroll,Nessus,9.8,0.43172,CVE-2023-21823 CVE-2023-23376,Y,KB5022840: Windows 10 version 1809 / Windows Server 2019 Security Update (February 2023)
+105,P1,1095.17,payroll,OpenVAS,9.8,0.43172,CVE-2023-21823 CVE-2023-23376,Y,Microsoft Windows Multiple Vulnerabilities (KB5022840)
+106,P1,1094.52,payroll,Nessus,9.8,0.42524,CVE-2020-0787,Y,KB4538461: Windows 10 Version 1809 and Windows Server 2019 March 2020 Security Update
+107,P1,1094.52,payroll,OpenVAS,9.8,0.42524,CVE-2020-0787,Y,Microsoft Windows Multiple Vulnerabilities (KB4538461)
+108,P1,1092.83,payroll,Nessus,9.9,0.40325,CVE-2021-31979 CVE-2021-33771 CVE-2021-34448,Y,KB5004244: Windows 10 version 1809 / Windows Server 2019 Security Update (July 2021)
+109,P1,1092.83,payroll,OpenVAS,9.9,0.40325,CVE-2021-31979 CVE-2021-33771 CVE-2021-34448,Y,Microsoft Windows Multiple Vulnerabilities (KB5004244)
+110,P1,1091.65,payroll,Nessus,8.8,0.44647,CVE-2013-3900,Y,WinVerifyTrust Signature Validation CVE-2013-3900 Mitigation (EnableCertPaddingCheck)
+111,P1,1086.65,payroll,Nessus,8.8,0.39655,CVE-2025-21391 CVE-2025-21418,Y,KB5052000: Windows 10 version 1809 / Windows Server 2019 Security Update (February 2025)
+112,P1,1086.65,payroll,OpenVAS,8.8,0.39655,CVE-2025-21391 CVE-2025-21418,Y,Microsoft Windows Multiple Vulnerabilities (KB5052000)
+113,P1,1081.92,payroll,Nessus,8.8,0.34924,CVE-2025-30397 CVE-2025-30400 CVE-2025-32701 CVE-2025-32706 CVE-2025-32709,Y,KB5058392: Windows 10 version 1809 / Windows Server 2019 Security Update (May 2025)
+114,P1,1081.92,payroll,OpenVAS,8.8,0.34924,CVE-2025-30397 CVE-2025-30400 CVE-2025-32701 CVE-2025-32706 CVE-2025-32709,Y,Microsoft Windows Multiple Vulnerabilities (KB5058392)
+115,P1,1081.65,payroll,OpenVAS,7.8,0.39653,CVE-2021-1647,Y,Microsoft Windows Defender Antimalware Platform RCE Vulnerability (Jan 2021)
+116,P1,1080.38,payroll,Nessus,8.8,0.33376,CVE-2022-22047,Y,KB5015811: Windows 10 version 1809 / Windows Server 2019 Security Update (July 2022)
+117,P1,1080.38,payroll,OpenVAS,8.8,0.33376,CVE-2022-22047,Y,Microsoft Windows Multiple Vulnerabilities (KB5015811)
+118,P1,1078.57,web,Nessus,8.8,0.32568,CVE-2020-13671,Y,Debian DLA-2458-1 : drupal7 security update
+119,P1,1078.57,web,OpenVAS,8.8,0.32568,CVE-2020-13671,Y,Debian: Security Advisory (DLA-2458-1)
+120,P1,1074.91,payroll,Nessus,8.8,0.27909,CVE-2023-36802,Y,KB5030214: Windows 10 version 1809 / Windows Server 2019 Security Update (September 2023)
+121,P1,1074.91,payroll,OpenVAS,8.8,0.27909,CVE-2023-36802,Y,Microsoft Windows Multiple Vulnerabilities (KB5030214)
+122,P1,1071.78,payroll,Nessus,8.8,0.24777,CVE-2022-41049 CVE-2022-41073 CVE-2022-41091 CVE-2022-41125 CVE-2022-41128,Y,KB5019966: Windows 10 version 1809 / Windows Server 2019 Security Update (November 2022)
+123,P1,1071.78,payroll,OpenVAS,8.8,0.24777,CVE-2022-41049 CVE-2022-41073 CVE-2022-41091 CVE-2022-41125 CVE-2022-41128,Y,Microsoft Windows Multiple Vulnerabilities (KB5019966)
+124,P1,1066.25,payroll,Nessus,8.8,0.19254,CVE-2025-29824,Y,KB5055519: Windows 10 version 1809 / Windows Server 2019 Security Update (April 2025)
+125,P1,1066.25,payroll,OpenVAS,8.8,0.19254,CVE-2025-29824,Y,Microsoft Windows Multiple Vulnerabilities (KB5055519)
+126,P1,1064.24,payroll,Nessus,9.8,0.12245,CVE-2021-43226,Y,KB5008218: Windows 10 version 1809 / Windows Server 2019 Security Update (December 2021)
+127,P1,1064.24,payroll,OpenVAS,9.8,0.12245,CVE-2021-43226,Y,Microsoft Windows Multiple Vulnerabilities (KB5008218)
+128,P1,1063.26,payroll,OpenVAS,8.8,0.16256,CVE-2024-26169,Y,Microsoft Windows Multiple Vulnerabilities (KB5035849)
+129,P1,1059.76,payroll,Nessus,8.1,0.16256,CVE-2024-26169,Y,KB5035849: Windows 10 version 1809 / Windows Server 2019 Security Update (March 2024)
+130,P1,1058.51,payroll,Nessus,8.8,0.11514,CVE-2024-30040 CVE-2024-30051,Y,KB5037765: Windows 10 version 1809 / Windows Server 2019 Security Update (May 2024)
+131,P1,1058.51,payroll,OpenVAS,8.8,0.11514,CVE-2024-30040 CVE-2024-30051,Y,Microsoft Windows Multiple Vulnerabilities (KB5037765)
+132,P1,1050.34,payroll,Nessus,7.8,0.08343,CVE-2026-41091,Y,Security Update for Windows Defender (May 2026) (CVE-2026-41091)
+133,P1,1034.12,payroll,Nessus,4.0,0.11121,CVE-2026-45498,Y,Windows Defender < 4.18.26040.7 DoS (CVE-2026-45498)
+134,P1,141.87,payroll,Nessus,8.8,0.94868,,Y,KB5033371: Windows 10 version 1809 / Windows Server 2019 Security Update (December 2023)
+135,P1,141.87,payroll,OpenVAS,8.8,0.94868,,Y,Microsoft Windows Multiple Vulnerabilities (KB5033371)
+136,P1,140.2,payroll,OpenVAS,7.5,0.99696,,Y,SSL/TLS: Report Vulnerable Cipher Suites for HTTPS
+137,P1,133.66,database,Nessus,9.9,0.81164,,Y,Debian dla-4325 : redis - security update
+138,P1,133.66,database,OpenVAS,9.9,0.81164,,Y,Debian: Security Advisory (DLA-4325-1)
+139,P1,125.57,payroll,OpenVAS,9.8,0.73573,,Y,Microsoft Windows Multiple Vulnerabilities (KB5050008)
+140,P1,123.3,payroll,OpenVAS,4.3,0.98803,,Y,SSL/TLS: Deprecated TLSv1.0 and TLSv1.1 Protocol Detection
+141,P1,123.3,payroll,OpenVAS,4.3,0.98803,,Y,SSL/TLS: Deprecated TLSv1.0 and TLSv1.1 Protocol Detection
+142,P1,120.57,payroll,Nessus,8.8,0.73573,,Y,KB5050008: Windows 10 version 1809 / Windows Server 2019 Security Update (January 2025)
+143,P1,105.8,database,Nessus,8.8,0.58797,,Y,Debian dla-3885 : redis - security update
+144,P1,105.8,database,OpenVAS,8.8,0.58797,,Y,Debian: Security Advisory (DLA-3885-1)
+145,P1,103.38,payroll,Nessus,8.8,0.56376,,Y,KB5011503: Windows 10 version 1809 / Windows Server 2019 Security Update (March 2022)
+146,P1,103.38,payroll,OpenVAS,8.8,0.56376,,Y,Microsoft Windows Multiple Vulnerabilities (KB5011503)
+147,P1,93.69,payroll,OpenVAS,9.8,0.4169,,Y,Microsoft Windows Multiple Vulnerabilities (KB5062557)
+148,P1,92.55,payroll,Nessus,9.8,0.40548,,Y,KB5063877: Windows 10 version 1809 / Windows Server 2019 Security Update (August 2025)
+149,P1,92.55,payroll,OpenVAS,9.8,0.40548,,Y,Microsoft Windows Multiple Vulnerabilities (KB5063877)
+150,P1,91.99,payroll,OpenVAS,9.9,0.39486,,Y,Microsoft Windows Multiple Vulnerabilities (KB5003171)
+151,P1,86.07,payroll,OpenVAS,9.8,0.34073,,Y,Microsoft Windows Multiple Vulnerabilities (KB5065428)
+152,P1,83.69,payroll,Nessus,7.8,0.4169,,Y,KB5062557: Windows 10 version 1809 / Windows Server 2019 Security Update (July 2025)
+153,P1,81.07,payroll,Nessus,8.8,0.34073,,Y,KB5065428: Windows 10 version 1809 / Windows Server 2019 Security Update (September 2025)
+154,P1,76.97,payroll,Nessus,9.9,0.24475,,Y,KB4592440: Windows 10 Version 1809 and Windows Server 2019 December 2020 Security Update
+155,P1,74.99,payroll,Nessus,6.5,0.39486,,Y,KB5003171: Windows 10 version 1809 / Windows Server 2019 Security Update (May 2021)
+156,P1,70.58,payroll,Nessus,8.8,0.23575,,Y,KB5034127: Windows 10 version 1809 / Windows Server 2019 Security Update (January 2024)
+157,P1,70.58,payroll,OpenVAS,8.8,0.23575,,Y,Microsoft Windows Multiple Vulnerabilities (KB5034127)
+158,P1,69.97,payroll,OpenVAS,8.5,0.24475,,Y,Microsoft Windows Multiple Vulnerabilities (KB4592440)
+159,P1,62.03,payroll,Nessus,9.8,0.10031,,Y,KB4598230: Windows 10 Version 1809 and Windows Server 2019 January 2021 Security Update
+160,P1,60.81,payroll,Nessus,8.8,0.13814,,Y,KB4577668: Windows 10 Version 1809 and Windows Server 2019 October 2020 Security Update
+161,P1,60.81,payroll,OpenVAS,8.8,0.13814,,Y,Microsoft Windows Multiple Vulnerabilities (KB4577668)
+162,P1,60.12,database,Nessus,9.8,0.08116,,Y,Debian dla-4025 : redis - security update
+163,P1,60.12,database,OpenVAS,9.8,0.08116,,Y,Debian: Security Advisory (DLA-4025-1)
+164,P1,59.28,payroll,OpenVAS,9.8,0.07281,,Y,Adobe Flash Player Microsoft Edge and Internet Explorer Security Update (APSB20-30) - Windows
+165,P1,58.66,payroll,OpenVAS,9.8,0.06658,,Y,Microsoft .NET Framework Multiple Vulnerabilities (KB5032337)
+166,P1,57.17,payroll,OpenVAS,8.8,0.10174,,Y,Adobe Flash Player Microsoft Edge and Internet Explorer Security Update (APSB20-06) - Windows
+167,P1,57.03,payroll,OpenVAS,8.8,0.10031,,Y,Microsoft Windows Multiple Vulnerabilities (KB4598230)
+168,P1,55.58,payroll,OpenVAS,9.8,0.03578,,Y,Microsoft .NET Framework Multiple Vulnerabilities (KB5034273)
+169,P1,53.0,database,OpenVAS,10.0,0.0,,N,Operating System (OS) End of Life (EOL) Detection
+170,P1,53.0,payroll,OpenVAS,10.0,0.0,,N,Adobe Flash Player End of Life (EOL) Detection
+171,P1,53.0,payroll,Nessus,10.0,0.0,,N,Adobe Flash Player Unsupported Version Detection
+172,P1,52.5,payroll,Nessus,9.9,0.0,,N,KB4551853: Windows 10 Version 1809 and Windows Server 2019 May 2020 Security Update
+173,P1,52.0,database,Nessus,9.8,0.0,,N,Redis Server Unprotected by Password Authentication
+174,P1,52.0,payroll,Nessus,9.8,0.0,,N,Adobe Flash Player <= 32.0.0.371 (APSB20-30)
+175,P1,52.0,payroll,Nessus,9.8,0.0,,N,KB4561600: Security update for Adobe Flash Player (June 2020)
+176,P1,52.0,payroll,Nessus,9.8,0.0,,N,KB4586793: Windows 10 Version 1809 and Windows Server 2019 November 2020 Security Update
+177,P1,52.0,payroll,Nessus,9.8,0.0,,N,KB5026362: Windows 10 version 1809 / Windows Server 2019 Security Update (May 2023)
+178,P1,52.0,payroll,Nessus,9.8,0.0,,N,KB5027222: Windows 10 version 1809 / Windows Server 2019 Security Update (June 2023)
+179,P1,52.0,payroll,Nessus,9.8,0.0,,N,KB5099538: Windows 10 version 1809 / Windows Server 2019 Security Update (July 2026)
+180,P1,52.0,payroll,Nessus,9.8,0.0,,N,KB5122876: Windows 10 version 1809 / Windows Server 2019 Security Update (September 2026)
+181,P1,52.0,payroll,Nessus,9.8,0.0,,N,KB5126651: Windows 10 version 1809 / Windows Server 2019 Security Update (October 2026)
+182,P1,52.0,payroll,Nessus,9.8,0.0,,N,KB5134640: Windows 10 version 1809 / Windows Server 2019 Security Update (December 2026)
+183,P1,52.0,payroll,Nessus,9.8,0.0,,N,Microsoft .NET Framework (October 2026)
+184,P1,52.0,payroll,Nessus,9.8,0.0,,N,Security Updates for Microsoft .NET Framework (December 2026)
+185,P1,52.0,payroll,Nessus,9.8,0.0,,N,Security Updates for Microsoft .NET Framework (January 2020)
+186,P1,52.0,payroll,Nessus,9.8,0.0,,N,Security Updates for Microsoft .NET Framework (January 2024)
+187,P1,52.0,payroll,Nessus,9.8,0.0,,N,Security Updates for Microsoft .NET Framework (July 2026)
+188,P1,52.0,payroll,Nessus,9.8,0.0,,N,Security Updates for Microsoft .NET Framework (November 2023)
+189,P1,52.0,payroll,Nessus,9.8,0.0,,N,Security Updates for Microsoft Malware Protection Engine (December 2026)
+190,P1,51.82,payroll,OpenVAS,7.8,0.09824,,Y,Windows IExpress Untrusted Search Path Vulnerability
+191,P1,51.26,payroll,OpenVAS,8.8,0.04255,,Y,Adobe Flash Player Microsoft Edge and Internet Explorer Security Update (APSB20-58) - Windows
+192,P1,49.76,payroll,OpenVAS,7.8,0.07764,,Y,Microsoft Windows Defender Multiple Vulnerabilities (Jun 2021)
+193,P1,49.54,payroll,OpenVAS,8.8,0.02544,,Y,Microsoft .NET Framework RCE Vulnerability (KB5050182)
+194,P1,49.54,payroll,OpenVAS,8.8,0.02544,,Y,Microsoft .NET Framework Remote Code Execution Vulnerability (KB5066738)
+195,P1,48.92,payroll,Nessus,7.0,0.10923,,Y,Windows Defender <= 1.1.26050.11 Elevation of Privilege (RoguePlanet) (CVE-2026-50656)
+196,P1,48.68,database,OpenVAS,7.8,0.06678,,Y,Debian: Security Advisory (DLA-4240-1)
+197,P1,47.0,payroll,Nessus,8.8,0.0,,N,Adobe Flash Player <= 32.0.0.321 (APSB20-06)
+198,P1,47.0,payroll,Nessus,8.8,0.0,,N,Adobe Flash Player <= 32.0.0.433 (APSB20-58)
+199,P1,47.0,payroll,Nessus,8.8,0.0,,N,KB4537759: Security update for Adobe Flash Player (February 2020)
+200,P1,47.0,payroll,Nessus,8.8,0.0,,N,KB4549949: Windows 10 Version 1809 and Windows Server 2019 April 2020 Security Update
+201,P1,47.0,payroll,Nessus,8.8,0.0,,N,KB4565349: Windows 10 Version 1809 and Windows Server 2019 August 2020 Security Update
+202,P1,47.0,payroll,Nessus,8.8,0.0,,N,KB4570333: Windows 10 Version 1809 and Windows Server 2019 September 2020 Security Update
+203,P1,47.0,payroll,Nessus,8.8,0.0,,N,KB4580325: Security update for Adobe Flash Player (October 2020)
+204,P1,47.0,payroll,Nessus,8.8,0.0,,N,KB5000822: Windows 10 Version 1809 and Windows Server 2019 March 2021 Security Update
+205,P1,47.0,payroll,Nessus,8.8,0.0,,N,KB5004947: Windows 10 1809 and Windows Server 2019 OOB Security Update RCE (July 2021)
+206,P1,47.0,payroll,Nessus,8.8,0.0,,N,KB5006672: Windows 10 Version 1809 and Windows Server 2019 Security Update (October 2021)
+207,P1,47.0,payroll,Nessus,8.8,0.0,,N,KB5068791: Windows 10 version 1809 / Windows Server 2019 Security Update (November 2025)
+208,P1,47.0,payroll,Nessus,8.8,0.0,,N,KB5131085: Windows 10 version 1809 / Windows Server 2019 Security Update (November 2026)
+209,P1,47.0,payroll,Nessus,8.8,0.0,,N,Microsoft .NET Framework (September 2026)
+210,P1,47.0,payroll,Nessus,8.8,0.0,,N,Security Update for Forefront Endpoint Protection (June 2021)
+211,P1,47.0,payroll,Nessus,8.8,0.0,,N,Security Update for Windows Defender (June 2021)
+212,P1,47.0,payroll,Nessus,8.8,0.0,,N,Security Updates for Microsoft .NET Framework (August 2023)
+213,P1,47.0,payroll,Nessus,8.8,0.0,,N,Security Updates for Microsoft .NET Framework (January 2025)
+214,P1,47.0,payroll,Nessus,8.8,0.0,,N,Security Updates for Microsoft .NET Framework (June 2023)
+215,P1,47.0,payroll,Nessus,8.8,0.0,,N,Security Updates for Microsoft Malware Protection Engine (November 2026)
+216,P1,44.72,payroll,OpenVAS,7.8,0.02721,,Y,Microsoft Windows Defender Multiple RCE Vulnerabilities (Jul 2021)
+217,P1,44.68,database,Nessus,7.0,0.06678,,Y,Debian dla-4240 : redis - security update
+218,P1,43.67,payroll,OpenVAS,7.8,0.01671,,Y,Microsoft Defender Antimalware Platform Multiple EoP Vulnerabilities (Jun 2020)
+219,P1,43.67,payroll,Nessus,7.8,0.01671,,Y,Microsoft Windows Defender Elevation of Privilege Vulnerability (CVE-2020-1163 & CVE-2020-1170)
+220,P1,43.57,payroll,OpenVAS,7.5,0.03074,,Y,Microsoft Malware Protection Engine DoS Vulnerability (Apr 2023)
+221,P1,43.5,payroll,Nessus,8.1,0.0,,N,KB5120238: Windows 10 version 1809 / Windows Server 2019 Security Update (August 2026)
+222,P1,43.5,payroll,Nessus,8.1,0.0,,N,KB5143582: Windows 10 version 1809 / Windows Server 2019 Security Update (December 2026)
+223,P1,43.46,payroll,OpenVAS,7.5,0.02959,,Y,Microsoft .NET Framework Multiple DoS Vulnerabilities (KB5044089)
+224,P1,43.37,payroll,Nessus,7.8,0.01374,,Y,Windows Defender <= 1.1.26070.7 Elevation of Privilege (ShieldBreak) (CVE-2026-69414)
+225,P1,43.35,payroll,OpenVAS,7.5,0.02846,,Y,Microsoft Windows Defender Antimalware Platform DoS Vulnerability (Dec 2023)
+226,P1,43.21,payroll,OpenVAS,7.8,0.01212,,Y,Microsoft .NET Framework DoS And RCE Vulnerabilities (KB5022782)
+227,P1,42.79,payroll,OpenVAS,7.8,0.00788,,Y,Windows Modules Installer Elevation of Privilege Vulnerability (KB4558997)
+228,P1,42.0,payroll,Nessus,7.8,0.0,,N,KB5014692: Windows 10 version 1809 / Windows Server 2019 Security Update (June 2022)
+229,P1,42.0,payroll,Nessus,7.8,0.0,,N,KB5073723: Windows 10 version 1809 / Windows Server 2019 Security Update (January 2026)
+230,P1,42.0,payroll,Nessus,7.8,0.0,,N,KB5082123: Windows 10 version 1809 / Windows Server 2019 Security Update (April 2026)
+231,P1,42.0,payroll,Nessus,7.8,0.0,,N,KB5094123: Windows 10 version 1809 / Windows Server 2019 Security Update (June 2026)
+232,P1,42.0,payroll,Nessus,7.8,0.0,,N,Microsoft .NET Framework (August 2026)
+233,P1,42.0,payroll,Nessus,7.8,0.0,,N,Security Update for Forefront Endpoint Protection (February 2021)
+234,P1,42.0,payroll,Nessus,7.8,0.0,,N,Security Update for Forefront Endpoint Protection (January 2021)
+235,P1,42.0,payroll,Nessus,7.8,0.0,,N,Security Update for Windows Defender (August 2021)
+236,P1,42.0,payroll,Nessus,7.8,0.0,,N,Security Update for Windows Defender (February 2021)
+237,P1,42.0,payroll,Nessus,7.8,0.0,,N,Security Update for Windows Defender (January 2021)
+238,P1,42.0,payroll,Nessus,7.8,0.0,,N,Security Update for Windows Defender (July 2021)
+239,P1,42.0,payroll,Nessus,7.8,0.0,,N,Security Updates for Microsoft .NET Framework (August 2020)
+240,P1,42.0,payroll,Nessus,7.8,0.0,,N,Security Updates for Microsoft .NET Framework (December 2022)
+241,P1,42.0,payroll,Nessus,7.8,0.0,,N,Security Updates for Microsoft .NET Framework (February 2023)
+242,P1,42.0,payroll,Nessus,7.8,0.0,,N,Security Updates for Microsoft .NET Framework (July 2020)
+243,P1,42.0,payroll,Nessus,7.8,0.0,,N,Security Updates for Microsoft .NET Framework (May 2020)
+244,P1,42.0,payroll,Nessus,7.8,0.0,,N,Security Updates for Microsoft .NET Framework (September 2023)
+245,P1,42.0,payroll,Nessus,7.8,0.0,,N,Security Updates for Microsoft Malware Protection Engine (July 2026)
+246,P1,42.0,payroll,Nessus,7.8,0.0,,N,Security Updates for Windows Defender (April 2020)
+247,P1,42.0,payroll,Nessus,7.8,0.0,,N,Security Updates for Windows Defender (April 2026)
+248,P1,42.0,payroll,Nessus,7.8,0.0,,N,Security Updates for Windows Defender (August 2023)
+249,P1,42.0,payroll,Nessus,7.8,0.0,,N,Security Updates for Windows Defender (November 2021)
+250,P1,42.0,payroll,Nessus,7.8,0.0,,N,Security Updates for Windows Defender (November 2023)
+251,P1,42.0,payroll,Nessus,7.8,0.0,,N,Security Updates for Windows Defender (September 2023)
+252,P1,42.0,payroll,Nessus,7.8,0.0,,N,Windows Malicious Software Removal Tool Elevation of Privilege Vulnerability
+253,P1,41.39,database,Nessus,7.5,0.0089,,Y,Debian dla-4162 : redis - security update
+254,P1,41.25,database,Nessus,7.5,0.0075,,Y,Debian dla-4722 : redis - security update
+255,P1,40.79,payroll,OpenVAS,7.3,0.01292,,Y,Microsoft .NET Framework Elevation of Privilege Vulnerability (KB5041017)
+256,P1,40.5,database,OpenVAS,7.5,0.0,,N,Redis Server No Password (TCP)
+257,P1,40.5,payroll,Nessus,7.5,0.0,,N,KB5071544: Windows 10 version 1809 / Windows Server 2019 Security Update (December 2025)
+258,P1,40.5,payroll,Nessus,7.5,0.0,,N,SSL Medium Strength Cipher Suites Supported (SWEET32)
+259,P1,40.5,payroll,Nessus,7.5,0.0,,N,Security Updates for Microsoft .NET Framework (April 2022)
+260,P1,40.5,payroll,Nessus,7.5,0.0,,N,Security Updates for Microsoft .NET Framework (February 2021)
+261,P1,40.5,payroll,Nessus,7.5,0.0,,N,Security Updates for Microsoft .NET Framework (January 2022)
+262,P1,40.5,payroll,Nessus,7.5,0.0,,N,Security Updates for Microsoft .NET Framework (October 2024)
+263,P1,40.5,payroll,Nessus,7.5,0.0,,N,Security Updates for Windows Defender (April 2023)
+264,P1,40.5,payroll,Nessus,7.5,0.0,,N,Security Updates for Windows Defender (December 2023)
+265,P1,39.5,payroll,Nessus,7.3,0.0,,N,Security Updates for Microsoft .NET Framework (April 2024)
+266,P1,39.5,payroll,Nessus,7.3,0.0,,N,Security Updates for Microsoft .NET Framework (July 2024)
+267,P1,39.25,payroll,OpenVAS,7.1,0.00751,,Y,Microsoft Defender Elevation of Privilege Vulnerability (Jul 2020)
+268,P1,39.24,payroll,OpenVAS,7.1,0.00743,,Y,Microsoft Defender Elevation of Privilege Vulnerability (Apr 2020)
+269,P1,38.5,payroll,Nessus,7.1,0.0,,N,Security Updates for Microsoft Defender (April 2020)
+270,P1,38.5,payroll,Nessus,7.1,0.0,,N,Security Updates for Windows Defender (October 2022)
+271,P1,38.0,payroll,Nessus,7.0,0.0,,N,KB5075904: Windows 10 version 1809 / Windows Server 2019 Security Update (February 2026)
+272,P1,38.0,payroll,Nessus,7.0,0.0,,N,KB5087538: Windows 10 version 1809 / Windows Server 2019 Security Update (May 2026)
+273,P1,38.0,payroll,Nessus,7.0,0.0,,N,Security Updates for Windows Defender (July 2023)
+274,P1,38.0,payroll,Nessus,7.0,0.0,,N,Windows Defender Antimalware/Antivirus Signature Definition Check
+275,P2,125.69,file,Nessus,5.9,0.94191,,Y,SSH Terrapin Prefix Truncation Weakness (CVE-2023-48795)
+276,P2,125.69,mail,Nessus,5.9,0.94191,,Y,SSH Terrapin Prefix Truncation Weakness (CVE-2023-48795)
+277,P2,125.69,web,Nessus,5.9,0.94191,,Y,SSH Terrapin Prefix Truncation Weakness (CVE-2023-48795)
+278,P2,122.3,web,OpenVAS,4.3,0.98803,,Y,SSL/TLS: Deprecated TLSv1.0 and TLSv1.1 Protocol Detection
+279,P2,119.32,web,Nessus,6.1,0.8682,,Y,Debian DSA-4434-1 : drupal7 - security update
+280,P2,119.32,web,OpenVAS,6.1,0.8682,,Y,Debian: Security Advisory (DSA-4434-1)
+281,P2,112.66,mail,Nessus,9.8,0.61664,,Y,Debian DLA-2650-1 : exim4 security update
+282,P2,112.66,mail,OpenVAS,9.8,0.61664,,Y,Debian: Security Advisory (DLA-2650-1)
+283,P2,110.88,web,OpenVAS,7.1,0.73377,,Y,Debian: Security Advisory (DLA-2721-1)
+284,P2,109.76,file,Nessus,8.8,0.63764,,Y,Debian DSA-4543-1 : sudo - security update
+285,P2,109.76,file,OpenVAS,8.8,0.63764,,Y,Debian: Security Advisory (DSA-4543-1)
+286,P2,109.76,mail,Nessus,8.8,0.63764,,Y,Debian DSA-4543-1 : sudo - security update
+287,P2,109.76,mail,OpenVAS,8.8,0.63764,,Y,Debian: Security Advisory (DSA-4543-1)
+288,P2,109.76,web,Nessus,8.8,0.63764,,Y,Debian DSA-4543-1 : sudo - security update
+289,P2,109.76,web,OpenVAS,8.8,0.63764,,Y,Debian: Security Advisory (DSA-4543-1)
+290,P2,86.95,web,Nessus,9.8,0.3595,,Y,Debian DSA-4370-1 : drupal7 - security update
+291,P2,86.95,web,OpenVAS,9.8,0.3595,,Y,Debian: Security Advisory (DSA-4370-1)
+292,P2,86.74,mail,Nessus,9.8,0.35736,,Y,Debian DSA-4517-1 : exim4 - security update
+293,P2,86.74,mail,OpenVAS,9.8,0.35736,,Y,Debian: Security Advisory (DSA-4517-1)
+294,P2,73.85,web,OpenVAS,6.1,0.41346,,Y,Debian: Security Advisory (DLA-2889-1)
+295,P2,71.87,file,Nessus,9.8,0.20869,,Y,Debian DSA-4043-1 : samba - security update
+296,P2,71.87,file,OpenVAS,9.8,0.20869,,Y,Debian: Security Advisory (DSA-4043-1)
+297,P2,60.43,file,Nessus,7.8,0.19426,,Y,Debian DSA-4614-1 : sudo - security update
+298,P2,60.43,file,OpenVAS,7.8,0.19426,,Y,Debian: Security Advisory (DSA-4614-1)
+299,P2,60.43,mail,Nessus,7.8,0.19426,,Y,Debian DSA-4614-1 : sudo - security update
+300,P2,60.43,mail,OpenVAS,7.8,0.19426,,Y,Debian: Security Advisory (DSA-4614-1)
+301,P2,60.43,web,Nessus,7.8,0.19426,,Y,Debian DSA-4614-1 : sudo - security update
+302,P2,60.43,web,OpenVAS,7.8,0.19426,,Y,Debian: Security Advisory (DSA-4614-1)
+303,P2,59.62,mail,Nessus,9.8,0.08622,,Y,Debian DSA-4488-1 : exim4 - security update
+304,P2,59.62,mail,OpenVAS,9.8,0.08622,,Y,Debian: Security Advisory (DSA-4488-1)
+305,P2,56.44,web,Nessus,9.8,0.05436,,Y,Debian DSA-4445-1 : drupal7 - security update
+306,P2,56.44,web,OpenVAS,9.8,0.05436,,Y,Debian: Security Advisory (DSA-4445-1)
+307,P2,56.04,file,Nessus,8.8,0.1004,,Y,Debian DSA-4135-1 : samba - security update
+308,P2,56.04,file,OpenVAS,8.8,0.1004,,Y,Debian: Security Advisory (DSA-4135-1)
+309,P2,54.42,mail,OpenVAS,8.8,0.08419,,Y,Exim <= 4.96.2 libspf2 RCE Vulnerability (Sep 2023)
+310,P2,52.0,file,OpenVAS,10.0,0.0,,N,Operating System (OS) End of Life (EOL) Detection
+311,P2,52.0,mail,OpenVAS,10.0,0.0,,N,Operating System (OS) End of Life (EOL) Detection
+312,P2,52.0,web,OpenVAS,10.0,0.0,,N,Operating System (OS) End of Life (EOL) Detection
+313,P2,51.81,file,Nessus,7.4,0.12811,,Y,Debian DSA-3983-1 : samba - security update
+314,P2,51.81,file,OpenVAS,7.4,0.12811,,Y,Debian: Security Advisory (DSA-3983-1)
+315,P2,50.34,file,Nessus,8.8,0.04338,,Y,Debian DSA-4271-1 : samba - security update
+316,P2,50.34,file,OpenVAS,8.8,0.04338,,Y,Debian: Security Advisory (DSA-4271-1)
+317,P2,47.62,file,Nessus,8.1,0.05118,,Y,Debian DSA-3909-1 : samba - security update (Orpheus' Lyre)
+318,P2,47.62,file,OpenVAS,8.1,0.05118,,Y,Debian: Security Advisory (DSA-3909-1)
+319,P2,46.7,web,Nessus,8.8,0.00695,,Y,Debian DSA-4706-1 : drupal7 - security update
+320,P2,46.7,web,OpenVAS,8.8,0.00695,,Y,Debian: Security Advisory (DSA-4706-1)
+321,P2,46.0,file,Nessus,8.8,0.0,,N,Debian DLA-3065-1 : linux - LTS security update
+322,P2,46.0,mail,Nessus,8.8,0.0,,N,Debian DLA-3065-1 : linux - LTS security update
+323,P2,46.0,web,Nessus,8.8,0.0,,N,Debian DLA-3065-1 : linux - LTS security update
+324,P2,44.05,mail,Nessus,7.5,0.04553,,Y,Debian DSA-4687-1 : exim4 - security update
+325,P2,44.05,mail,OpenVAS,7.5,0.04553,,Y,Debian: Security Advisory (DSA-4687-1)
+326,P2,42.7,database,Nessus,6.5,0.07195,,Y,Debian dla-3973 : redis - security update
+327,P2,42.7,database,OpenVAS,6.5,0.07195,,Y,Debian: Security Advisory (DLA-3973-1)
+328,P2,42.69,file,OpenVAS,4.3,0.19191,,Y,jQuery < 1.6.3 XSS Vulnerability
+329,P2,42.69,mail,OpenVAS,4.3,0.19191,,Y,jQuery < 1.6.3 XSS Vulnerability
+330,P2,42.69,web,OpenVAS,4.3,0.19191,,Y,jQuery < 1.6.3 XSS Vulnerability
+331,P2,42.69,web,OpenVAS,4.3,0.19191,,Y,jQuery < 1.6.3 XSS Vulnerability
+332,P2,42.01,file,Nessus,7.5,0.02507,,Y,Debian DSA-4443-1 : samba - security update
+333,P2,42.01,file,OpenVAS,7.5,0.02507,,Y,Debian: Security Advisory (DSA-4443-1)
+334,P2,41.46,file,Nessus,7.8,0.0046,,Y,Debian DLA-3063-1 : systemd - LTS security update
+335,P2,41.46,file,OpenVAS,7.8,0.0046,,Y,Debian: Security Advisory (DLA-3063-1)
+336,P2,41.46,mail,Nessus,7.8,0.0046,,Y,Debian DLA-3063-1 : systemd - LTS security update
+337,P2,41.46,mail,OpenVAS,7.8,0.0046,,Y,Debian: Security Advisory (DLA-3063-1)
+338,P2,41.46,web,Nessus,7.8,0.0046,,Y,Debian DLA-3063-1 : systemd - LTS security update
+339,P2,41.46,web,OpenVAS,7.8,0.0046,,Y,Debian: Security Advisory (DLA-3063-1)
+340,P2,41.19,web,Nessus,5.4,0.12187,,Y,Debian DSA-4412-1 : drupal7 - security update
+341,P2,41.19,web,OpenVAS,5.4,0.12187,,Y,Debian: Security Advisory (DSA-4412-1)
+342,P2,40.81,web,OpenVAS,7.5,0.01314,,Y,Debian: Security Advisory (DLA-2925-1)
+343,P2,39.5,file,Nessus,7.5,0.0,,N,Microsoft Windows SMB Shares Unprivileged Access
+344,P2,38.9,payroll,OpenVAS,6.9,0.01404,,Y,Microsoft Windows HID Functionality (Over USB) Code Execution Vulnerability (Jan 2011)
+345,P2,37.71,web,Nessus,7.0,0.00713,,Y,Debian DLA-2637-1 : drupal7 security update
+346,P2,37.12,database,OpenVAS,5.5,0.06624,,Y,Missing Linux Kernel mitigations for Processor MMIO Stale Data hardware vulnerabilities (INTEL-SA-00615)
+347,P2,37.0,web,Nessus,7.0,0.0,,N,Debian DSA-4323-1 : drupal7 - security update
+348,P2,36.01,payroll,Nessus,6.5,0.00508,,Y,Windows Speculative Execution Configuration Check - Intel BHI (CVE-2022-0001)
+349,P2,35.5,payroll,Nessus,6.5,0.0,,N,SSL Certificate Cannot Be Trusted
+350,P2,35.5,payroll,Nessus,6.5,0.0,,N,SSL Self-Signed Certificate
+351,P2,35.5,payroll,Nessus,6.5,0.0,,N,TLS Version 1.0 Protocol Detection
+352,P2,35.5,payroll,Nessus,6.5,0.0,,N,TLS Version 1.1 Deprecated Protocol
+353,P2,35.5,payroll,Nessus,6.5,0.0,,N,Windows Speculative Execution Configuration Check
+354,P2,35.37,payroll,Nessus,5.9,0.02869,,Y,Curl Use-After-Free < 7.87 (CVE-2022-43552)
+355,P2,34.5,payroll,Nessus,6.3,0.0,,N,Security Updates for Windows Defender (March 2023)
+356,P2,34.5,payroll,Nessus,6.3,0.0,,N,Security Updates for Windows Malicious Software Removal Tool (January 2023)
+357,P2,34.0,database,Nessus,6.1,0.00499,,Y,Debian dla-4764 : libdbi-perl - security update
+358,P2,32.0,payroll,Nessus,5.8,0.0,,N,Security Updates for Microsoft .NET Framework (November 2022)
+359,P2,31.5,payroll,Nessus,5.7,0.0,,N,Security Updates for Microsoft .NET Framework (October 2025)
+360,P2,31.07,database,Nessus,5.5,0.00565,,Y,Debian dla-4553 : gir1.2-polkit-1.0 - security update
+361,P2,31.07,database,OpenVAS,5.5,0.00565,,Y,Debian: Security Advisory (DLA-4553-1)
+362,P2,30.5,payroll,Nessus,5.5,0.0,,N,Security Updates for Microsoft .NET Framework (May 2022)
+363,P2,30.5,payroll,Nessus,5.5,0.0,,N,Security Updates for Windows Defender (April 2022)
+364,P2,30.5,payroll,Nessus,5.5,0.0,,N,Security Updates for Windows Defender (March 2024)
+365,P2,30.5,payroll,Nessus,5.5,0.0,,N,Security Updates for Windows Defender (October 2026)
+366,P2,29.5,payroll,Nessus,5.3,0.0,,N,SMB Signing not required
+367,P2,28.89,database,OpenVAS,5.0,0.0089,,Y,Debian: Security Advisory (DLA-4162-1)
+368,P2,28.75,database,OpenVAS,5.0,0.0075,,Y,Debian: Security Advisory (DLA-4722-1)
+369,P2,28.5,database,OpenVAS,5.0,0.00499,,Y,Debian: Security Advisory (DLA-4764-1)
+370,P2,28.0,payroll,OpenVAS,5.0,0.0,,N,DCE/RPC and MSRPC Services Enumeration Reporting
+371,P2,27.0,payroll,Nessus,4.8,0.0,,N,KB5078752: Windows 10 version 1809 / Windows Server 2019 Security Update (March 2026)
+372,P2,26.5,payroll,Nessus,4.7,0.0,,N,Security Updates for Microsoft .NET Framework (October 2020)
+373,P2,23.0,payroll,Nessus,4.0,0.0,,N,Terminal Services Doesn't Use Network Level Authentication (NLA) Only
+374,P3,41.13,file,OpenVAS,6.1,0.08632,,Y,jQuery < 1.9.0 XSS Vulnerability
+375,P3,41.13,mail,OpenVAS,6.1,0.08632,,Y,jQuery < 1.9.0 XSS Vulnerability
+376,P3,41.13,web,OpenVAS,6.1,0.08632,,Y,jQuery < 1.9.0 XSS Vulnerability
+377,P3,41.13,web,OpenVAS,6.1,0.08632,,Y,jQuery < 1.9.0 XSS Vulnerability
+378,P3,39.69,file,Nessus,6.5,0.05192,,Y,Debian DSA-4345-1 : samba - security update
+379,P3,39.69,file,OpenVAS,6.5,0.05192,,Y,Debian: Security Advisory (DSA-4345-1)
+380,P3,39.51,file,OpenVAS,6.5,0.05011,,Y,"Missing Linux Kernel mitigations for RETbleed hardware vulnerabilities (INTEL-SA-00702, AMD-SB-1037)"
+381,P3,39.51,mail,OpenVAS,6.5,0.05011,,Y,"Missing Linux Kernel mitigations for RETbleed hardware vulnerabilities (INTEL-SA-00702, AMD-SB-1037)"
+382,P3,39.51,web,OpenVAS,6.5,0.05011,,Y,"Missing Linux Kernel mitigations for RETbleed hardware vulnerabilities (INTEL-SA-00702, AMD-SB-1037)"
+383,P3,39.14,file,Nessus,6.8,0.03139,,Y,Debian DLA-2668-1 : samba security update
+384,P3,39.14,file,OpenVAS,6.8,0.03139,,Y,Debian: Security Advisory (DLA-2668-1)
+385,P3,37.55,file,OpenVAS,6.5,0.03047,,Y,"Missing Linux Kernel mitigations for GDS - Gather Data Sampling hardware vulnerability (Downfall, INTEL-SA-00828)"
+386,P3,37.55,mail,OpenVAS,6.5,0.03047,,Y,"Missing Linux Kernel mitigations for GDS - Gather Data Sampling hardware vulnerability (Downfall, INTEL-SA-00828)"
+387,P3,37.55,web,OpenVAS,6.5,0.03047,,Y,"Missing Linux Kernel mitigations for GDS - Gather Data Sampling hardware vulnerability (Downfall, INTEL-SA-00828)"
+388,P3,36.45,web,Nessus,6.5,0.01947,,Y,Debian DSA-3897-1 : drupal7 - security update
+389,P3,36.45,web,OpenVAS,6.5,0.01947,,Y,Debian: Security Advisory (DSA-3897-1)
+390,P3,36.12,file,OpenVAS,5.5,0.06624,,Y,Missing Linux Kernel mitigations for Processor MMIO Stale Data hardware vulnerabilities (INTEL-SA-00615)
+391,P3,36.12,mail,OpenVAS,5.5,0.06624,,Y,Missing Linux Kernel mitigations for Processor MMIO Stale Data hardware vulnerabilities (INTEL-SA-00615)
+392,P3,36.12,web,OpenVAS,5.5,0.06624,,Y,Missing Linux Kernel mitigations for Processor MMIO Stale Data hardware vulnerabilities (INTEL-SA-00615)
+393,P3,34.5,web,Nessus,6.5,0.0,,N,HSTS Missing From HTTPS Server (RFC 6797)
+394,P3,34.5,web,Nessus,6.5,0.0,,N,SSL Certificate Cannot Be Trusted
+395,P3,34.5,web,Nessus,6.5,0.0,,N,SSL Self-Signed Certificate
+396,P3,34.5,web,Nessus,6.5,0.0,,N,TLS Version 1.0 Protocol Detection
+397,P3,34.5,web,Nessus,6.5,0.0,,N,TLS Version 1.1 Deprecated Protocol
+398,P3,34.11,web,Nessus,6.1,0.01606,,Y,Debian DSA-4123-1 : drupal7 - security update
+399,P3,34.11,web,OpenVAS,6.1,0.01606,,Y,Debian: Security Advisory (DSA-4123-1)
+400,P3,33.21,web,OpenVAS,6.1,0.00713,,Y,Debian: Security Advisory (DLA-2637-1)
+401,P3,32.24,file,Nessus,5.4,0.0324,,Y,Debian DSA-4427-1 : samba - security update
+402,P3,32.24,file,OpenVAS,5.4,0.0324,,Y,Debian: Security Advisory (DSA-4427-1)
+403,P3,30.64,web,OpenVAS,5.3,0.0214,,Y,Apache HTTP Server /server-status Accessible (HTTP)
+404,P3,30.64,web,OpenVAS,5.3,0.0214,,Y,Apache HTTP Server /server-status Accessible (HTTP)
+405,P3,30.01,file,OpenVAS,5.5,0.00509,,Y,Missing Linux Kernel mitigations for VMScape hardware vulnerability
+406,P3,30.01,mail,OpenVAS,5.5,0.00509,,Y,Missing Linux Kernel mitigations for VMScape hardware vulnerability
+407,P3,30.01,web,OpenVAS,5.5,0.00509,,Y,Missing Linux Kernel mitigations for VMScape hardware vulnerability
+408,P3,28.5,file,Nessus,5.3,0.0,,N,SMB Signing not required
+409,P3,28.5,web,Nessus,5.3,0.0,,N,Apache mod_status /server-status Information Disclosure
+410,P3,27.0,web,OpenVAS,5.0,0.0,,N,Debian: Security Advisory (DSA-4323-1)
+411,P3,26.0,mail,OpenVAS,4.8,0.0,,N,IMAP Unencrypted Cleartext Login
+412,P3,26.0,web,OpenVAS,4.8,0.0,,N,Cleartext Transmission of Sensitive Information via HTTP
+413,P3,25.53,file,OpenVAS,4.6,0.00526,,Y,Missing Linux Kernel mitigations for Register File Data Sampling (RFDS) hardware vulnerability (INTEL-SA-00898)
+414,P3,25.53,mail,OpenVAS,4.6,0.00526,,Y,Missing Linux Kernel mitigations for Register File Data Sampling (RFDS) hardware vulnerability (INTEL-SA-00898)
+415,P3,25.53,web,OpenVAS,4.6,0.00526,,Y,Missing Linux Kernel mitigations for Register File Data Sampling (RFDS) hardware vulnerability (INTEL-SA-00898)
+416,P3,22.65,payroll,OpenVAS,3.3,0.03151,,Y,Microsoft .NET Framework DoS Vulnerability (KB5013868)
+417,P3,21.52,payroll,OpenVAS,3.3,0.0202,,Y,Microsoft Windows Snipping Tool Information Disclosure Vulnerability (May 2025) - Windows
+418,P3,19.5,payroll,Nessus,3.3,0.0,,N,Security Updates for Microsoft .NET Framework (September 2020)
+419,P3,16.0,database,OpenVAS,2.6,0.0,,N,TCP Timestamps Information Disclosure
+420,P3,16.0,database,OpenVAS,2.6,0.0,,N,Weak MAC Algorithm(s) Supported (SSH)
+421,P4,21.48,file,OpenVAS,3.8,0.00479,,Y,Missing Linux Kernel mitigations for Indirect Target Selection (ITS) hardware vulnerability (INTEL-SA-01153)
+422,P4,21.48,mail,OpenVAS,3.8,0.00479,,Y,Missing Linux Kernel mitigations for Indirect Target Selection (ITS) hardware vulnerability (INTEL-SA-01153)
+423,P4,21.48,web,OpenVAS,3.8,0.00479,,Y,Missing Linux Kernel mitigations for Indirect Target Selection (ITS) hardware vulnerability (INTEL-SA-01153)
+424,P4,15.0,file,OpenVAS,2.6,0.0,,N,TCP Timestamps Information Disclosure
+425,P4,15.0,file,OpenVAS,2.6,0.0,,N,Weak MAC Algorithm(s) Supported (SSH)
+426,P4,15.0,mail,OpenVAS,2.6,0.0,,N,TCP Timestamps Information Disclosure
+427,P4,15.0,mail,OpenVAS,2.6,0.0,,N,Weak MAC Algorithm(s) Supported (SSH)
+428,P4,15.0,web,OpenVAS,2.6,0.0,,N,TCP Timestamps Information Disclosure
+429,P4,15.0,web,OpenVAS,2.6,0.0,,N,Weak MAC Algorithm(s) Supported (SSH)

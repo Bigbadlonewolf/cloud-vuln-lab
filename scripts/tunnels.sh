@@ -11,9 +11,8 @@ open_one() { # SERVER REMOTE_PORT PREVIEW_PORT
   socat "TCP-LISTEN:$3,fork,reuseaddr" "OPENSSL:localhost:$2,verify=0" 2>/dev/null &
 }
 open_one scanner-1 8834 8080
-open_one scanner-2 3780 8081
 open_one scanner-1 9392 8082
 sleep 8
 echo "Open. Leave this tab alone. Use Web Preview with these ports:"
-echo "  8080 Nessus    8081 Rapid7    8082 OpenVAS"
+echo "  8080 Nessus    8082 OpenVAS"
 wait

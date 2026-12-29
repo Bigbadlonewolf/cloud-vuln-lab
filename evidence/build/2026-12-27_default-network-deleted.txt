@@ -1,10 +1,10 @@
 Mon Dec 28 12:29:35 AM UTC 2026
-project: cloud-vuln-lab-5cd8
-Deleted [https://www.googleapis.com/compute/v1/projects/cloud-vuln-lab-5cd8/global/firewalls/default-allow-icmp].
-Deleted [https://www.googleapis.com/compute/v1/projects/cloud-vuln-lab-5cd8/global/firewalls/default-allow-internal].
-Deleted [https://www.googleapis.com/compute/v1/projects/cloud-vuln-lab-5cd8/global/firewalls/default-allow-rdp].
-Deleted [https://www.googleapis.com/compute/v1/projects/cloud-vuln-lab-5cd8/global/firewalls/default-allow-ssh].
-Deleted [https://www.googleapis.com/compute/v1/projects/cloud-vuln-lab-5cd8/global/networks/default].
+project: PROJECT-ID
+Deleted [https://www.googleapis.com/compute/v1/projects/PROJECT-ID/global/firewalls/default-allow-icmp].
+Deleted [https://www.googleapis.com/compute/v1/projects/PROJECT-ID/global/firewalls/default-allow-internal].
+Deleted [https://www.googleapis.com/compute/v1/projects/PROJECT-ID/global/firewalls/default-allow-rdp].
+Deleted [https://www.googleapis.com/compute/v1/projects/PROJECT-ID/global/firewalls/default-allow-ssh].
+Deleted [https://www.googleapis.com/compute/v1/projects/PROJECT-ID/global/networks/default].
 --- networks left:
 --- firewall rules left:
 --- end

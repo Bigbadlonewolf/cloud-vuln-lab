@@ -1,4 +1,5 @@
-# The two scanner servers. Each exists only if its name is in var.scanners.
+# The scanner server. It exists only if its name is in var.scanners.
+# A second server for Rapid7 was built and removed. See ADR-005.
 # Licenses and activation codes are entered by hand in the browser, never here.
 
 variable "scanners" {
@@ -7,8 +8,8 @@ variable "scanners" {
   default     = []
 
   validation {
-    condition     = length(setsubtract(var.scanners, ["scanner-1", "scanner-2"])) == 0
-    error_message = "Allowed names: scanner-1, scanner-2."
+    condition     = length(setsubtract(var.scanners, ["scanner-1"])) == 0
+    error_message = "Allowed name: scanner-1."
   }
 }
 
@@ -19,10 +20,9 @@ variable "scanner_build" {
 }
 
 locals {
-  # Sizes: Rapid7 asks for 4 CPUs and 16 GB. OpenVAS recommends 4 CPUs, 8 GB and 60 GB of disk.
+  # Size: OpenVAS recommends 4 CPUs, 8 GB and 60 GB of disk.
   scanner_specs = {
     scanner-1 = { type = "e2-standard-4", disk = 100, secret = "openvas-admin" } # Nessus, OpenVAS, Ansible
-    scanner-2 = { type = "e2-standard-4", disk = 200, secret = "rapid7-admin" }  # Rapid7 InsightVM
   }
 }
 

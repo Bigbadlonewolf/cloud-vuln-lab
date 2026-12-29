@@ -16,7 +16,7 @@ resource "google_compute_firewall" "iap_to_scanners" {
 
   allow {
     protocol = "tcp"
-    ports    = ["22", "8834", "9392", "3780"] # SSH, Nessus, OpenVAS, Rapid7
+    ports    = ["22", "8834", "9392"] # SSH, Nessus, OpenVAS
   }
 
   log_config {

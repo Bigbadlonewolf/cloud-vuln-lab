@@ -18,13 +18,23 @@ I built five weak servers in a private Google Cloud network. I planted 10 flaws:
 - Without a login, Nessus found 0 of 10 and OpenVAS found 3 of 10.
 - Nessus missed a Samba flaw. OpenVAS did not name PrintNightmare.
 - OpenVAS found the Samba flaw at 30% confidence, so its default view hides it.
-- OpenVAS raised false alarms on the decoy, a patched program with an old version number. Nessus did not.
+- OpenVAS raised 11 low-confidence alerts on the decoy, a patched program with an old version number. [Six were false](reports/SCANNER-COMPARISON.md#false-positives). Five were probably right, but minor. Nessus raised none.
 - Five of the 13 weak settings were flagged by neither scanner.
 - All four Linux servers were out of support. OpenVAS said so. Nessus did not.
-- **My fix plan missed one flaw on the CISA list.** I ranked the fixes from OpenVAS results, and only Nessus reported it. The final scan caught it and I fixed it.
+- **My fix plan missed one flaw on the CISA list.** I ranked the fixes from OpenVAS results, and only Nessus reported it. The final scan caught it and I fixed it. I then wrote [a script](scripts/rank_both.py) that ranks both scanners together. Run on the same scans, it catches the flaw.
 - One High was still open on payroll at the end. I accepted it, because the lab was about to be deleted. Only OpenVAS reports it, and there is no update for it. See [what is left](reports/RESULTS.md#what-is-left).
 
 Full results: [scanner comparison](reports/SCANNER-COMPARISON.md). Proof: [scan reports](scans/README.md).
+
+## What this shows
+
+| Vulnerability management duty | What I did, all in a lab |
+|---|---|
+| Credentialed scanning | **Lab:** ran Nessus with and without a login. It found 0 of 10 planted flaws without one and 9 of 10 with one. [Scans](scans/README.md) |
+| Scanner comparison | **Lab:** checked Nessus and OpenVAS against an answer key, and traced the false alarms. [Comparison](reports/SCANNER-COMPARISON.md) |
+| KEV and EPSS prioritisation | **Lab:** ranked fixes by known attacks, chance of attack, severity and server importance. [Fix plan](reports/FIX-PLAN.md), [script](scripts/rank_both.py) |
+| Risk acceptance | **Lab:** accepted two risks in writing, each with a reason and an end date. [RA-001](governance/RA-001_risk-acceptance_shared-scan-password.md), [RA-002](governance/RA-002_risk-acceptance_iexpress.md) |
+| Verifying fixes with a rescan | **Lab:** scanned again after the fixes. Critical and High findings in Nessus went from 190 to 0. [Results](reports/RESULTS.md) |
 
 ## Why this matters to a business
 
@@ -126,6 +136,13 @@ bash scripts/lab.sh start
 bash scripts/lab.sh stop
 bash scripts/teardown.sh bundle
 bash scripts/teardown.sh destroy
+```
+
+The ranking needs only Python 3. It uses the scan files in this repo:
+
+```bash
+python3 scripts/rank_both.py --check
+python3 scripts/rank_both.py
 ```
 
 All servers stop by themselves at 1:00 a.m. New York time.

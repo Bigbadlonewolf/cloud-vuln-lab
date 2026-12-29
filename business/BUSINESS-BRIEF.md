@@ -4,7 +4,7 @@
 
 ## The short version
 
-Five neglected servers had 190 serious security problems. By the end of the day they had none. The four oldest servers are switched off, and the two we still needed were replaced with new ones.
+Five neglected servers had 190 serious security problems, by the count of our main scanner. By the end of the day that count was zero. A second scanner still showed one, which has no update and was accepted. The four oldest servers are switched off, and the two we still needed were replaced with new ones.
 
 ## The situation
 

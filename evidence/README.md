@@ -20,6 +20,7 @@
 | Internet access was opened for patching, then closed | [Output](2026-12-28_terraform-changes.txt) |
 | The four old servers were shut down | [Output](migration/2026-12-28_old-servers-shut-down.txt) |
 | The lab was deleted and nothing is left | [Output](2026-12-29_lab-deleted.txt) |
+| Ranking both scanners together catches the flaw the plan missed | [Output](2026-12-29_rank-both-scanners.txt) |
 | Missing Linux updates fell from 56 to 1 | [Screenshot](2026-12-28_nessus-05-after-patching.png) and [scan 05](../scans/README.md) |
 
 Account names, passwords and license codes are left out on purpose.

@@ -66,15 +66,37 @@ The database server has a decoy: OpenSSH 8.4p1 with all Debian fixes. Its versio
 - **Nessus did not flag it.**
 - **OpenVAS did, at 30% confidence, in scan 03.** It listed 11 OpenSSH findings from the version number alone.
 
-At least three are wrong. The server runs `1:8.4p1-5+deb11u7`.
+I checked all 11 on 28 and 29 December. **Six were wrong. Five were probably right, but minor.** The server ran `1:8.4p1-5+deb11u7`.
+
+**Six false positives.** Debian had already fixed them:
 
 | Finding | OpenVAS rating | Fixed by Debian in |
 |---|---|---|
 | [CVE-2023-38408](https://security-tracker.debian.org/tracker/CVE-2023-38408) | Critical | deb11u2 |
 | [CVE-2021-41617](https://security-tracker.debian.org/tracker/CVE-2021-41617) | High | deb11u3 |
 | [CVE-2023-48795](https://security-tracker.debian.org/tracker/CVE-2023-48795) | Medium | deb11u3 |
+| [CVE-2025-26465](https://security-tracker.debian.org/tracker/CVE-2025-26465) | Medium | deb11u4 |
+| [CVE-2025-32728](https://security-tracker.debian.org/tracker/CVE-2025-32728) | Low | deb11u5 |
+| [CVE-2025-61984](https://security-tracker.debian.org/tracker/CVE-2025-61984) and [CVE-2025-61985](https://security-tracker.debian.org/tracker/CVE-2025-61985), one finding | Low | deb11u7 |
 
-The other eight are not checked yet.
+**Two real, but Debian chose not to fix them.** It rates both "unimportant":
+
+| Finding | OpenVAS rating | What it is |
+|---|---|---|
+| [CVE-2020-15778](https://security-tracker.debian.org/tracker/CVE-2020-15778) | High | A person running `scp` with a harmful file name can run a command |
+| [CVE-2016-20012](https://security-tracker.debian.org/tracker/CVE-2016-20012) | Medium | An outsider can test whether a user name and public key go together. The CVE is disputed |
+
+**Three probably real, with no CVE number.** I compared the original OpenSSH 8.4p1 code with each fix:
+
+| Finding | In the 8.4p1 code? | When it matters |
+|---|---|---|
+| Three memory bugs, fixed in 9.1 | Two of three. The `ssh-keysign` bug was added in 2022, after 8.4p1 | Running `ssh-keyscan` against a hostile server, or a read error while signing a file |
+| Host name check, fixed in 9.2 | Yes | Only if two CNAME options are turned on |
+| Out-of-bounds read, fixed in 9.3 | Yes | Only if `VerifyHostKeyDNS` is turned on |
+
+Debian's update notes from deb11u2 to deb11u7 do not mention these three. I did not test them on the server, which was already deleted, and I could not open Debian's own copy of the code. All three are in client tools, not in the part that accepts logins.
+
+**What this changes:** I planted this decoy expecting every alert on it to be wrong. Nearly half were not. "Debian patched it" is a good first check, not proof.
 
 **A false positive in the default view:** OpenVAS rated mail High for CVE-2023-42118, at 80% confidence. That flaw is in a library called libspf2. I checked the server: its Exim is built without SPF, and the library is not installed. The flaw cannot apply. [Proof](../evidence/2026-12-28_false-positive-exim-spf.txt).
 
@@ -86,7 +108,7 @@ OpenVAS reported all four Linux servers as out of support. Nessus reported none.
 
 1. **Scan with a login.** It took Nessus from 0 to 9.
 2. **Use more than one scanner.** Each missed a flaw the other found.
-3. **Do not ignore low-confidence findings, and do not trust them either.** The same list held a real Samba flaw and three false alarms. Check them.
+3. **Do not ignore low-confidence findings, and do not trust them either.** The same list held a real Samba flaw and six false alarms. Check them.
 4. **Scanners are weak on settings.** Five of 13 were missed by both.
 
 ## Limits

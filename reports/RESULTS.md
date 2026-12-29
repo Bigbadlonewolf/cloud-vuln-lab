@@ -61,7 +61,7 @@ Twelve of the 13 were closed, each checked by a test on the server. The last one
 
 ## What went wrong
 
-- **The plan missed a flaw on the KEV list.** I ranked the fixes from OpenVAS results. OpenVAS did not report CVE-2013-3900 on payroll. Nessus had reported it since the first login scan. The final scan caught it. The lesson: rank both scanners together.
+- **The plan missed a flaw on the KEV list.** I ranked the fixes from OpenVAS results. OpenVAS did not report CVE-2013-3900 on payroll. Nessus had reported it since the first login scan. The final scan caught it. The lesson: rank both scanners together. [A script](../scripts/rank_both.py) now does that. See the [fix plan](FIX-PLAN.md#ranking-both-scanners-together).
 - **Payroll's first update stopped at 5:39 p.m. and nobody noticed until 7:09 p.m.** The connection to Windows dropped. The second method runs inside Windows, so a dropped connection cannot stop it.
 
 ## OpenVAS on payroll: not finished

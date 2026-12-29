@@ -23,6 +23,8 @@ The two scanners side by side: [scanner comparison](../reports/SCANNER-COMPARISO
 
 The trial cannot export CSV, so [nessus_html.py](../scripts/nessus_html.py) read each HTML report into a CSV. It stops if its counts do not match the report's own totals. The original HTML reports carry Tenable's logo and design, so they are not published here. I can show them on request.
 
+The project name in server names is replaced with `PROJECT-ID`. Nothing else in the scan data is changed.
+
 ## Nessus: planted flaws found or missed
 
 | ID | Server | Flaw | No login | With login | Proof in scan 02 |

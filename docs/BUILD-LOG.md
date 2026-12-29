@@ -129,7 +129,7 @@ which terraform; terraform version
 - **Result:** `terraform_1.17.3_linux_amd64.zip: OK`, then `Terraform v1.17.3`
 
 ### 7. Create lab project and check CPU quota
-- **Did:** created `cloud-vuln-lab-5cd8` in the organization, linked billing, turned on six services: Compute, IAP, Secret Manager, DNS, Logging, IAM.
+- **Did:** created `PROJECT-ID` in the organization, linked billing, turned on six services: Compute, IAP, Secret Manager, DNS, Logging, IAM.
 - **Result:** billing `True`, all six services on.
 
 | Limit (us-central1 unless noted) | Allowed | Needed | Result |
@@ -266,7 +266,7 @@ which terraform; terraform version
 ### 19. Build the two scanners
 - **Time available:** Monday to Thursday, 6:00 a.m. to 4:00 p.m.
 - **Sizes checked against the vendors' own pages, 2026-12-28:** Rapid7 asks for 4 CPUs and 16 GB. Its 1 TB disk figure is for up to 5,000 devices. This lab scans five, so 200 GB is used. OpenVAS recommends 4 CPUs, 8 GB and 60 GB of disk.
-- **Code:** scanner-1 (Nessus Essentials, OpenVAS, Ansible) and scanner-2 (Rapid7 InsightVM). Ubuntu 24.04, no external IP, own accounts with no project permissions.
+- **Code:** scanner-1 (Nessus Professional trial, OpenVAS, Ansible) and scanner-2 (Rapid7 InsightVM). Ubuntu 24.04, no external IP, own accounts with no project permissions.
 - **New tool:** Docker, because Greenbone ships OpenVAS as containers.
 - **Passwords:** OpenVAS and Rapid7 admin passwords are generated and kept in Secret Manager. The OpenVAS default login is replaced during setup.
 - **Checked before delivery:** valid against the real providers, five plan tests passed, OpenVAS compose file valid. The installs themselves are not tested.
@@ -279,7 +279,7 @@ which terraform; terraform version
 - **Problem:** the check command showed nothing new for scanner-2 although it had finished. **Fix:** read the results from the server itself, not the console log.
 - **Evidence:** `phase-3/01-build-scanners.txt`, `phase-3/02-scanner-problem.txt`
 - **Second OpenVAS problem:** the parts downloaded, but the first start failed while two parts created the same folder. **Fix:** started it again by hand, and all parts came up. The script now retries the start.
-- **Nessus edition changed:** Nessus Professional trial instead of Essentials, chosen by Lanre. It allows exports and has current checks. Valid until 2027-01-04.
+- **Nessus edition:** the plan was Essentials. Lanre chose the Professional trial before the first scan. Every scan used the trial. It allows exports and has current checks. Valid until 2027-01-04.
 - **Nessus "Unknown scanner" error:** Nessus was restarted, which made it compile its checks again.
 - **Rapid7:** first start took more than an hour. The console is up to date but not activated. The self-service trial page now leads only to a sales demo request. Lanre asked for a key on 2026-12-28 and none was available. Rapid7 was deployed and updated but never ran a scan. The comparison uses Nessus and OpenVAS.
 - **Scanner-1 result:** N1, N2, O1, O2, O3 and A1 all passed. The OpenVAS default password was replaced.
@@ -552,6 +552,12 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 - **Command:** `scripts/teardown.sh project`, about 7:24 a.m. Lanre typed the project name.
 - **Result:** project state DELETE_REQUESTED. Google removes it for good after about 30 days. The private bucket with the Terraform state goes with it.
 - **The project is closed.**
+
+### 44. Review the repo before publishing
+- **Fixed:** the executive headline now says the 190 to 0 count is from Nessus. The risk register no longer says "Open" for closed risks. The Rapid7 server is out of the Terraform code. The project ID is replaced with `PROJECT-ID`.
+- **Built:** `scripts/rank_both.py`, which ranks both scanners together. Five of five tests pass. It catches CVE-2013-3900.
+- **Checked:** the eight OpenSSH findings left over from entry 23. Three are false, two are real but Debian rates them unimportant, and three are probably real but minor. With the first three, that makes six false of 11.
+- **Not run:** the Terraform code was checked but not applied after the Rapid7 server was removed. The lab is gone.
 
 ## Decisions so far
 

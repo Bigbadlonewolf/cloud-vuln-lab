@@ -35,9 +35,28 @@ Payroll was in the scan but had not been patched. Its count did not change: 166.
 | D1 | database | Redis, CVE-2022-0543 | Yes | Yes |
 | D2 | database | PolicyKit, CVE-2021-4034 | Yes | Yes |
 | F2 | file | sudo, CVE-2021-3156 | Yes | Yes |
-| F1 | file | Samba, CVE-2017-7494 | Yes | **Not yet.** Nessus never found it, so only OpenVAS can confirm |
+| F1 | file | Samba, CVE-2017-7494 | Yes | Yes, by OpenVAS |
 | P1 | payroll | PrintNightmare, CVE-2021-34527 | No | Planned |
 | P2 | payroll | Windows, CVE-2020-0601 | No | Planned |
+
+## OpenVAS confirms it
+
+OpenVAS found the Samba flaw, so OpenVAS had to confirm the fix. Scan 06 ran from 6:11 to 6:59 p.m. with a login, on the four old servers and the two new ones.
+
+| Server | Critical, before and after | High, before and after |
+|---|---|---|
+| file | 2 to 1 | 11 to 0 |
+| database | 5 to 1 | 4 to 0 |
+| mail | 5 to 1 | 7 to 1 |
+| web | 5 to 1 | 11 to 0 |
+| **database-new** | **0** | **0** |
+| **file-new** | **0** | **0** |
+
+Confidence 70 and up. The one Critical left on each old server says the system is out of support. The one High, on mail, is a possible false positive that is being checked.
+
+**A good example of a false alarm.** After patching, OpenVAS still listed sudo on three servers and Exim on mail, at 30% confidence. Those checks read only the version number. Debian fixes the flaw without changing that number. The stronger checks, at 97% and 100% confidence, no longer report either flaw.
+
+**One fix created new findings.** Turning on encryption for mail logins also turned on old TLS versions and weak ciphers on the mail server. OpenVAS rated them Medium. The script did not set a minimum version. Mail is being retired, so it will not be fixed there.
 
 ## Time
 

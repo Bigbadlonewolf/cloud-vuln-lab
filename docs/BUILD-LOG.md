@@ -40,7 +40,8 @@ Account names, billing IDs and passwords are left out on purpose.
 | 28 | Phase 9: Nessus rescan | 2026-12-28 | DONE. Samba still needs OpenVAS |
 | 29 | Phase 8: update payroll | 2026-12-28 | OPEN. Running |
 | 30 | Phase 8: close weak settings on Linux | 2026-12-28 | DONE. New scan still to confirm |
-| 31 | Phase 8: build two supported servers | 2026-12-28 | OPEN. Built, not set up |
+| 31 | Phase 8: build two supported servers and move the data | 2026-12-28 | DONE |
+| 32 | Phase 9: OpenVAS scan of old and new Linux servers | 2026-12-28 | DONE. Samba confirmed fixed |
 
 All five target servers are built and planted. They have no external IPs.
 
@@ -430,7 +431,21 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 
 ### 31. Build two supported servers
 - **Did:** `database-new` and `file-new`, Debian 13. 2 added, 0 changed, 0 destroyed.
-- **Status:** OPEN. Software and data still to come.
+- **Setup:** all checks passed on both. No updates waiting.
+- **Data moved through scanner-1**, the only server allowed to reach both sides.
+- **Compared:** customer data 2 rows, same checksum. Redis 0 keys on both. Shared files 1 file, same checksum.
+- **Old servers:** still running until the last scans are done.
+
+### 32. OpenVAS scan of old and new Linux servers
+- **Scan:** `06 OpenVAS - final Linux`, 6:11 to 6:59 p.m., with login, started with `scripts/openvas.sh`.
+- **Login:** worked on all six.
+- **F1 Samba:** no longer reported at any confidence. All eight planted flaws on Linux are now confirmed fixed.
+- **New servers:** no Critical and no High.
+- **Old servers:** the only Critical on each is the unsupported system.
+- **Settings confirmed closed:** Redis password, unencrypted mail login, web status page, TLS 1.0 on web.
+- **Problem:** encryption on the mail server allows old TLS versions and weak ciphers. The settings script did not set a minimum. Not fixed, because mail is being retired.
+- **Lost time:** the script stopped an earlier scan started by hand from the web page, because it had a different name.
+- **Second password exposure:** the OpenVAS admin password was pasted into the AI chat. Not changed. The page opens only through Google's tunnel and the lab is deleted the same day.
 
 ## Decisions so far
 

@@ -10,7 +10,7 @@
 | Clean copies were taken before the first scan | [Output](build/2026-12-28_clean-snapshots.txt) |
 | Data on the new servers matched the old ones | [Output](build/2026-12-28_data-move.txt) |
 | The first login scan failed, and its results were not used | [Screenshot](2026-12-28_nessus-02-first-run-login-failed.png): 0 succeeded, 2 failed |
-| The second login scan logged in to all five servers | [Screenshot](2026-12-28_nessus-02-login-passed-all-five.png) |
+| The second login scan logged in to all five servers | [Scan 02 data](../scans/credentialed/nessus/2026-12-28_02-nessus-with-login.csv): five lines for plugin 141118, "Valid Credentials Provided" |
 | OpenVAS was loaded and ready | [Screenshot](2026-12-28_openvas-ready.png): 199,550 checks |
 | OpenVAS scan 03 was slow on the last server | [Screenshot](2026-12-28_openvas-03-at-99-percent.png) |
 | Scan 03 was stopped at 99% and scan 04 started | [Screenshot](2026-12-28_openvas-03-stopped-04-started.png) |

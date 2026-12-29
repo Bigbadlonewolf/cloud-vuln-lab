@@ -93,6 +93,10 @@ The full list is in [BUILD-LOG.md](docs/BUILD-LOG.md).
 - The Nessus no-login result depends on the scan settings. I used Nessus's Basic Network Scan with its defaults. Some of its checks for the Exim and Drupal flaws were switched off or blocked. See [why the no-login scan missed them](scans/README.md#why-the-no-login-scan-missed-exim-and-drupal).
 - I used AI to help write the code and documents. I ran the builds and scans and made the decisions.
 
+## Names used here
+
+Nessus and Tenable are names owned by Tenable. OpenVAS and Greenbone are names owned by Greenbone. This project is not connected to or approved by either company. The results are from one small lab with default settings. They are not a product review.
+
 ## Documents
 
 | For | Read |

@@ -4,15 +4,15 @@
 
 The two scanners side by side: [scanner comparison](../reports/SCANNER-COMPARISON.md).
 
-| Nessus scan | Report | Data |
-|---|---|---|
-| 01, no login | [HTML](non-credentialed/nessus/2026-12-28_01-nessus-no-login.html) | [CSV](non-credentialed/nessus/2026-12-28_01-nessus-no-login.csv) |
-| 02, with login | [HTML](credentialed/nessus/2026-12-28_02-nessus-with-login.html) | [CSV](credentialed/nessus/2026-12-28_02-nessus-with-login.csv) |
-| 05, with login, after patching Linux | [HTML](credentialed/nessus/2026-12-28_05-nessus-after-patching.html) | [CSV](credentialed/nessus/2026-12-28_05-nessus-after-patching.csv) |
-| 07, with login, after all Linux fixes | [HTML](credentialed/nessus/2026-12-28_07-nessus-final.html) | [CSV](credentialed/nessus/2026-12-28_07-nessus-final.csv) |
-| 08, with login, payroll after all its fixes | [HTML](credentialed/nessus/2026-12-28_08-nessus-final-payroll.html) | [CSV](credentialed/nessus/2026-12-28_08-nessus-final-payroll.csv) |
-| 08b, the same scan again, after the last payroll fix | [HTML](credentialed/nessus/2026-12-28_08b-nessus-final-payroll-rescan.html) | [CSV](credentialed/nessus/2026-12-28_08b-nessus-final-payroll-rescan.csv) |
-| 11, OpenVAS with login, final payroll. Cut off, partial | | [Text](../evidence/2026-12-28_openvas-11-payroll-partial.txt) |
+| Nessus scan | Data |
+|---|---|
+| 01, no login | [CSV](non-credentialed/nessus/2026-12-28_01-nessus-no-login.csv) |
+| 02, with login | [CSV](credentialed/nessus/2026-12-28_02-nessus-with-login.csv) |
+| 05, with login, after patching Linux | [CSV](credentialed/nessus/2026-12-28_05-nessus-after-patching.csv) |
+| 07, with login, after all Linux fixes | [CSV](credentialed/nessus/2026-12-28_07-nessus-final.csv) |
+| 08, with login, payroll after all its fixes | [CSV](credentialed/nessus/2026-12-28_08-nessus-final-payroll.csv) |
+| 08b, the same scan again, after the last payroll fix | [CSV](credentialed/nessus/2026-12-28_08b-nessus-final-payroll-rescan.csv) |
+| 11, OpenVAS with login, final payroll. Cut off, partial | [Text](../evidence/2026-12-28_openvas-11-payroll-partial.txt) |
 
 | OpenVAS scan | Data | Note |
 |---|---|---|
@@ -21,7 +21,7 @@ The two scanners side by side: [scanner comparison](../reports/SCANNER-COMPARISO
 | 06, with login, after all Linux fixes | [CSV](credentialed/openvas/2026-12-28_06-openvas-final-linux.csv) | All confidence levels. Old and new servers |
 | 04, planted flaws | [Text](credentialed/openvas/2026-12-28_04-planted-flaws-all-confidence.txt) | All confidence levels, read from the OpenVAS database |
 
-The HTML files are as Nessus made them. The trial cannot export CSV, so [nessus_html.py](../scripts/nessus_html.py) reads the HTML. It stops if its counts do not match the report's own totals.
+The trial cannot export CSV, so [nessus_html.py](../scripts/nessus_html.py) read each HTML report into a CSV. It stops if its counts do not match the report's own totals. The original HTML reports carry Tenable's logo and design, so they are not published here. I can show them on request.
 
 ## Nessus: planted flaws found or missed
 

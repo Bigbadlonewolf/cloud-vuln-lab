@@ -2,7 +2,7 @@
 
 ![Cloud Vulnerability Lab: Nessus found 0 of 10 planted flaws without a login and 9 of 10 with one](dashboard/social-preview.png)
 
-**Status: finished, 28 December 2026.** Built, scanned, fixed and scanned again. The lab is being deleted.
+**Status: finished, 29 December 2026.** Built, scanned, fixed, scanned again and deleted. [Nothing is left running](evidence/2026-12-29_lab-deleted.txt).
 
 **This is a lab simulation.** Fake data only. No real company, customer or employee data.
 
@@ -22,7 +22,7 @@ I built five weak servers in a private Google Cloud network. I planted 10 flaws:
 - Five of the 13 weak settings were flagged by neither scanner.
 - All four Linux servers were out of support. OpenVAS said so. Nessus did not.
 - **My fix plan missed one flaw on the CISA list.** I ranked the fixes from OpenVAS results, and only Nessus reported it. The final scan caught it and I fixed it.
-- One High is still open on payroll. Only OpenVAS reports it, and there is no update for it. See [what is left](reports/RESULTS.md#what-is-left).
+- One High was still open on payroll at the end. I accepted it, because the lab was about to be deleted. Only OpenVAS reports it, and there is no update for it. See [what is left](reports/RESULTS.md#what-is-left).
 
 Full results: [scanner comparison](reports/SCANNER-COMPARISON.md). Proof: [scan reports](scans/README.md).
 
@@ -73,13 +73,13 @@ All 8 planted CVEs are on the CISA list of flaws that attackers are known to use
 | 7 | Approve, reject or accept each risk | Done. Two risks accepted: [RA-001](governance/RA-001_risk-acceptance_shared-scan-password.md), [RA-002](governance/RA-002_risk-acceptance_iexpress.md) |
 | 8 | Fix, and replace old servers | Done |
 | 9 | Scan again and measure | [Done](reports/RESULTS.md) |
-| 10 | Report, then delete the lab | Reports done, deletion next |
+| 10 | Report, then delete the lab | Done. [Proof](evidence/2026-12-29_lab-deleted.txt) |
 
 ## What went wrong
 
 - **Rapid7 never scanned.** I installed it before checking that I could get a trial license. I could not. It is not counted as a scanner used here.
 - **My first login scan failed.** I entered a wrong password. The login column showed it, so I stopped the scan and did not use its results.
-- **The scan password was pasted into an AI chat.** I did not change it, because it works only inside an isolated lab that is deleted when the work is done. In a real company I would change it at once.
+- **The scan password was pasted into an AI chat.** I did not change it, because it works only inside an isolated lab that is now deleted. In a real company I would change it at once.
 - **Payroll's first update stopped halfway and nobody noticed for 90 minutes.** The connection to Windows dropped. The second method runs inside Windows.
 
 The full list is in [BUILD-LOG.md](docs/BUILD-LOG.md).

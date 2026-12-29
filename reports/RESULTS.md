@@ -44,7 +44,7 @@ Mail went up from 1 Medium to 5. Turning on encryption for mail logins also turn
 
 ## The weak settings
 
-Twelve of the 13 were closed, each checked by a test on the server. The last one, P6 on payroll, lets the scan account log in. It goes when the lab is deleted.
+Twelve of the 13 were closed, each checked by a test on the server. The last one, P6 on payroll, lets the scan account log in. It ended when the lab was deleted.
 
 ## Time
 
@@ -68,7 +68,7 @@ Twelve of the 13 were closed, each checked by a test on the server. The last one
 
 The last OpenVAS scan of payroll was cut off, most likely by the 1:00 a.m. automatic stop. Its results are partial, so they are not used as proof that anything is fixed.
 
-It did show one High that Nessus does not report: **CVE-2018-0598 in IExpress**, a tool built into Windows. Microsoft offers a workaround, not an update. OpenVAS had already found it in the first login scan. It was in the ranked list, but I left it out of the fix plan by mistake. It is accepted until the lab is deleted.
+It did show one High that Nessus does not report: **CVE-2018-0598 in IExpress**, a tool built into Windows. Microsoft offers a workaround, not an update. OpenVAS had already found it in the first login scan. It was in the ranked list, but I left it out of the fix plan by mistake. I accepted it until the lab was deleted.
 
 ## False alarms
 

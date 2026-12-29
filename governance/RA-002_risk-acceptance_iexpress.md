@@ -1,6 +1,6 @@
 # RA-002: Risk acceptance, IExpress flaw on payroll
 
-**Lab simulation. Accepted.**
+**Lab simulation. Accepted. Ended on 29 December 2026, when the lab was deleted.**
 
 | | |
 |---|---|

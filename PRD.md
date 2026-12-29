@@ -38,7 +38,7 @@ It builds servers with flaws we already know about. It scans them, compares the 
 | 9 | Nothing is fixed without approval | Met |
 | 10 | A snapshot is taken before each fix, so it can be undone | Met, except the last setting on payroll. It used the snapshot from an hour before |
 | 11 | A fix counts only after a new scan confirms it | Met. Three settings that no scanner tests were checked on the server |
-| 12 | The lab is deleted at the end, with proof | Open |
+| 12 | The lab is deleted at the end, with proof | Met, 29 December 2026 |
 
 ## Fix deadlines
 

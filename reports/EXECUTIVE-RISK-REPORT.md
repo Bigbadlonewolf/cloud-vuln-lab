@@ -1,10 +1,10 @@
 # Executive risk report
 
-**Lab simulation. Fake data only.** 28 December 2026. One page.
+**Lab simulation. Fake data only.** 29 December 2026. One page.
 
 ## Bottom line
 
-Serious security findings fell from 190 to 0 in one day. No out-of-support server is running. No decision is waiting.
+Serious security findings fell from 190 to 0 in one day. No out-of-support server is running. No decision is waiting. The lab was deleted on 29 December, so these risks ended with it.
 
 ## Key numbers
 
@@ -17,13 +17,13 @@ Serious security findings fell from 190 to 0 in one day. No out-of-support serve
 
 Source: Nessus, with a login.
 
-## Top risks today
+## Top risks at the end
 
 | Risk | Rating | What we are doing |
 |---|---|---|
-| One password opens every server | Medium | Accepted until the lab is deleted |
+| One password opens every server | Medium | Accepted. Ended when the lab was deleted |
 | Scanners miss some weak settings | Medium | Settings were checked by hand. A regular check is on the roadmap |
-| A flaw in a Windows tool on payroll has no update | Medium | Accepted until the lab is deleted. The second scanner rates it High |
+| A flaw in a Windows tool on payroll has no update | Medium | Accepted. The second scanner rates it High |
 | Payroll uses a self-signed certificate | Low | Open. Needs a company certificate authority |
 
 Full list: [risk register](../governance/RISK-REGISTER.md).

@@ -51,6 +51,7 @@ Account names, billing IDs and passwords are left out on purpose.
 | 39 | Phase 9: scan payroll again | 2026-12-28 | DONE. 0 Critical, 0 High |
 | 40 | Phase 9: last OpenVAS scan of payroll | 2026-12-28 | STOPPED EARLY. Partial results only |
 | 41 | Phase 10: save the evidence | 2026-12-29 | DONE. 92 files checked |
+| 42 | Phase 10: delete the lab | 2026-12-29 | DONE. Nothing left |
 
 All five target servers are built and planted. They have no external IPs.
 
@@ -539,6 +540,12 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 - **Checked:** no passwords or keys in it. The account email and project number were removed from what is published here.
 - **Code compared:** the Terraform files match this repo. Eight scripts here have small later corrections, such as a better TLS check and a second try when OpenVAS starts.
 - **Missing:** the outputs of phase 0 steps 1 to 6 were never saved to a file. Their results are in entries 1 to 6 of this log.
+
+### 42. Delete the lab
+- **Command:** `scripts/teardown.sh destroy`, three runs, 7:11 to 7:21 a.m. Lanre typed DELETE each time.
+- **Why three:** Cloud Shell lost its connection to Google twice. Each run picked up what was left: 42, then 20, then 14 to destroy.
+- **Result:** 0 servers, 0 disks, 0 snapshots, 0 networks, 0 firewall rules, 0 addresses, 0 routers, 0 secrets.
+- **Passwords:** the scan and OpenVAS passwords that leaked into the AI chat no longer open anything.
 
 ## Decisions so far
 

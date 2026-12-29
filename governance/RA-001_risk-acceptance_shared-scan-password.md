@@ -1,6 +1,6 @@
 # RA-001: Risk acceptance, shared scan password
 
-**Lab simulation. Accepted.**
+**Lab simulation. Accepted. Ended on 29 December 2026, when the lab was deleted.**
 
 | | |
 |---|---|

@@ -1,0 +1,33 @@
+Command: teardown.sh destroy, run three times on 29 December 2026.
+The first two runs each lost the connection to Google part way. The third finished.
+Times are UTC. New York is 5 hours behind.
+
+BEFORE, 12:11:28
+servers: 8 (database database-new file file-new mail payroll scanner-1 web)
+disks: 8 (database database-new file file-new mail payroll scanner-1 web)
+snapshots: 15 (five before-fix, five before-settings, five clean)
+networks: 1 (lab-vpc)
+firewall rules: 6
+addresses: 1 (the internet gateway's own address)
+routers: 1 (lab-router)
+secrets: 6
+Run 1. Plan: 0 to add, 0 to change, 42 to destroy.
+Error: connection refused
+
+After run 1, 12:16:19: 5 servers, 5 disks, 0 snapshots, 0 secrets, 3 firewall rules, 1 network, 1 router
+Run 2. Plan: 0 to add, 0 to change, 20 to destroy.
+Error: connection refused
+
+After run 2, 12:18:51: 1 server, 1 disk, 3 firewall rules, 1 network, 1 router
+Run 3. Plan: 0 to add, 0 to change, 14 to destroy.
+Apply complete! Resources: 0 added, 0 changed, 14 destroyed.
+
+AFTER, 12:21:16
+servers: 0
+disks: 0
+snapshots: 0
+networks: 0
+firewall rules: 0
+addresses: 0
+routers: 0
+secrets: 0

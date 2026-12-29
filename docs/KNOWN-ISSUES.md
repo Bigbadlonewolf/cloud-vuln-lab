@@ -58,7 +58,7 @@ All eight CVEs are on the CISA Known Exploited Vulnerabilities list (checked 202
 
 ## Result, 2026-12-28
 
-All ten CVEs are confirmed fixed. Twelve of the 13 weak settings are closed. P6 stays until the lab is deleted. See [RESULTS.md](../reports/RESULTS.md).
+All ten CVEs are confirmed fixed. Twelve of the 13 weak settings are closed. P6 ended when the lab was deleted on 29 December. See [RESULTS.md](../reports/RESULTS.md).
 
 ## Approval
 

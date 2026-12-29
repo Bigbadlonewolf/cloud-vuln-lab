@@ -6,7 +6,7 @@
 |---|---|---|
 | **Done**, 27 Dec 2026 | Build the network and prove it is isolated | 10 of 10 tests passed |
 | **Done**, 28 Dec 2026 | Scan, compare, rank, fix, replace old servers, scan again | 190 serious findings down to 0 |
-| **Next**, 29 Dec 2026 | Delete the lab | Proof that nothing is left running |
+| **Done**, 29 Dec 2026 | Delete the lab | [Proof](../evidence/2026-12-29_lab-deleted.txt) that nothing is left running |
 | **Later** | Rank the results of both scanners together | No repeat of the flaw our plan missed |
 | **Later** | Check settings against a standard, such as the CIS Benchmarks | Finds the weak settings that both scanners missed |
 | **Later** | Give each server its own scan password | One leaked password no longer opens every server |

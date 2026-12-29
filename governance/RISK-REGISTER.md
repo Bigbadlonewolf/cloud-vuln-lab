@@ -1,6 +1,6 @@
 # Risk register
 
-**Lab simulation.** Updated 28 December 2026. Owner names are roles. One person filled all of them.
+**Lab simulation.** Updated 29 December 2026. **The lab is deleted, so every risk below is closed.** The status column shows where each one stood at the end. Owner names are roles. One person filled all of them.
 
 Rating is likelihood times impact, each scored 1 to 5. High is 15 or more. Medium is 8 to 14. Low is under 8. The scores are my judgment.
 

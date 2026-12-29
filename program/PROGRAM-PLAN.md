@@ -13,7 +13,7 @@
 | 28 Dec | First four scans done, scanners compared | Done, one day early |
 | 28 Dec | Fixes ranked, approved and made | Done, two days early |
 | 28 Dec | Second scan and reports | Done, three days early |
-| 29 Dec | Lab deleted | Next |
+| 29 Dec | Lab deleted | Done, two days early |
 
 ## Who does what
 
@@ -46,6 +46,6 @@ R does the work. A makes the final decision. C is asked first. I is told after.
 ## Status report, 29 December 2026
 
 - **Overall:** two days ahead of plan.
-- **Done:** network, seven servers, two scanners, all fixes, all rescans, reports.
-- **Next:** delete the lab and keep the proof.
+- **Done:** network, seven servers, two scanners, all fixes, all rescans, reports, lab deleted.
+- **Next:** nothing. The project is closed.
 - **Decision needed:** none.

@@ -56,6 +56,10 @@ All eight CVEs are on the CISA Known Exploited Vulnerabilities list (checked 202
 - P6 was set by the scan account script. It was not checked separately.
 - "Login needed" was an expectation set before the scans. It was wrong for D1: OpenVAS proved the Redis flaw without a login. The original answer is kept in the table to show the change.
 
+## Result, 2026-12-28
+
+All ten CVEs are confirmed fixed. Twelve of the 13 weak settings are closed. P6 stays until the lab is deleted. See [RESULTS.md](../reports/RESULTS.md).
+
 ## Approval
 
 Approved by: Lanre Oluokun, vulnerability manager

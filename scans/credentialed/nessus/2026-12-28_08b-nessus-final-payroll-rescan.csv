@@ -1,0 +1,135 @@
+host,severity,cvss3,vpr,epss,plugin,name
+10.20.2.8,Medium,6.5,-,-,51192,SSL Certificate Cannot Be Trusted
+10.20.2.8,Medium,6.5,-,-,57582,SSL Self-Signed Certificate
+10.20.2.8,Medium,6.5,-,-,132101,Windows Speculative Execution Configuration Check
+10.20.2.8,Medium,6.5,-,-,302873,Windows Speculative Execution Configuration Check - Intel BHI (CVE-2022-0001)
+10.20.2.8,Info,N/A,-,-,46180,Additional DNS Hostnames
+10.20.2.8,Info,N/A,-,-,16193,Antivirus Software Check
+10.20.2.8,Info,N/A,-,-,92415,Application Compatibility Cache
+10.20.2.8,Info,N/A,-,-,34097,BIOS Info (SMB)
+10.20.2.8,Info,N/A,-,-,34096,BIOS Info (WMI)
+10.20.2.8,Info,N/A,-,-,45590,Common Platform Enumeration (CPE)
+10.20.2.8,Info,N/A,-,-,24270,Computer Manufacturer Information (WMI)
+10.20.2.8,Info,N/A,-,-,171860,Curl Installed (Windows)
+10.20.2.8,Info,N/A,-,-,10736,DCE Services Enumeration
+10.20.2.8,Info,N/A,-,-,139785,DISM Package List (Windows)
+10.20.2.8,Info,N/A,-,-,55472,Device Hostname
+10.20.2.8,Info,N/A,-,-,54615,Device Type
+10.20.2.8,Info,N/A,-,-,71246,Enumerate Local Group Memberships
+10.20.2.8,Info,N/A,-,-,72684,Enumerate Users via WMI
+10.20.2.8,Info,N/A,-,-,168980,Enumerate the PATH Variables
+10.20.2.8,Info,N/A,-,-,86420,Ethernet MAC Addresses
+10.20.2.8,Info,N/A,-,-,99170,Google Cloud Platform Compute Engine Instance Metadata Enumeration (Windows)
+10.20.2.8,Info,N/A,-,-,43111,HTTP Methods Allowed (per directory)
+10.20.2.8,Info,N/A,-,-,10107,HTTP Server Type and Version
+10.20.2.8,Info,N/A,-,-,12053,Host Fully Qualified Domain Name (FQDN) Resolution
+10.20.2.8,Info,N/A,-,-,24260,HyperText Transfer Protocol (HTTP) Information
+10.20.2.8,Info,N/A,-,-,171410,IP Assignment Method Detection
+10.20.2.8,Info,N/A,-,-,179947,Intel CPUID detection
+10.20.2.8,Info,N/A,-,-,160301,Link-Local Multicast Name Resolution (LLMNR) Service Detection
+10.20.2.8,Info,N/A,-,-,92424,MUICache Program Execution History
+10.20.2.8,Info,N/A,-,-,51351,Microsoft .NET Framework Detection
+10.20.2.8,Info,N/A,-,-,99364,Microsoft .NET Security Rollup Enumeration
+10.20.2.8,Info,N/A,-,-,72879,Microsoft Internet Explorer Enhanced Security Configuration Detection
+10.20.2.8,Info,N/A,-,-,162560,Microsoft Internet Explorer Installed
+10.20.2.8,Info,N/A,-,-,72367,Microsoft Internet Explorer Version Detection
+10.20.2.8,Info,N/A,-,-,66424,Microsoft Malicious Software Removal Tool Installed
+10.20.2.8,Info,N/A,-,-,57033,Microsoft Patch Bulletin Feasibility Check
+10.20.2.8,Info,N/A,-,-,125835,Microsoft Remote Desktop Connection Installed
+10.20.2.8,Info,N/A,-,-,93962,Microsoft Security Rollup Enumeration
+10.20.2.8,Info,N/A,-,-,10902,Microsoft Windows 'Administrators' Group User List
+10.20.2.8,Info,N/A,-,-,48763,Microsoft Windows 'CWDIllegalInDllSearch' Registry Setting
+10.20.2.8,Info,N/A,-,-,10913,Microsoft Windows - Local Users Information : Disabled Accounts
+10.20.2.8,Info,N/A,-,-,10914,Microsoft Windows - Local Users Information : Never Changed Passwords
+10.20.2.8,Info,N/A,-,-,10916,Microsoft Windows - Local Users Information : Passwords Never Expire
+10.20.2.8,Info,N/A,-,-,10915,Microsoft Windows - Local Users Information : User Has Never Logged In
+10.20.2.8,Info,N/A,-,-,92370,Microsoft Windows ARP Table
+10.20.2.8,Info,N/A,-,-,92371,Microsoft Windows DNS Cache
+10.20.2.8,Info,N/A,-,-,92364,Microsoft Windows Environment Variables
+10.20.2.8,Info,N/A,-,-,92365,Microsoft Windows Hosts File
+10.20.2.8,Info,N/A,-,-,187318,Microsoft Windows Installed
+10.20.2.8,Info,N/A,-,-,20811,Microsoft Windows Installed Software Enumeration (credentialed check)
+10.20.2.8,Info,N/A,-,-,178102,Microsoft Windows Installed Software Version Enumeration
+10.20.2.8,Info,N/A,-,-,92366,Microsoft Windows Last Boot Time
+10.20.2.8,Info,N/A,-,-,161502,Microsoft Windows Logged On Users
+10.20.2.8,Info,N/A,-,-,63080,Microsoft Windows Mounted Devices
+10.20.2.8,Info,N/A,-,-,42410,Microsoft Windows NTLMSSP Authentication Request Remote Network Name Disclosure
+10.20.2.8,Info,N/A,-,-,103871,Microsoft Windows Network Adapters
+10.20.2.8,Info,N/A,-,-,92367,Microsoft Windows PowerShell Execution Policy
+10.20.2.8,Info,N/A,-,-,151440,Microsoft Windows Print Spooler Service Enabled
+10.20.2.8,Info,N/A,-,-,70329,Microsoft Windows Process Information
+10.20.2.8,Info,N/A,-,-,70331,Microsoft Windows Process Module Information
+10.20.2.8,Info,N/A,-,-,34252,Microsoft Windows Remote Listeners Enumeration (WMI)
+10.20.2.8,Info,N/A,-,-,17651,Microsoft Windows SMB : Obtains the Password Policy
+10.20.2.8,Info,N/A,-,-,38689,Microsoft Windows SMB Last Logged On User Disclosure
+10.20.2.8,Info,N/A,-,-,10394,Microsoft Windows SMB Log In Possible
+10.20.2.8,Info,N/A,-,-,10859,Microsoft Windows SMB LsaQueryInformationPolicy Function SID Enumeration
+10.20.2.8,Info,N/A,-,-,10785,Microsoft Windows SMB NativeLanManager Remote System Information Disclosure
+10.20.2.8,Info,N/A,-,-,367860,Microsoft Windows SMB Registry : Autologon Configuration
+10.20.2.8,Info,N/A,-,-,48942,Microsoft Windows SMB Registry : OS Version and Processor Architecture
+10.20.2.8,Info,N/A,-,-,11457,Microsoft Windows SMB Registry : Winlogon Cached Password Weakness
+10.20.2.8,Info,N/A,-,-,10400,Microsoft Windows SMB Registry Remotely Accessible
+10.20.2.8,Info,N/A,-,-,44401,Microsoft Windows SMB Service Config Enumeration
+10.20.2.8,Info,N/A,-,-,11011,Microsoft Windows SMB Service Detection
+10.20.2.8,Info,N/A,-,-,10456,Microsoft Windows SMB Service Enumeration
+10.20.2.8,Info,N/A,-,-,92373,Microsoft Windows SMB Sessions
+10.20.2.8,Info,N/A,-,-,60119,Microsoft Windows SMB Share Permissions Enumeration
+10.20.2.8,Info,N/A,-,-,10396,Microsoft Windows SMB Shares Access
+10.20.2.8,Info,N/A,-,-,10395,Microsoft Windows SMB Shares Enumeration
+10.20.2.8,Info,N/A,-,-,100871,Microsoft Windows SMB Versions Supported (remote check)
+10.20.2.8,Info,N/A,-,-,106716,Microsoft Windows SMB2 and SMB3 Dialects Supported (remote check)
+10.20.2.8,Info,N/A,-,-,92368,Microsoft Windows Scripting Host Settings
+10.20.2.8,Info,N/A,-,-,342130,Microsoft Windows Security App Detection
+10.20.2.8,Info,N/A,-,-,200493,Microsoft Windows Start Menu Software Version Enumeration
+10.20.2.8,Info,N/A,-,-,58452,Microsoft Windows Startup Software Enumeration
+10.20.2.8,Info,N/A,-,-,92369,Microsoft Windows Time Zone Information
+10.20.2.8,Info,N/A,-,-,19506,Nessus Scan Information
+10.20.2.8,Info,N/A,-,-,64582,Netstat Connection Information
+10.20.2.8,Info,N/A,-,-,34220,Netstat Portscanner (WMI)
+10.20.2.8,Info,N/A,-,-,24272,Network Interfaces Enumeration (WMI)
+10.20.2.8,Info,N/A,-,-,209654,OS Fingerprints Detected
+10.20.2.8,Info,N/A,-,-,11936,OS Identification
+10.20.2.8,Info,N/A,-,-,117887,OS Security Patch Assessment Available
+10.20.2.8,Info,N/A,-,-,92429,Recycle Bin Files
+10.20.2.8,Info,N/A,-,-,10940,Remote Desktop Protocol Service Detection
+10.20.2.8,Info,N/A,-,-,277650,Remote Services Not Using Post-Quantum Ciphers
+10.20.2.8,Info,N/A,-,-,62042,SMB QuickFixEngineering (QFE) Enumeration
+10.20.2.8,Info,N/A,-,-,10860,SMB Use Host SID to Enumerate Local Users
+10.20.2.8,Info,N/A,-,-,56984,SSL / TLS Versions Supported
+10.20.2.8,Info,N/A,-,-,10863,SSL Certificate Information
+10.20.2.8,Info,N/A,-,-,70544,SSL Cipher Block Chaining Cipher Suites Supported
+10.20.2.8,Info,N/A,-,-,21643,SSL Cipher Suites Supported
+10.20.2.8,Info,N/A,-,-,57041,SSL Perfect Forward Secrecy Cipher Suites Supported
+10.20.2.8,Info,N/A,-,-,156899,SSL/TLS Recommended Cipher Suites
+10.20.2.8,Info,N/A,-,-,160486,Server Message Block (SMB) Protocol Version Detection
+10.20.2.8,Info,N/A,-,-,22964,Service Detection
+10.20.2.8,Info,N/A,-,-,298387,Shor's Harvest Now Decrypt Later
+10.20.2.8,Info,N/A,-,-,84821,TLS ALPN Supported Protocol Enumeration
+10.20.2.8,Info,N/A,-,-,277654,TLS Supported Groups
+10.20.2.8,Info,N/A,-,-,136318,TLS Version 1.2 Protocol Detection
+10.20.2.8,Info,N/A,-,-,110095,Target Credential Issues by Authentication Protocol - No Issues Found
+10.20.2.8,Info,N/A,-,-,141118,Target Credential Status by Authentication Protocol - Valid Credentials Provided
+10.20.2.8,Info,N/A,-,-,64814,Terminal Services Use SSL/TLS
+10.20.2.8,Info,N/A,-,-,161691,The Microsoft Windows Support Diagnostic Tool (MSDT) RCE Workaround Detection (CVE-2022-30190)
+10.20.2.8,Info,N/A,-,-,56468,Time of Last System Startup
+10.20.2.8,Info,N/A,-,-,10287,Traceroute Information
+10.20.2.8,Info,N/A,-,-,92434,User Download Folder Files
+10.20.2.8,Info,N/A,-,-,92435,UserAssist Execution History
+10.20.2.8,Info,N/A,-,-,24269,WMI Available
+10.20.2.8,Info,N/A,-,-,52001,WMI QuickFixEngineering (QFE) Enumeration
+10.20.2.8,Info,N/A,-,-,44871,WMI Windows Feature Enumeration
+10.20.2.8,Info,N/A,-,-,33139,WS-Management Server Detection
+10.20.2.8,Info,N/A,-,-,162174,Windows Always Installed Elevated Status
+10.20.2.8,Info,N/A,-,-,48337,Windows ComputerSystemProduct Enumeration (WMI)
+10.20.2.8,Info,N/A,-,-,159817,Windows Credential Guard Status
+10.20.2.8,Info,N/A,-,-,58181,Windows DNS Server Enumeration
+10.20.2.8,Info,N/A,-,-,131023,Windows Defender Installed
+10.20.2.8,Info,N/A,-,-,164690,Windows Disabled Command Prompt Enumeration
+10.20.2.8,Info,N/A,-,-,171956,Windows Enumerate Accounts
+10.20.2.8,Info,N/A,-,-,159929,Windows LSA Protection Status
+10.20.2.8,Info,N/A,-,-,148541,Windows Language Settings Detection
+10.20.2.8,Info,N/A,-,-,10150,Windows NetBIOS / SMB Remote Host Information Disclosure
+10.20.2.8,Info,N/A,-,-,155963,Windows Printer Driver Enumeration
+10.20.2.8,Info,N/A,-,-,63620,Windows Product Key Retrieval
+10.20.2.8,Info,N/A,-,-,160576,Windows Services Registry ACL
+10.20.2.8,Info,N/A,-,-,204960,Windows System Driver Enumeration (Windows)

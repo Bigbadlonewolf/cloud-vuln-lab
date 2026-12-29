@@ -1,10 +1,10 @@
 # Fix plan
 
-**Lab simulation.** 28 December 2026. Patches and settings (items 1 to 18) approved by Lanre. "Patched" means the version was checked. A new scan must still confirm it.
+**Lab simulation.** 28 December 2026. Patches and settings (items 1 to 18) approved by Lanre. **All items are done.** See the [results](RESULTS.md).
 
 ## Bottom line
 
-**195 findings come down to 21 decisions. One Windows update covers 64 of them.**
+**195 findings come down to 21 decisions, plus one added later. One Windows update covers 64 of them.**
 
 ## How the order was set
 
@@ -28,16 +28,16 @@ Source: OpenVAS scan 04, confidence 70 and up, ranked with `vmtriage`. Items fro
 
 | # | Server | Fix | Findings cleared | KEV flaws | Highest EPSS | Priority | Decision |
 |---|---|---|---|---|---|---|---|
-| 1 | payroll | Install the current Windows monthly update | up to 64 | 109 | 99.9% | P1 | Approved. Planned 29 Dec |
+| 1 | payroll | Install the current Windows monthly update | up to 64 | 109 | 99.9% | P1 | Approved. Done 28 Dec |
 | 2 | web | Update Drupal | 18 | 6 | 99.9% | P1 | Approved. Patched 28 Dec |
 | 3 | database | Update Redis | 9 | 1 | 97% | P1 | Approved. Patched 28 Dec |
 | 4 | file | Update Samba, includes the flaw found at 30% confidence | 11 | 2 | 99% | P1 | Approved. Patched 28 Dec |
 | 5 | mail | Update Exim | 5 | 1 | 99.9% | P1 | Approved. Patched 28 Dec |
 | 6 | mail, web, file | Update sudo | 12 | 1 | 99.9% | P1 | Approved. Patched 28 Dec |
 | 7 | database | Update PolicyKit | 2 | 1 | 95% | P1 | Approved. Patched 28 Dec |
-| 8 | payroll | Remove Adobe Flash | 4 | 0 | 10% | P1 | Approved. Planned 29 Dec |
-| 9 | payroll | Update .NET | 9 | 1 | 99% | P1 | Approved. Planned 29 Dec |
-| 10 | payroll | Update Defender | 8 | 1 | 40% | P1 | Approved. Planned 29 Dec |
+| 8 | payroll | Remove Adobe Flash | 4 | 0 | 10% | P1 | Approved. Done 28 Dec |
+| 9 | payroll | Update .NET | 9 | 1 | 99% | P1 | Approved. Done 28 Dec |
+| 10 | payroll | Update Defender | 8 | 1 | 40% | P1 | Approved. Done 28 Dec |
 | 11 | mail, web, file | Update systemd | 3 | 0 | 0.5% | P2 | Approved. Patched 28 Dec |
 
 Item 4 counts ten findings from scan 04 and one from the full results.

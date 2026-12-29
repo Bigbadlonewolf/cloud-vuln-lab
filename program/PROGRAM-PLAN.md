@@ -10,10 +10,10 @@
 | 27 Dec | Network built, isolation proved | Done |
 | 28 Dec | Five servers built, clean snapshots taken | Done |
 | 28 Dec | Scanners built | Done |
-| 28 Dec | First scans | Done, except OpenVAS on payroll |
-| 29 Dec | All scans done, scanners compared | First comparison done 28 Dec |
-| 30 Dec | Fixes ranked, approved and made | Planned |
-| 31 Dec | Second scan, reports, lab deleted | Planned |
+| 28 Dec | First four scans done, scanners compared | Done, one day early |
+| 28 Dec | Fixes ranked, approved and made | Done, two days early |
+| 28 Dec | Second scan and reports | Done, three days early |
+| 29 Dec | Lab deleted | Next |
 
 ## Who does what
 
@@ -38,14 +38,14 @@ R does the work. A makes the final decision. C is asked first. I is told after.
 | Billing account was closed | Nothing could be built | Upgraded to a paid account | Closed |
 | Rapid7 license not available | One scanner fewer | Dropped it. Used Nessus and OpenVAS | Closed |
 | Nessus trial cannot export CSV | The ranking tool cannot read it | Read the HTML report instead | Closed |
-| Nessus trial ends 4 Jan 2027 | No rescan after that | Finish the rescan by 31 Dec | Open |
-| Qualys account | A third scanner | Cut-off is noon, 29 Dec | Open |
-| Four-day window | Fixes may not all be done | Fix the highest risks first | Open |
+| Nessus trial ends 4 Jan 2027 | No rescan after that | Finished the rescan on 28 Dec | Closed |
+| Qualys account | A third scanner | Not used. Two scanners were enough | Closed |
+| Four-day window | Fixes may not all be done | Fixed the highest risks first. All were done | Closed |
+| Payroll update stopped halfway | 90 minutes lost | Ran it inside Windows instead | Closed |
 
-## Status report, 28 December 2026
+## Status report, 29 December 2026
 
-- **Overall:** on plan.
-- **Done:** network, five servers, two scanners, four scans, first comparison.
-- **Now:** OpenVAS is finishing the payroll server.
-- **Next:** rank the findings, then approve fixes.
-- **Decision needed:** none today.
+- **Overall:** two days ahead of plan.
+- **Done:** network, seven servers, two scanners, all fixes, all rescans, reports.
+- **Next:** delete the lab and keep the proof.
+- **Decision needed:** none.

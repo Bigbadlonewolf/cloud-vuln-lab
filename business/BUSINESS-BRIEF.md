@@ -4,11 +4,11 @@
 
 ## The short version
 
-We patched four of five servers in one afternoon. The most serious problems on them fell from 46 to 2. The payroll server is being updated now. Four servers are too old to keep and should be replaced.
+Five neglected servers had 190 serious security problems. By the end of the day they had none. The four oldest servers are switched off, and the two we still needed were replaced with new ones.
 
 ## The situation
 
-The business runs five servers: payroll, database, files, mail and website. They had not been updated for years.
+The business ran five servers: payroll, database, files, mail and website. They had not been updated for years.
 
 ## The problem
 
@@ -20,21 +20,21 @@ Our first scan looked almost clean. It could not log in, so it missed what matte
 |---|---|
 | Let the scanner log in | Serious findings went from 3 to 190 |
 | Used two scanners | Each missed one flaw. Together they missed none |
-| Fixed the most dangerous flaws first | Four servers patched the same day |
-| Scanned again | The fixes are confirmed, except one that needs the second scanner |
+| Fixed the most dangerous flaws first | All five servers updated the same day |
+| Replaced servers that get no more security updates | Database and files moved. Mail and website retired |
+| Scanned again | Serious findings are at 0 |
 
-Every service worked after patching.
+Customer records and shared files were compared before and after the move. They matched.
 
 ## What is still a risk
 
-1. **Payroll.** It holds staff pay data and is not finished.
-2. **Four old servers.** The makers no longer send security updates. Patching today does not protect them tomorrow.
-3. **Weak settings.** The database needs a password and the shared folder needs a login. Both fixes are approved.
+1. **Payroll's certificate is self-made.** Staff would see a browser warning. It needs a company certificate.
+2. **Servers get old again.** Without monthly updates, this comes back.
 
-## What we need
+## What we would need next
 
-- Approval to replace the four old servers. **Given by Lanre, 28 December 2026.**
-- A short payroll outage while it restarts.
+- A monthly update window, including a payroll restart.
 - A rule that every scan logs in, and that someone checks it did.
+- A new home for mail and the website, if the business still needs them.
 
 "Serious" means rated Critical or High by Nessus.

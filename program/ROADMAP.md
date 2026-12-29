@@ -4,10 +4,11 @@
 
 | When | Work | Result |
 |---|---|---|
-| **Now**, 28 to 29 Dec 2026 | Finish the OpenVAS scans. Compare both scanners with the answer key | A table of what each scanner found, missed and got wrong |
-| **Next**, 30 Dec 2026 | Rank, approve and fix | Fixed servers, and a signed record for any risk left open |
-| **Then**, 31 Dec 2026 | Scan again, write the reports, delete the lab | Time to fix, share fixed on time, and proof that nothing is left running |
-| **Later** | Give each server its own scan password | One leaked password no longer opens five servers |
+| **Done**, 27 Dec 2026 | Build the network and prove it is isolated | 10 of 10 tests passed |
+| **Done**, 28 Dec 2026 | Scan, compare, rank, fix, replace old servers, scan again | 190 serious findings down to 0 |
+| **Next**, 29 Dec 2026 | Delete the lab | Proof that nothing is left running |
+| **Later** | Rank the results of both scanners together | No repeat of the flaw our plan missed |
+| **Later** | Check settings against a standard, such as the CIS Benchmarks | Finds the weak settings that both scanners missed |
+| **Later** | Give each server its own scan password | One leaked password no longer opens every server |
 | **Later** | Send DNS lookups through a server that filters and logs | Closes the one known gap in the network |
-| **Later** | Add a third scanner | A better check on what one tool misses |
 | **Later** | Run scans on a schedule | A trend over time instead of one result |

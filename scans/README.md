@@ -1,6 +1,6 @@
 # Scan reports
 
-**Lab simulation.** Four scans before the fixes and four after, 28 December 2026. Nessus Professional trial 10.12.7 and OpenVAS (Greenbone Community).
+**Lab simulation.** Four scans before the fixes and five after, 28 December 2026. Nessus Professional trial 10.12.7 and OpenVAS (Greenbone Community).
 
 The two scanners side by side: [scanner comparison](../reports/SCANNER-COMPARISON.md).
 
@@ -11,6 +11,7 @@ The two scanners side by side: [scanner comparison](../reports/SCANNER-COMPARISO
 | 05, with login, after patching Linux | [HTML](credentialed/nessus/2026-12-28_05-nessus-after-patching.html) | [CSV](credentialed/nessus/2026-12-28_05-nessus-after-patching.csv) |
 | 07, with login, after all Linux fixes | [HTML](credentialed/nessus/2026-12-28_07-nessus-final.html) | [CSV](credentialed/nessus/2026-12-28_07-nessus-final.csv) |
 | 08, with login, payroll after all its fixes | [HTML](credentialed/nessus/2026-12-28_08-nessus-final-payroll.html) | [CSV](credentialed/nessus/2026-12-28_08-nessus-final-payroll.csv) |
+| 08b, the same scan again, after the last payroll fix | [HTML](credentialed/nessus/2026-12-28_08b-nessus-final-payroll-rescan.html) | [CSV](credentialed/nessus/2026-12-28_08b-nessus-final-payroll-rescan.csv) |
 
 | OpenVAS scan | Data | Note |
 |---|---|---|

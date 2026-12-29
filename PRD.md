@@ -4,7 +4,7 @@
 
 | Owner | Version | Date |
 |---|---|---|
-| Lanre Oluokun | Draft 1 | 28 Dec 2026 |
+| Lanre Oluokun | 1.0 | 28 Dec 2026 |
 
 ## The problem
 
@@ -32,12 +32,12 @@ It builds servers with flaws we already know about. It scans them, compares the 
 | 3 | Isolation is proved before any weak software goes in | Met |
 | 4 | Every server has at least two known flaws | Met |
 | 5 | The list of planted flaws is approved before scanning | Met |
-| 6 | Each scanner runs without a login, then with one | Nessus met, OpenVAS open |
-| 7 | Every planted flaw is marked found or missed, for each scanner | Open |
-| 8 | Findings are ranked by CVSS, EPSS, the CISA KEV list and how important the server is | Open |
-| 9 | Nothing is fixed without approval | Open |
-| 10 | A snapshot is taken before each fix, so it can be undone | Open |
-| 11 | A fix counts only after a new scan confirms it | Open |
+| 6 | Each scanner runs without a login, then with one | Met. OpenVAS without a login was stopped at 99% |
+| 7 | Every planted flaw is marked found or missed, for each scanner | Met |
+| 8 | Findings are ranked by CVSS, EPSS, the CISA KEV list and how important the server is | Met. One flaw was missed at first |
+| 9 | Nothing is fixed without approval | Met |
+| 10 | A snapshot is taken before each fix, so it can be undone | Met, except the last setting on payroll. It used the snapshot from an hour before |
+| 11 | A fix counts only after a new scan confirms it | Met. Three settings that no scanner tests were checked on the server |
 | 12 | The lab is deleted at the end, with proof | Open |
 
 ## Fix deadlines
@@ -56,6 +56,8 @@ It builds servers with flaws we already know about. It scans them, compares the 
 - False positives, each with proof.
 - Time from approval to confirmed fix.
 - Share of fixes done on time.
+
+Results: [RESULTS.md](reports/RESULTS.md).
 
 ## Limits
 

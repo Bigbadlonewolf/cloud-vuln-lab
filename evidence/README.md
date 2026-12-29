@@ -9,10 +9,11 @@
 | OpenVAS was loaded and ready | [Screenshot](2026-12-28_openvas-ready.png): 199,550 checks |
 | OpenVAS scan 03 was slow on the last server | [Screenshot](2026-12-28_openvas-03-at-99-percent.png) |
 | Scan 03 was stopped at 99% and scan 04 started | [Screenshot](2026-12-28_openvas-03-stopped-04-started.png) |
-| Four Linux servers were patched and still worked | [Output](2026-12-28_patch-results.txt) |
-| Weak settings were closed on four Linux servers | [Output](2026-12-28_settings-results.txt), including two failures and what caused them |
+| All five servers were patched and still worked | [Output](2026-12-28_patch-results.txt) |
+| Weak settings were closed on all five servers | [Output](2026-12-28_settings-results.txt), including two failures and what caused them |
 | A High finding on mail was a false positive | [Output](2026-12-28_false-positive-exim-spf.txt) |
 | Internet access was opened for patching, then closed | [Output](2026-12-28_terraform-changes.txt) |
+| The four old servers were shut down | [Output](migration/2026-12-28_old-servers-shut-down.txt) |
 | Missing Linux updates fell from 56 to 1 | [Screenshot](2026-12-28_nessus-05-after-patching.png) and [scan 05](../scans/README.md) |
 
 Account names, passwords and license codes are left out on purpose.

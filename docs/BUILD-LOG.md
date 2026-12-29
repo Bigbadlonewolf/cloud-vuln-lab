@@ -47,7 +47,8 @@ Account names, billing IDs and passwords are left out on purpose.
 | 35 | Phase 8: close weak settings on payroll | 2026-12-28 | DONE. All nine checks passed |
 | 36 | Phase 8: close the patch window | 2026-12-28 | DONE. 2 destroyed |
 | 37 | Phase 9: final Nessus scan of payroll | 2026-12-28 | DONE. 1 High left |
-| 38 | Phase 8: fix CVE-2013-3900 on payroll | 2026-12-28 | DONE. Four checks passed. Scan still to confirm |
+| 38 | Phase 8: fix CVE-2013-3900 on payroll | 2026-12-28 | DONE. Four checks passed. Confirmed by Nessus |
+| 39 | Phase 9: scan payroll again | 2026-12-28 | DONE. 0 Critical, 0 High |
 
 All five target servers are built and planted. They have no external IPs.
 
@@ -517,6 +518,12 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 - **Result:** four of four checks passed. Share, file and web page still work.
 - **To undo:** delete the two values.
 - **OpenVAS scans 09 and 10:** started before this fix and spoiled by the restart. Not used.
+
+### 39. Scan payroll again
+- **Scan:** second run of `08 Nessus - final payroll`, 9:21 to 9:46 p.m., with login. Saved as 08b.
+- **Result:** 0 Critical, 0 High, 4 Medium, 0 Low. CVE-2013-3900 is gone.
+- **OpenVAS** scanned the same server at the same time. That broke our own rule of one scanner at a time. We accepted it to save time.
+- **Not deleted on 28 December as planned.** The servers stopped by themselves at 1:00 a.m. The report was downloaded on 29 December, with only scanner-1 running.
 
 ## Decisions so far
 

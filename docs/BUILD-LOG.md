@@ -444,6 +444,7 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 - **Old servers:** the only Critical on each is the unsupported system.
 - **Settings confirmed closed:** Redis password, unencrypted mail login, web status page, TLS 1.0 on web.
 - **Problem:** encryption on the mail server allows old TLS versions and weak ciphers. The settings script did not set a minimum. Not fixed, because mail is being retired.
+- **False positive proven:** CVE-2023-42118 on mail, rated High. Exim is built without SPF and libspf2 is not installed.
 - **Lost time:** the script stopped an earlier scan started by hand from the web page, because it had a different name.
 - **Second password exposure:** the OpenVAS admin password was pasted into the AI chat. Not changed. The page opens only through Google's tunnel and the lab is deleted the same day.
 

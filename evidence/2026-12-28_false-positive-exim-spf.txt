@@ -1,0 +1,9 @@
+Is mail affected by CVE-2023-42118? The flaw is in the libspf2 library, used by Exim's SPF feature.
+Checked on the mail server, 28 December 2026, 7:05 p.m. New York time.
+
+Exim version 4.89 #2 built 04-May-2021 09:03:02
+Support for: crypteq iconv() IPv6 GnuTLS move_frozen_messages DKIM DNSSEC Event OCSP PRDR SOCKS TCP_Fast_Open
+--- SPF library:
+not installed
+
+Result: this Exim is built without SPF, and the library is not installed. The flaw cannot apply.

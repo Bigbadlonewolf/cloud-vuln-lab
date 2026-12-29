@@ -52,7 +52,7 @@ OpenVAS found the Samba flaw, so OpenVAS had to confirm the fix. Scan 06 ran fro
 | **database-new** | **0** | **0** |
 | **file-new** | **0** | **0** |
 
-Confidence 70 and up. The one Critical left on each old server says the system is out of support. The one High, on mail, is a possible false positive that is being checked.
+Confidence 70 and up. The one Critical left on each old server says the system is out of support. The one High, on mail, is a [proven false positive](../evidence/2026-12-28_false-positive-exim-spf.txt).
 
 **A good example of a false alarm.** After patching, OpenVAS still listed sudo on three servers and Exim on mail, at 30% confidence. Those checks read only the version number. Debian fixes the flaw without changing that number. The stronger checks, at 97% and 100% confidence, no longer report either flaw.
 

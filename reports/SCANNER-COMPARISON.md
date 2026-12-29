@@ -76,7 +76,7 @@ At least three are wrong. The server runs `1:8.4p1-5+deb11u7`.
 
 The other eight are not checked yet.
 
-**Still to check:** OpenVAS rates mail High for CVE-2023-42118. That flaw needs an add-on called libspf2. I have not confirmed whether the server has it.
+**A false positive in the default view:** OpenVAS rated mail High for CVE-2023-42118, at 80% confidence. That flaw is in a library called libspf2. I checked the server: its Exim is built without SPF, and the library is not installed. The flaw cannot apply. [Proof](../evidence/2026-12-28_false-positive-exim-spf.txt).
 
 ## Out-of-support systems
 

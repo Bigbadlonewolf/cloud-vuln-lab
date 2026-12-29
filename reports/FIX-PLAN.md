@@ -85,4 +85,5 @@ Low-risk items, such as TCP timestamps, weak SSH settings, old jQuery files and 
 | Date | 28 December 2026 |
 | Approved | Items 1 to 18 |
 | Item 19 | Migrate the data and shut the old servers down |
-| Items 20 and 21 | Not decided yet |
+| Item 20 | False positive, proven 28 Dec. Waiting for Lanre to close it |
+| Item 21 | Not decided yet |

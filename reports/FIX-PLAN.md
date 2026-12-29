@@ -58,6 +58,14 @@ Item 18 moved from P3 to P2 when EPSS was added, because of TLS 1.0. The rest of
 
 The payroll admin token setting (P6) stays until the last scan. The scan account needs it.
 
+Added after the final payroll scan:
+
+| # | Server | Fix | Seen by | Priority | Decision |
+|---|---|---|---|---|---|
+| 22 | payroll | Turn on strict signature checking (CVE-2013-3900, on the KEV list) | Nessus | P1 | Approved and done, 28 Dec |
+
+Item 22 was missed at first. The plan was ranked from OpenVAS results, and only Nessus reported this flaw.
+
 ## Out of support
 
 | # | Server | Problem | Fix | Priority | Decision |

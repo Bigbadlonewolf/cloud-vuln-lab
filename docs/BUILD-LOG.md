@@ -47,6 +47,7 @@ Account names, billing IDs and passwords are left out on purpose.
 | 35 | Phase 8: close weak settings on payroll | 2026-12-28 | DONE. All nine checks passed |
 | 36 | Phase 8: close the patch window | 2026-12-28 | DONE. 2 destroyed |
 | 37 | Phase 9: final Nessus scan of payroll | 2026-12-28 | DONE. 1 High left |
+| 38 | Phase 8: fix CVE-2013-3900 on payroll | 2026-12-28 | DONE. Four checks passed. Scan still to confirm |
 
 All five target servers are built and planted. They have no external IPs.
 
@@ -509,6 +510,13 @@ Source: Nessus HTML report. The trial does not export CSV, so `scripts/nessus_ht
 - **Medium left:** two for the self-signed certificate, two for processor flaw settings.
 - **Our mistake:** CVE-2013-3900 is on the CISA KEV list, and Nessus had reported it since scan 02. The fix plan was ranked from OpenVAS results, and OpenVAS did not report it. It never got into the plan.
 - **Lesson:** rank the results of both scanners together, not one.
+
+### 38. Fix CVE-2013-3900 on payroll
+- **Command:** `scripts/signature-fix.sh`, 9:18 p.m. Run by Lanre, which approved it as item 22.
+- **Changed:** `EnableCertPaddingCheck` set to 1 in both places, 64-bit and 32-bit. One restart.
+- **Result:** four of four checks passed. Share, file and web page still work.
+- **To undo:** delete the two values.
+- **OpenVAS scans 09 and 10:** started before this fix and spoiled by the restart. Not used.
 
 ## Decisions so far
 

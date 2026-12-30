@@ -30,6 +30,8 @@ Full results: [scanner comparison](reports/SCANNER-COMPARISON.md). Proof: [scan 
 
 ![Payroll holds 84% of the urgent findings: 231 of 274. 429 findings became 51 tickets. Critical and High findings in Nessus went from 190 to 0](dashboard/executive-view.png)
 
+**[Open the live page](https://bigbadlonewolf.github.io/cloud-vuln-lab/worklist/views.html)**: one tab each for executives, system owners and analysts.
+
 Both login scans gave 429 findings. Grouped by server and fix, they are 51 tickets, and 17 are urgent. I built this view after the lab was deleted, from the saved scans. It did not drive the fixes. [The work list and its limits](worklist/README.md).
 
 ## What this shows

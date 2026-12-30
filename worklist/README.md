@@ -4,7 +4,7 @@
 
 | File | For | What it holds |
 |---|---|---|
-| [views.html](views.html) | Everyone | One page with three tabs: executive, system owner, analyst. Download it and open it in a browser. GitHub shows only its code |
+| [Live page](https://bigbadlonewolf.github.io/cloud-vuln-lab/worklist/views.html) | Everyone | One page with three tabs: executive, system owner, analyst. The file is [views.html](views.html) |
 | [tickets.csv](tickets.csv) | System owners | One ticket per server and fix, with owner, deadline and reason |
 | [review.csv](review.csv) | Analyst | Five findings that no grouping rule covered |
 | [findings.csv](findings.csv) | Analyst | All 429 findings, each with its ticket number |

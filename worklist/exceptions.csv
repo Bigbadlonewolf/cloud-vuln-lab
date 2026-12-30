@@ -1,0 +1,3 @@
+id,server,risk,reason,accepted_by,accepted,ended
+RA-001,all,One scan password opens every server,Easier scanning. Fake data on isolated servers,Lanre Oluokun,2026-12-28,2026-12-29
+RA-002,payroll,IExpress flaw CVE-2018-0598 has no update,No fix exists and the server was about to be deleted,Lanre Oluokun,2026-12-29,2026-12-29

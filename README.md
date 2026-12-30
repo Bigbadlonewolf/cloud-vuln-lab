@@ -26,6 +26,12 @@ I built five weak servers in a private Google Cloud network. I planted 10 flaws:
 
 Full results: [scanner comparison](reports/SCANNER-COMPARISON.md). Proof: [scan reports](scans/README.md).
 
+## What to fix first
+
+![Payroll holds 84% of the urgent findings: 231 of 274. 429 findings became 51 tickets. Critical and High findings in Nessus went from 190 to 0](dashboard/executive-view.png)
+
+Both login scans gave 429 findings. Grouped by server and fix, they are 51 tickets, and 17 are urgent. I built this view after the lab was deleted, from the saved scans. It did not drive the fixes. [The work list and its limits](worklist/README.md).
+
 ## What this shows
 
 | Vulnerability management duty | What I did, all in a lab |
@@ -126,6 +132,7 @@ Nessus and Tenable are names owned by Tenable. OpenVAS and Greenbone are names o
 | How the scanners compare | [SCANNER-COMPARISON.md](reports/SCANNER-COMPARISON.md) |
 | Every step taken | [BUILD-LOG.md](docs/BUILD-LOG.md) |
 | The planted flaws | [KNOWN-ISSUES.md](docs/KNOWN-ISSUES.md) |
+| The tickets, for executives, owners and analysts | [Work list](worklist/README.md) |
 
 ## Run it
 
